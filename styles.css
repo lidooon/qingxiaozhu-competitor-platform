@@ -379,7 +379,7 @@ button, input, select, textarea { font: inherit; }
 }
 .table-scroll { overflow: auto; max-height: 72vh; }
 .grid { width: 100%; min-width: 1240px; border-collapse: separate; border-spacing: 0; font-size: 12.5px; }
-.grid#grid { min-width: 2080px; table-layout: fixed; }
+.grid#grid { min-width: 2360px; table-layout: fixed; }
 .grid#grid thead th { white-space: normal; }
 .grid#grid td:nth-child(n+18) { padding: 8px 4px; }
 .model-detail { display: block; margin-top: 2px; padding-left: 0; }
@@ -390,6 +390,7 @@ button, input, select, textarea { font: inherit; }
   color: var(--forest-900);
   font-weight: 700;
   text-align: left;
+  vertical-align: middle;
   padding: 10px 12px;
   border-bottom: 1px solid var(--line);
   white-space: nowrap;
@@ -399,7 +400,7 @@ button, input, select, textarea { font: inherit; }
 .grid tbody td {
   padding: 10px 12px;
   border-bottom: 1px solid var(--line-soft);
-  vertical-align: top;
+  vertical-align: middle;
   background: #fff;
 }
 .grid tbody tr:hover td { background: #f7faf7; }
