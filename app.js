@@ -23,6 +23,7 @@
     ["喂入机构型式", "feeding", ["喂入机构型式"]],
     ["籽粒破碎机构型式", "kernelProcessor", ["籽粒破碎机构型式"]],
     ["驱动方式", "drive", ["驱动方式"]],
+    ["四驱", "fourWheelDrive", ["四驱"]],
     ["导向轮轮胎规格", "guideTire", ["导向轮轮胎规格", "导向轮轮胎"]],
     ["驱动轮轮胎规格", "driveTire", ["驱动轮轮胎规格", "驱动轮轮胎"]],
     ["料仓（有/无，容积m³，卸料高度）", "bin", ["料仓（有/无，容积m³，卸料高度）", "料仓"]],
@@ -272,12 +273,19 @@
     else renderModels();
   }
 
-  function photoCell(x) {
-    const direct = firstImage(x);
-    if (direct) return '<img class="photo-thumb" src="' + esc(direct) + '" alt="' + esc(x.model) + '照片" loading="lazy" data-zoom>';
-    const link = firstPhoto(x);
-    if (link) return '<a class="photo-link" href="' + esc(link) + '" target="_blank" rel="noopener">图文</a>';
-    return '<span class="no-photo">无</span>';
+  function clampCell(value, title, n) {
+    const full = title === undefined ? value : title;
+    return '<td class="clamp-cell" title="' + esc(full) + '"><div class="clamp-2">' +
+      esc(short(value, n || 60)) + "</div></td>";
+  }
+
+  function photoCell(x, idx) {
+    const u = (x.photos || [])[idx];
+    if (!u) return '<span class="no-photo">—</span>';
+    if (isImageUrl(u)) {
+      return '<img class="photo-thumb" src="' + esc(u) + '" alt="' + esc(x.model) + '照片' + (idx + 1) + '" loading="lazy" data-zoom>';
+    }
+    return '<a class="photo-link" href="' + esc(u) + '" target="_blank" rel="noopener">图文</a>';
   }
 
   function wirePhotos(root) {
@@ -298,38 +306,43 @@
     $("modelCountPill").textContent = list.length + " 条";
 
     if (!list.length) {
-      $("tbody").innerHTML = '<tr class="empty-row"><td colspan="12">没有匹配的机型，请放宽筛选条件。</td></tr>';
+      $("tbody").innerHTML = '<tr class="empty-row"><td colspan="20">没有匹配的机型，请放宽筛选条件。</td></tr>';
       return;
     }
 
     $("tbody").innerHTML = list.map((x) => {
-      const groupTag = x.group === "ours" ? '<span class="tag tag-blue">我方</span>' : "";
-      const stateTag = x.hasMissing
-        ? '<span class="tag tag-amber">待核实</span>'
-        : '<span class="tag tag-green">完整</span>';
       const price = isMissing(x.price)
-        ? '<span class="missing">' + esc(short(x.price, 28)) + "</span>"
-        : esc(short(x.price, 28));
-      const note = x.note ? '<div class="cell-sub">' + esc(short(x.note, 30)) + "</div>" : "";
+        ? '<span class="missing">' + esc(short(x.price, 42)) + "</span>"
+        : esc(short(x.price, 42));
+      const fourWheel = x.fourWheelDrive || MISSING;
 
       return '<tr class="' + (x.group === "ours" ? "ours" : "") + '">' +
-        '<td class="col-brand cell-strong">' + esc(x.brand) + " " + groupTag + "</td>" +
-        '<td class="cell-strong">' + esc(x.model) + note + "</td>" +
+        '<td class="col-brand cell-strong">' + esc(fmt(x.brand)) +
+          (x.group === "ours" ? '<div class="cell-sub">我方</div>' : "") + "</td>" +
+        '<td class="cell-strong">' + esc(fmt(x.model)) +
+          '<button class="link-btn model-detail" data-id="' + esc(x.id) + '">详情</button></td>' +
+        clampCell(fmt(x.dimensions), x.dimensions, 56) +
+        '<td class="num">' + esc(fmt(x.mass)) + "</td>" +
+        "<td>" + esc(fmt(x.engineBrand)) + "</td>" +
+        "<td>" + esc(fmt(x.powerKw)) + " / " + esc(fmt(x.powerPs)) + "</td>" +
         '<td class="num">' + esc(cutLabel(x)) + "</td>" +
-        '<td class="num">' + esc(short(x.mass, 14)) + "</td>" +
-        "<td>" + esc(fmt(x.powerKw)) + " kW<div class=\"cell-sub\">" + esc(fmt(x.powerPs)) + " Ps</div></td>" +
-        '<td class="clamp-2" title="' + esc(x.cuttingHeader) + " / " + esc(x.feeding) + '">' +
-          esc(fmt(x.cuttingHeader)) + '<div class="cell-sub">' + esc(short(x.feeding, 28)) + "</div></td>" +
-        '<td class="clamp-2" title="' + esc(x.kernelProcessor) + '">' + esc(fmt(x.kernelProcessor)) + "</td>" +
-        '<td class="clamp-2" title="' + esc(x.bin) + '">' + esc(short(x.bin, 34)) + "</td>" +
+        clampCell(fmt(x.cuttingHeader), x.cuttingHeader, 46) +
+        clampCell(fmt(x.feeding), x.feeding, 34) +
+        clampCell(fmt(x.kernelProcessor), x.kernelProcessor, 34) +
+        clampCell(fmt(x.bin), x.bin, 34) +
+        clampCell(fmt(x.guideTire), x.guideTire, 34) +
+        clampCell(fmt(x.driveTire), x.driveTire, 34) +
+        "<td>" + esc(fmt(x.speed)) + "</td>" +
+        '<td><span class="missing">' + esc(fourWheel) + "</span></td>" +
+        clampCell(fmt(x.chopLength), x.chopLength, 34) +
         "<td>" + price + "</td>" +
-        "<td>" + photoCell(x) + "</td>" +
-        "<td>" + stateTag + "</td>" +
-        '<td><button class="link-btn" data-id="' + esc(x.id) + '">详情 →</button></td>' +
+        "<td>" + photoCell(x, 0) + "</td>" +
+        "<td>" + photoCell(x, 1) + "</td>" +
+        "<td>" + photoCell(x, 2) + "</td>" +
         "</tr>";
     }).join("");
 
-    $("tbody").querySelectorAll(".link-btn").forEach((btn) => {
+    $("tbody").querySelectorAll(".model-detail").forEach((btn) => {
       btn.addEventListener("click", () => openDetail(btn.dataset.id));
     });
     wirePhotos($("tbody"));
@@ -357,7 +370,7 @@
         '<td class="cell-strong">' + esc(x.brand) + '<div class="cell-sub">' + esc(x.model) + "</div></td>" +
         '<td class="num">' + esc(cutLabel(x)) + "</td>" +
         "<td>" + evidence + "</td>" +
-        '<td class="clamp-2" title="' + esc(x.keyParams) + '">' + esc(short(x.keyParams, 62)) + "</td>" +
+        clampCell(fmt(x.keyParams), x.keyParams, 62) +
         "<td>" + esc(short(x.price, 32)) + "</td>" +
         "<td>" + sources + "</td>" +
         "</tr>";

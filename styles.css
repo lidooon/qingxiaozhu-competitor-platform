@@ -333,6 +333,9 @@ button, input, select, textarea { font: inherit; }
 }
 .table-scroll { overflow: auto; max-height: 72vh; }
 .grid { width: 100%; min-width: 1240px; border-collapse: separate; border-spacing: 0; font-size: 12.5px; }
+.grid#grid { min-width: 2320px; }
+.model-detail { display: block; margin-top: 2px; padding-left: 0; }
+.clamp-cell { max-width: 230px; }
 .grid thead th {
   position: sticky; top: 0; z-index: 3;
   background: #f0f5f1;
