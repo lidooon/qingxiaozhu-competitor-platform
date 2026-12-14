@@ -1,8 +1,9 @@
 # -*- coding: utf-8 -*-
-"""当 git 协议无法连接 github.com 时，改用 GitHub REST API 把项目文件上传到仓库。
+"""当 git 协议无法连接 github.com 时，用 GitHub REST API 一次性同步项目到 Pages。
 
 用法：python3 scripts/push_via_api.py
 凭据来自本机 Git 凭据管理器（git credential-manager get），不写入任何文件。
+所有文件放进同一个 commit，避免每个文件触发一次 Pages 构建。
 """
 import base64
 import os
@@ -43,7 +44,7 @@ def api(method, path, data=None):
             "Content-Type": "application/json",
         },
     )
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)
 
 
@@ -62,7 +63,27 @@ def collect_files():
             if rel in SKIP_FILES:
                 continue
             files.append((rel, full))
-    return files
+    return sorted(files)
+
+
+def get_branch_head():
+    ref = api("GET", f"/git/ref/heads/{BRANCH}")
+    commit_sha = ref["object"]["sha"]
+    commit = api("GET", f"/git/commits/{commit_sha}")
+    return commit_sha, commit["tree"]["sha"]
+
+
+def ensure_branch():
+    try:
+        return get_branch_head()
+    except urllib.error.HTTPError:
+        print("仓库为空，创建初始提交…")
+        api("PUT", "/contents/README.md", {
+            "message": "init: 青贮装备竞品情报中心",
+            "content": base64.b64encode(b"# qingxiaozhu-competitor-platform\n").decode(),
+            "branch": BRANCH,
+        })
+        return get_branch_head()
 
 
 def main():
@@ -73,45 +94,31 @@ def main():
         return
 
     files = collect_files()
-    print(f"待上传文件 {len(files)} 个")
+    print(f"待上传文件 {len(files)} 个（单个 commit）")
+    parent_sha, base_tree_sha = ensure_branch()
 
-    # 确保 main 分支存在：若为空仓库，先创建一个初始提交
-    try:
-        api("GET", f"/git/ref/heads/{BRANCH}")
-        print("main 分支已存在")
-    except urllib.error.HTTPError:
-        print("创建初始提交…")
-        api("PUT", "/contents/README.md", {
-            "message": "init: 竞品信息平台",
-            "content": base64.b64encode(b"# qingxiaozhu-competitor-platform\n").decode(),
-            "branch": BRANCH,
-        })
-
+    tree_entries = []
     for rel, full in files:
         with open(full, "rb") as f:
             content = base64.b64encode(f.read()).decode()
-        # 检查是否已存在（更新需要提供 sha）
-        sha = None
-        try:
-            info = api("GET", f"/contents/{rel}?ref={BRANCH}")
-            sha = info.get("sha")
-        except urllib.error.HTTPError:
-            pass
-        payload = {
-            "message": f"upload: {rel}",
-            "content": content,
-            "branch": BRANCH,
-        }
-        if sha:
-            payload["sha"] = sha
-        api("PUT", f"/contents/{rel}", payload)
-        print("  uploaded:", rel)
+        blob = api("POST", "/git/blobs", {"content": content, "encoding": "base64"})
+        tree_entries.append({"path": rel, "mode": "100644", "type": "blob", "sha": blob["sha"]})
+    print(f"已创建 {len(tree_entries)} 个 blob")
 
-    # 开启 Pages
+    tree = api("POST", "/git/trees", {
+        "base_tree": base_tree_sha,
+        "tree": tree_entries,
+    })
+    commit = api("POST", "/git/commits", {
+        "message": "sync: 更新青贮竞品平台前端与数据",
+        "tree": tree["sha"],
+        "parents": [parent_sha],
+    })
+    api("PATCH", f"/git/refs/heads/{BRANCH}", {"sha": commit["sha"], "force": False})
+    print("已提交:", commit["sha"][:8])
+
     try:
-        api("POST", "/pages", {
-            "source": {"branch": BRANCH, "path": "/"}
-        })
+        api("POST", "/pages", {"source": {"branch": BRANCH, "path": "/"}})
         print("Pages 已开启")
     except urllib.error.HTTPError as e:
         if e.code == 409:
