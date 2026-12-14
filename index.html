@@ -3,128 +3,206 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>自走式青饲料收获机竞品信息平台</title>
+<title>青贮装备竞品情报中心 · 自走式青饲料收获机</title>
 <link rel="stylesheet" href="styles.css">
 <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
 </head>
 <body>
+
+<!-- ===== 顶部品牌栏 ===== -->
 <header class="topbar">
   <div class="topbar-inner">
     <div class="brand">
-      <span class="brand-mark">YF</span>
-      <div>
-        <div class="brand-title">自走式青饲料收获机 · 竞品信息平台</div>
-        <div class="brand-sub">割幅 2600–3000 mm ｜ 我方品牌：五征</div>
+      <div class="brand-logo">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 3c-2 6-7 9-7 16a7 7 0 0 0 14 0c0-7-5-10-7-16z" fill="#f2c14e"/>
+          <path d="M20 8v22M14 14l-5-5M26 14l5-5M13 21l-6-2M27 21l6-2" stroke="#1b4332" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+          <path d="M9 28h22v3H9z" fill="#f2c14e" opacity=".9"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <div class="brand-title">青贮装备竞品情报中心</div>
+        <div class="brand-sub">FORAGE HARVESTER INTELLIGENCE · 自走式青饲料收获机</div>
       </div>
     </div>
+    <nav class="topnav">
+      <button class="nav-btn active" data-view="models">竞品机型</button>
+      <button class="nav-btn" data-view="others">扩展机型</button>
+      <button class="nav-btn" data-view="updates">更新日志</button>
+    </nav>
     <div class="topbar-actions">
-      <button class="btn btn-ghost" id="btnOthers">其他合规厂家</button>
-      <button class="btn btn-primary" id="btnAdd">＋ 人工添加</button>
+      <span class="sync-badge" id="syncBadge"><span class="dot"></span>数据同步中</span>
+      <button class="btn btn-outline" id="btnExport">导出</button>
+      <button class="btn btn-gold" id="btnAdd">＋ 录入竞品</button>
     </div>
   </div>
 </header>
 
+<!-- ===== 概览看板 ===== -->
+<section class="hero">
+  <div class="hero-pattern"></div>
+  <div class="hero-content">
+    <div class="hero-head">
+      <div>
+        <div class="eyebrow">MARKET INTELLIGENCE / 割幅区间 2600–3000 mm</div>
+        <h1>青贮收获机竞品参数与照片<small>一屏掌握</small></h1>
+        <p id="metaLine">数据加载中…</p>
+      </div>
+      <div class="our-brand-chip">
+        <span>我方品牌</span>
+        <strong>五征</strong>
+      </div>
+    </div>
+    <div class="kpis" id="kpis"></div>
+  </div>
+</section>
+
 <main class="wrap">
-  <section class="hero">
-    <div class="hero-left">
-      <h1>竞品参数与照片，一屏掌握</h1>
-      <p id="metaLine">数据加载中…</p>
-    </div>
-    <div class="stats" id="stats"></div>
-  </section>
 
-  <section class="toolbar">
-    <div class="toolbar-row">
-      <input id="search" class="input search" placeholder="搜索品牌 / 型号 / 参数…">
-      <select id="fBrand" class="input"><option value="">全部品牌</option></select>
-      <select id="fHeader" class="input">
-        <option value="">全部割台型式</option>
-      </select>
-      <select id="fProcessor" class="input">
-        <option value="">全部籽粒破碎</option>
-      </select>
-      <label class="check"><input type="checkbox" id="fOurs"> 只看我方（五征）</label>
-      <label class="check"><input type="checkbox" id="fComplete"> 只看参数完整</label>
-      <button class="btn btn-ghost" id="btnReset">重置</button>
-    </div>
-    <div class="toolbar-row sub">
-      <span class="hint">割幅区间：</span>
-      <input id="cutMin" class="input small" type="number" value="2600" min="0" step="10">
-      <span class="hint">—</span>
-      <input id="cutMax" class="input small" type="number" value="3000" min="0" step="10">
+  <!-- ===== 筛选工作台 ===== -->
+  <section class="workbench">
+    <div class="workbench-head">
+      <span class="section-icon">⚙</span>
+      <h2>筛选工作台</h2>
       <span class="hint" id="resultCount"></span>
+      <button class="btn btn-text" id="btnReset">重置条件</button>
+    </div>
+    <div class="filters">
+      <div class="filter search-filter">
+        <label>关键词检索</label>
+        <input id="search" class="input" placeholder="品牌 / 型号 / 任意参数…">
+      </div>
+      <div class="filter">
+        <label>品牌厂商</label>
+        <select id="fBrand" class="input"><option value="">全部品牌</option></select>
+      </div>
+      <div class="filter">
+        <label>割台型式</label>
+        <select id="fHeader" class="input"><option value="">全部型式</option></select>
+      </div>
+      <div class="filter">
+        <label>籽粒破碎</label>
+        <select id="fProcessor" class="input"><option value="">全部机构</option></select>
+      </div>
+      <div class="filter range-filter">
+        <label>割幅区间 (mm)</label>
+        <div class="range">
+          <input id="cutMin" class="input" type="number" value="2600" min="0" step="10">
+          <span>—</span>
+          <input id="cutMax" class="input" type="number" value="3000" min="0" step="10">
+        </div>
+      </div>
+    </div>
+    <div class="quickfilters">
+      <label class="chip-check"><input type="checkbox" id="fOurs"><span>只看我方</span></label>
+      <label class="chip-check"><input type="checkbox" id="fComplete"><span>参数完整</span></label>
+      <label class="chip-check"><input type="checkbox" id="fPhoto"><span>有照片</span></label>
       <span class="spacer"></span>
-      <button class="btn btn-ghost btn-sm" id="btnExport">导出当前结果 JSON</button>
+      <span class="legend"><i class="legend-dot green"></i>可靠数据 <i class="legend-dot amber"></i>待核实 <i class="legend-dot blue"></i>我方</span>
     </div>
   </section>
 
-  <section id="viewModels">
-    <div class="table-wrap">
-      <table class="grid" id="grid">
-        <thead>
-          <tr>
-            <th>品牌</th><th>型号</th><th>割幅(mm)</th><th>发动机 / 功率</th>
-            <th>割台 / 破碎</th><th>参考价格</th><th>照片</th><th>完整度</th><th></th>
-          </tr>
-        </thead>
-        <tbody id="tbody"></tbody>
-      </table>
+  <!-- ===== 主表 ===== -->
+  <section id="viewModels" class="view active">
+    <div class="table-card">
+      <div class="table-head-bar">
+        <h2>主销机型参数对比 <span class="count-pill" id="modelCountPill"></span></h2>
+        <span class="hint">点击行查看完整字段与来源</span>
+      </div>
+      <div class="table-scroll">
+        <table class="grid" id="grid">
+          <thead>
+            <tr>
+              <th class="col-brand">品牌 / 厂商</th>
+              <th>型号</th>
+              <th class="num">割幅<br><small>mm</small></th>
+              <th class="num">质量<br><small>kg</small></th>
+              <th>动力 <small>kW / Ps</small></th>
+              <th>割台 / 喂入</th>
+              <th>籽粒破碎</th>
+              <th>料仓</th>
+              <th>参考价 <small>万元</small></th>
+              <th>照片</th>
+              <th>状态</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
     </div>
   </section>
 
-  <section id="viewOthers" class="hidden">
-    <div class="table-wrap">
-      <table class="grid" id="gridOthers">
-        <thead>
-          <tr><th>厂家</th><th>品牌 / 型号</th><th>割幅(mm)</th><th>证据</th><th>关键参数</th><th>价格</th><th>来源</th></tr>
-        </thead>
-        <tbody id="tbodyOthers"></tbody>
-      </table>
+  <!-- ===== 扩展机型 ===== -->
+  <section id="viewOthers" class="view">
+    <div class="table-card">
+      <div class="table-head-bar">
+        <h2>其他合规厂家 <span class="count-pill" id="otherCountPill"></span></h2>
+        <span class="hint">公开检索到的补充机型，证据等级已标注</span>
+      </div>
+      <div class="table-scroll">
+        <table class="grid" id="gridOthers">
+          <thead>
+            <tr><th>厂家</th><th>品牌 / 型号</th><th class="num">割幅 mm</th><th>证据</th><th>关键参数</th><th>价格</th><th>来源</th></tr>
+          </thead>
+          <tbody id="tbodyOthers"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 更新日志 ===== -->
+  <section id="viewUpdates" class="view">
+    <div class="table-card">
+      <div class="table-head-bar"><h2>数据更新日志</h2><span class="hint">自动采集与人工合并记录</span></div>
+      <div class="log-list" id="logList"></div>
     </div>
   </section>
 
   <footer class="footer" id="footNote"></footer>
 </main>
 
-<!-- 详情抽屉 -->
+<!-- ===== 详情抽屉 ===== -->
 <div class="drawer-mask hidden" id="drawerMask"></div>
 <aside class="drawer hidden" id="drawer">
   <div class="drawer-head">
-    <div>
+    <div class="drawer-title-wrap">
       <div class="drawer-brand" id="dBrand"></div>
       <h2 id="dModel"></h2>
+      <div class="drawer-sub" id="dSub"></div>
     </div>
-    <button class="icon-btn" id="btnCloseDrawer">✕</button>
+    <button class="icon-btn" id="btnCloseDrawer" aria-label="关闭">✕</button>
   </div>
   <div class="drawer-body" id="dBody"></div>
 </aside>
 
-<!-- 人工添加弹窗 -->
+<!-- ===== 录入弹窗 ===== -->
 <div class="modal-mask hidden" id="modalMask">
   <div class="modal">
     <div class="modal-head">
-      <h2>人工添加竞品信息</h2>
-      <button class="icon-btn" id="btnCloseModal">✕</button>
+      <div><span class="section-icon">＋</span><h2>录入竞品信息</h2></div>
+      <button class="icon-btn" id="btnCloseModal" aria-label="关闭">✕</button>
     </div>
     <div class="modal-body">
-      <p class="tip">提交后进入待审核队列。表单服务收到的数据会由采集脚本合并进平台；未配置表单服务时先存到本地浏览器草稿。</p>
+      <div class="tip"><strong>说明：</strong>提交后进入待审核队列。配置了表单服务时直接提交；未配置时保存为本地草稿，可在下方管理。</div>
       <form id="addForm">
         <div class="form-grid">
-          <label>品牌<input class="input" name="brand" required placeholder="如：某农机"></label>
+          <label>品牌 / 厂商<input class="input" name="brand" required placeholder="如：某农机"></label>
           <label>型号<input class="input" name="model" required placeholder="如：4QZ-2700"></label>
-          <label>割幅(mm)<input class="input" name="cutWidth" type="number" min="2600" max="2999" required></label>
+          <label>割幅 (mm)<input class="input" name="cutWidth" type="number" min="2600" max="2999" required></label>
           <label>发动机品牌<input class="input" name="engineBrand"></label>
           <label>功率 kW<input class="input" name="powerKw" type="number" step="0.1"></label>
           <label>功率 Ps<input class="input" name="powerPs" type="number" step="0.1"></label>
           <label>割台型式<input class="input" name="cuttingHeader"></label>
           <label>籽粒破碎机构<input class="input" name="kernelProcessor"></label>
-          <label>参考价格(万元)<input class="input" name="price"></label>
-          <label>照片链接<input class="input" name="photo" type="url" placeholder="https://…"></label>
+          <label>整机质量 kg<input class="input" name="mass" type="number"></label>
+          <label>参考价格 万元<input class="input" name="price"></label>
+          <label class="full">照片链接<input class="input" name="photo" type="url" placeholder="https://…"></label>
+          <label class="full">关键参数 / 来源备注<textarea class="input" name="note" rows="3" placeholder="喂入辊、料仓、切断长度、信息来源等"></textarea></label>
         </div>
-        <label>关键参数 / 备注<textarea class="input" name="note" rows="3" placeholder="喂入辊、料仓、切断长度等，以及信息来源"></textarea></label>
         <div class="modal-actions">
-          <button type="button" class="btn btn-ghost" id="btnDraft">存本地草稿</button>
-          <button type="submit" class="btn btn-primary">提交待审核</button>
+          <button type="button" class="btn btn-outline" id="btnDraft">存本地草稿</button>
+          <button type="submit" class="btn btn-gold">提交待审核</button>
         </div>
       </form>
       <div id="formMsg" class="msg"></div>
