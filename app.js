@@ -1,197 +1,497 @@
-/* 竞品信息平台前端逻辑：加载 JSON、筛选、详情、照片、人工添加。 */
+/* 青贮装备竞品情报中心 · 前端逻辑
+   数据加载 / KPI / 筛选 / 视图切换 / 详情抽屉 / 更新日志 / 人工录入 / 导出 */
 (function () {
   "use strict";
+
   const CFG = window.PLATFORM_CONFIG || {};
+  const DATA_URL = CFG.dataUrl || "data/models.json";
+  const UPDATE_LOG_URL = CFG.updateLogUrl || "data/update_log.json";
+  const MERGE_LOG_URL = CFG.mergeLogUrl || "data/merge_log.json";
+  const MISSING = "未公开/需核实";
+  const IMAGE_RE = /\.(?:jpe?g|png|webp|gif)(?:![^?#]*)?(?:[?#][^\s]*)?$/i;
+
+  const CORE = [
+    ["品牌", "brand", ["品牌"]],
+    ["型号", "model", ["型号"]],
+    ["割幅（mm）", "cutWidthText", ["割幅（mm）", "割幅(mm)"]],
+    ["工作状态外形尺寸（长×宽×高，mm）", "dimensions", ["工作状态外形尺寸（长×宽×高，mm）", "工作状态外形尺寸(mm)"]],
+    ["整机质量（kg）", "mass", ["整机质量（kg）", "整机质量(kg)"]],
+    ["发动机品牌", "engineBrand", ["发动机品牌"]],
+    ["功率（kW）", "powerKw", ["发动机功率/马力（kW/Ps）", "功率(kW)"]],
+    ["功率（Ps）", "powerPs", ["发动机功率/马力（kW/Ps）", "功率(Ps)"]],
+    ["割台型式", "cuttingHeader", ["割台型式"]],
+    ["喂入机构型式", "feeding", ["喂入机构型式"]],
+    ["籽粒破碎机构型式", "kernelProcessor", ["籽粒破碎机构型式"]],
+    ["驱动方式", "drive", ["驱动方式"]],
+    ["导向轮轮胎规格", "guideTire", ["导向轮轮胎规格", "导向轮轮胎"]],
+    ["驱动轮轮胎规格", "driveTire", ["驱动轮轮胎规格", "驱动轮轮胎"]],
+    ["料仓（有/无，容积m³，卸料高度）", "bin", ["料仓（有/无，容积m³，卸料高度）", "料仓"]],
+    ["作业速度范围（km/h）", "speed", ["作业速度范围（km/h）", "作业速度(km/h)"]],
+    ["设计切断长度（mm，是否可调及范围）", "chopLength", ["设计切断长度（mm，是否可调及范围）", "设计切断长度(mm)"]],
+    ["终端参考价格（万元，地区/年份/是否含补贴）", "price", ["终端参考价格（万元，地区/年份/是否含补贴）", "终端参考价格/口径"]]
+  ];
+
   let DATA = { meta: {}, models: [], others: [] };
+  let LOGS = [];
+  let view = "models";
 
   const $ = (id) => document.getElementById(id);
-  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  })[c]);
+  const fmt = (v) => (v === undefined || v === null || String(v).trim() === "") ? MISSING : String(v);
+  const short = (v, n) => { const s = fmt(v); return s.length > n ? s.slice(0, n) + "…" : s; };
   const isMissing = (s) => String(s ?? "").includes("未公开/需核实");
+  const isImageUrl = (u) => IMAGE_RE.test(String(u || ""));
+  const cutVal = (x) => {
+    const n = parseFloat(x.cutWidth ?? x.cutWidthText);
+    return Number.isFinite(n) ? n : null;
+  };
+  const cutLabel = (x) => x.cutWidthText || (x.cutWidth ?? MISSING);
+  const firstImage = (x) => (x.photos || []).find(isImageUrl) || "";
+  const firstPhoto = (x) => firstImage(x) || (x.photos || [])[0] || "";
+
+  function setSync(ok, text) {
+    const badge = $("syncBadge");
+    badge.classList.toggle("error", !ok);
+    badge.innerHTML = '<span class="dot"></span>' + esc(text);
+  }
+
+  async function loadJson(url) {
+    const res = await fetch(url, { cache: "no-store" });
+    if (!res.ok) throw new Error(url + " HTTP " + res.status);
+    return res.json();
+  }
 
   async function load() {
-    try {
-      const res = await fetch(CFG.dataUrl || "data/models.json", { cache: "no-store" });
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      DATA = await res.json();
-      init();
-    } catch (e) {
-      $("metaLine").textContent = "数据加载失败：" + e.message + "。请通过本地服务器打开（不要直接双击 HTML）。";
+    setSync(false, "数据同步中");
+    const results = await Promise.allSettled([
+      loadJson(DATA_URL),
+      loadJson(UPDATE_LOG_URL),
+      loadJson(MERGE_LOG_URL)
+    ]);
+    if (results[0].status !== "fulfilled") {
+      $("metaLine").textContent = "数据加载失败：" + results[0].reason.message + "。请通过本地服务器打开页面，不要直接双击 HTML。";
+      $("footNote").textContent = "提示：在 competitor-platform 目录执行 python -m http.server 8000 后访问 http://localhost:8000/。";
+      setSync(false, "数据同步失败");
+      return;
     }
+    DATA = results[0].value || { meta: {}, models: [], others: [] };
+    LOGS = buildLogs(results[1], results[2]);
+    init();
+    setSync(true, "数据已同步");
+  }
+
+  function joinList(arr, max) {
+    if (!arr || !arr.length) return "";
+    const items = arr.map((x) => typeof x === "string" ? x : JSON.stringify(x));
+    const head = items.slice(0, max || 8).join("；");
+    return items.length > (max || 8) ? head + " 等 " + items.length + " 项" : head;
+  }
+
+  function buildLogs(updateRes, mergeRes) {
+    const logs = [];
+    if (updateRes.status === "fulfilled" && Array.isArray(updateRes.value)) {
+      updateRes.value.forEach((e) => {
+        const errors = e.errors || [];
+        const changes = e.changes || [];
+        const lines = ["字段变更：" + (changes.length ? joinList(changes, 6) : "无")];
+        errors.forEach((err) => lines.push("异常：" + err));
+        logs.push({
+          runAt: e.runAt || "",
+          kind: errors.length ? "error" : "auto",
+          title: "自动采集 · 检查 " + (e.sourcesChecked ?? 0) + " 个来源",
+          lines: lines
+        });
+      });
+    }
+    if (mergeRes.status === "fulfilled" && Array.isArray(mergeRes.value)) {
+      mergeRes.value.forEach((e) => {
+        const kind = e.kind || "user";
+        const lines = [];
+        if (e.added && e.added.length) lines.push("新增 " + e.added.length + " 个：" + joinList(e.added, 12));
+        if (e.updated && e.updated.length) lines.push("更新 " + e.updated.length + " 个：" + joinList(e.updated, 8));
+        if (e.skipped && e.skipped.length) lines.push("跳过 " + e.skipped.length + " 个：" + joinList(e.skipped, 6));
+        if (e.note) lines.push("说明：" + e.note);
+        logs.push({
+          runAt: e.runAt || "",
+          kind: kind,
+          title: kind === "web" ? "网络补充合并 · 新型号与照片" : "用户 Excel 合并 · 自有调研数据",
+          lines: lines.length ? lines : ["无变更"]
+        });
+      });
+    }
+    return logs.sort((a, b) => String(b.runAt).localeCompare(String(a.runAt)));
   }
 
   function init() {
     const m = DATA.meta || {};
-    $("metaLine").textContent = `${m.scope || ""} ｜ 共 ${m.modelCount || DATA.models.length} 个主销型号、${m.otherCount || DATA.others.length} 条其他合规厂家 ｜ 更新于 ${m.updatedAt || "—"}`;
-    $("footNote").textContent = m.disclaimer || "";
+    const models = DATA.models || [];
+    const others = DATA.others || [];
+    const brands = new Set(models.map((x) => x.brand)).size;
 
-    const stats = [
-      [m.modelCount || DATA.models.length, "主销型号"],
-      [new Set(DATA.models.map(x => x.brand)).size, "品牌/厂商"],
-      [DATA.models.filter(x => x.group === "ours").length, "我方型号"],
-      [DATA.models.filter(x => x.hasMissing).length, "含待核实字段"]
-    ];
-    $("stats").innerHTML = stats.map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");
+    $("metaLine").textContent =
+      (m.scope || "") + " ｜ " + (m.modelCount || models.length) + " 个主销型号、" +
+      (m.otherCount || others.length) + " 条扩展机型 ｜ " + brands + " 个品牌 ｜ 更新于 " + (m.updatedAt || "—");
+    $("footNote").textContent = (m.disclaimer || "") + " 自动采集每日执行；人工录入需配置表单服务后进入审核队列。";
 
-    fillSelect("fBrand", [...new Set(DATA.models.map(x => x.brand))].sort());
-    fillSelect("fHeader", [...new Set(DATA.models.map(x => x.cuttingHeader).filter(Boolean))].sort());
-    fillSelect("fProcessor", [...new Set(DATA.models.map(x => x.kernelProcessor).filter(Boolean))].sort());
-
-    ["search","fBrand","fHeader","fProcessor","fOurs","fComplete","cutMin","cutMax"].forEach(id => {
-      $(id).addEventListener("input", render);
-    });
-    $("btnReset").addEventListener("click", () => {
-      $("search").value = ""; $("fBrand").value = ""; $("fHeader").value = ""; $("fProcessor").value = "";
-      $("fOurs").checked = false; $("fComplete").checked = false;
-      $("cutMin").value = 2600; $("cutMax").value = 3000; render();
-    });
-    $("btnExport").addEventListener("click", exportJson);
-    $("btnOthers").addEventListener("click", toggleOthers);
-    $("btnAdd").addEventListener("click", openModal);
-    $("btnCloseModal").addEventListener("click", closeModal);
-    $("modalMask").addEventListener("click", e => { if (e.target === $("modalMask")) closeModal(); });
-    $("btnCloseDrawer").addEventListener("click", closeDrawer);
-    $("drawerMask").addEventListener("click", closeDrawer);
-    $("addForm").addEventListener("submit", submitForm);
-    $("btnDraft").addEventListener("click", saveDraft);
-    renderDrafts();
+    renderKpis();
+    fillSelect("fBrand", uniqueSorted(models.map((x) => x.brand)));
+    fillSelect("fHeader", uniqueSorted(models.map((x) => x.cuttingHeader).filter(Boolean)));
+    fillSelect("fProcessor", uniqueSorted(models.map((x) => x.kernelProcessor).filter(Boolean)));
+    bindEvents();
     render();
+  }
+
+  function uniqueSorted(values) {
+    return [...new Set(values.map((v) => String(v)))].sort((a, b) => a.localeCompare(b, "zh-CN"));
   }
 
   function fillSelect(id, values) {
     const el = $(id);
-    values.forEach(v => { const o = document.createElement("option"); o.value = v; o.textContent = v; el.appendChild(o); });
+    values.forEach((v) => {
+      const opt = document.createElement("option");
+      opt.value = v;
+      opt.textContent = v;
+      el.appendChild(opt);
+    });
   }
 
-  function filtered() {
+  function renderKpis() {
+    const models = DATA.models || [];
+    const items = [
+      [DATA.meta.modelCount || models.length, "收录机型", "2600 ≤ 割幅 < 3000 mm"],
+      [new Set(models.map((x) => x.brand)).size, "覆盖品牌", "含我方与竞品"],
+      [models.filter((x) => x.group === "ours").length, "我方机型", DATA.meta.ourBrand || "五征"],
+      [models.filter((x) => (x.photos || []).length).length, "有照片/图文源", "逐机型可追溯"],
+      [models.filter((x) => x.hasMissing).length, "含待核实字段", "字段级标注来源"]
+    ];
+    $("kpis").innerHTML = items.map(([n, label, sub]) =>
+      '<div class="kpi"><div class="kpi-value">' + esc(n) + '</div><div class="kpi-label">' +
+      esc(label) + '</div><div class="kpi-sub">' + esc(sub) + '</div></div>'
+    ).join("");
+  }
+
+  function bindEvents() {
+    document.querySelectorAll(".nav-btn").forEach((btn) => {
+      btn.addEventListener("click", () => setView(btn.dataset.view));
+    });
+    ["search", "fBrand", "fHeader", "fProcessor", "fOurs", "fComplete", "fPhoto", "cutMin", "cutMax"].forEach((id) => {
+      const el = $(id);
+      el.addEventListener("input", render);
+      el.addEventListener("change", render);
+    });
+    $("btnReset").addEventListener("click", () => {
+      $("search").value = "";
+      $("fBrand").value = "";
+      $("fHeader").value = "";
+      $("fProcessor").value = "";
+      $("fOurs").checked = false;
+      $("fComplete").checked = false;
+      $("fPhoto").checked = false;
+      $("cutMin").value = 2600;
+      $("cutMax").value = 3000;
+      render();
+    });
+    $("btnExport").addEventListener("click", exportCurrent);
+    $("btnAdd").addEventListener("click", openModal);
+    $("btnCloseModal").addEventListener("click", closeModal);
+    $("modalMask").addEventListener("click", (e) => { if (e.target === $("modalMask")) closeModal(); });
+    $("btnCloseDrawer").addEventListener("click", closeDrawer);
+    $("drawerMask").addEventListener("click", closeDrawer);
+    $("addForm").addEventListener("submit", submitForm);
+    $("btnDraft").addEventListener("click", saveDraft);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") { closeDrawer(); closeModal(); }
+    });
+  }
+
+  function setView(next) {
+    view = next;
+    const map = { models: "viewModels", others: "viewOthers", updates: "viewUpdates" };
+    document.querySelectorAll(".nav-btn").forEach((btn) => btn.classList.toggle("active", btn.dataset.view === next));
+    Object.values(map).forEach((id) => $(id).classList.remove("active"));
+    $(map[next] || map.models).classList.add("active");
+    render();
+  }
+
+  function rangeValues() {
+    const lo = parseFloat($("cutMin").value);
+    const hi = parseFloat($("cutMax").value);
+    return {
+      lo: Number.isFinite(lo) ? lo : 0,
+      hi: Number.isFinite(hi) ? hi : 99999
+    };
+  }
+
+  function inRange(x, lo, hi) {
+    const n = cutVal(x);
+    if (n !== null) return n >= lo && n < hi;
+    // 未知割幅只在默认全区间展示，避免自定义区间时混入不确定数据
+    return lo <= 2600 && hi >= 3000;
+  }
+
+  function filteredModels() {
     const q = $("search").value.trim().toLowerCase();
-    const brand = $("fBrand").value, header = $("fHeader").value, proc = $("fProcessor").value;
-    const ours = $("fOurs").checked, complete = $("fComplete").checked;
-    const lo = parseFloat($("cutMin").value) || 0, hi = parseFloat($("cutMax").value) || 99999;
-    return DATA.models.filter(x => {
+    const brand = $("fBrand").value;
+    const header = $("fHeader").value;
+    const proc = $("fProcessor").value;
+    const ours = $("fOurs").checked;
+    const complete = $("fComplete").checked;
+    const photoOnly = $("fPhoto").checked;
+    const { lo, hi } = rangeValues();
+
+    return (DATA.models || []).filter((x) => {
       if (brand && x.brand !== brand) return false;
       if (header && x.cuttingHeader !== header) return false;
       if (proc && x.kernelProcessor !== proc) return false;
       if (ours && x.group !== "ours") return false;
       if (complete && x.hasMissing) return false;
-      if (x.cutWidth != null && (x.cutWidth < lo || x.cutWidth >= hi)) return false;
-      if (q) {
-        const hay = JSON.stringify(x).toLowerCase();
-        if (!hay.includes(q)) return false;
-      }
+      if (photoOnly && !(x.photos || []).length) return false;
+      if (!inRange(x, lo, hi)) return false;
+      if (q && JSON.stringify(x).toLowerCase().indexOf(q) === -1) return false;
+      return true;
+    });
+  }
+
+  function filteredOthers() {
+    const q = $("search").value.trim().toLowerCase();
+    const brand = $("fBrand").value;
+    const { lo, hi } = rangeValues();
+    return (DATA.others || []).filter((x) => {
+      if (brand && String(x.brand || "").indexOf(brand) === -1 && String(x.maker || "").indexOf(brand) === -1) return false;
+      if (!inRange(x, lo, hi)) return false;
+      if (q && JSON.stringify(x).toLowerCase().indexOf(q) === -1) return false;
       return true;
     });
   }
 
   function render() {
-    const list = filtered();
-    $("resultCount").textContent = `共 ${list.length} 条结果`;
-    $("tbody").innerHTML = list.map(x => {
-      const photo = x.photos && x.photos[0]
-        ? `<img class="photo-thumb" src="${esc(x.photos[0])}" alt="照片" loading="lazy" onerror="this.style.display='none'">`
-        : `<span class="no-photo">无直链</span>`;
-      const completeTag = x.hasMissing
-        ? `<span class="tag tag-amber">含待核实</span>`
-        : `<span class="tag tag-green">完整</span>`;
-      const groupTag = x.group === "ours" ? `<span class="tag tag-blue">我方</span>` : "";
-      return `<tr class="${x.group === 'ours' ? 'ours' : ''}">
-        <td class="cell-strong">${esc(x.brand)} ${groupTag}</td>
-        <td>${esc(x.model)}</td>
-        <td>${x.cutWidth != null ? esc(x.cutWidth) : esc(x.cutWidthText)}</td>
-        <td>${esc(x.engineBrand || "—")}<div class="cell-sub">${esc(x.powerKw || "—")} kW / ${esc(x.powerPs || "—")} Ps</div></td>
-        <td>${esc(x.cuttingHeader || "—")}<div class="cell-sub">${esc(x.kernelProcessor || "—")}</div></td>
-        <td>${isMissing(x.price) ? `<span class="missing">${esc(x.price)}</span>` : esc(x.price || "—")}</td>
-        <td>${photo}</td>
-        <td>${completeTag}</td>
-        <td><button class="link-btn" data-id="${esc(x.id)}">详情 →</button></td>
-      </tr>`;
-    }).join("");
-    document.querySelectorAll("#tbody .link-btn").forEach(b => b.addEventListener("click", () => openDetail(b.dataset.id)));
-
-    // 其他合规厂家表
-    $("tbodyOthers").innerHTML = DATA.others.map(x => `<tr>
-      <td>${esc(x.maker)}</td>
-      <td class="cell-strong">${esc(x.brand)}<div class="cell-sub">${esc(x.model)}</div></td>
-      <td>${esc(x.cutWidthText)}</td>
-      <td>${x.needVerify ? `<span class="tag tag-amber">${esc(x.evidence)}</span>` : `<span class="tag tag-green">${esc(x.evidence)}</span>`}</td>
-      <td>${esc(x.keyParams)}</td>
-      <td>${esc(x.price)}</td>
-      <td>${(x.sources || []).slice(0,2).map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">来源</a>`).join(" ")}</td>
-    </tr>`).join("");
+    if (view === "others") renderOthers();
+    else if (view === "updates") renderUpdates();
+    else renderModels();
   }
 
-  function toggleOthers() {
-    const a = $("viewModels"), b = $("viewOthers");
-    const showingOthers = !b.classList.contains("hidden");
-    if (showingOthers) { b.classList.add("hidden"); a.classList.remove("hidden"); $("btnOthers").textContent = "其他合规厂家"; }
-    else { a.classList.add("hidden"); b.classList.remove("hidden"); $("btnOthers").textContent = "返回主销型号"; }
+  function photoCell(x) {
+    const direct = firstImage(x);
+    if (direct) return '<img class="photo-thumb" src="' + esc(direct) + '" alt="' + esc(x.model) + '照片" loading="lazy" data-zoom>';
+    const link = firstPhoto(x);
+    if (link) return '<a class="photo-link" href="' + esc(link) + '" target="_blank" rel="noopener">图文</a>';
+    return '<span class="no-photo">无</span>';
+  }
+
+  function wirePhotos(root) {
+    root.querySelectorAll("[data-zoom]").forEach((img) => {
+      img.addEventListener("click", () => window.open(img.src, "_blank", "noopener"));
+      img.addEventListener("error", () => {
+        const span = document.createElement("span");
+        span.className = "no-photo";
+        span.textContent = "链接失效";
+        img.replaceWith(span);
+      });
+    });
+  }
+
+  function renderModels() {
+    const list = filteredModels();
+    $("resultCount").textContent = "共 " + list.length + " / " + (DATA.models || []).length + " 条主销机型";
+    $("modelCountPill").textContent = list.length + " 条";
+
+    if (!list.length) {
+      $("tbody").innerHTML = '<tr class="empty-row"><td colspan="12">没有匹配的机型，请放宽筛选条件。</td></tr>';
+      return;
+    }
+
+    $("tbody").innerHTML = list.map((x) => {
+      const groupTag = x.group === "ours" ? '<span class="tag tag-blue">我方</span>' : "";
+      const stateTag = x.hasMissing
+        ? '<span class="tag tag-amber">待核实</span>'
+        : '<span class="tag tag-green">完整</span>';
+      const price = isMissing(x.price)
+        ? '<span class="missing">' + esc(short(x.price, 28)) + "</span>"
+        : esc(short(x.price, 28));
+      const note = x.note ? '<div class="cell-sub">' + esc(short(x.note, 30)) + "</div>" : "";
+
+      return '<tr class="' + (x.group === "ours" ? "ours" : "") + '">' +
+        '<td class="col-brand cell-strong">' + esc(x.brand) + " " + groupTag + "</td>" +
+        '<td class="cell-strong">' + esc(x.model) + note + "</td>" +
+        '<td class="num">' + esc(cutLabel(x)) + "</td>" +
+        '<td class="num">' + esc(short(x.mass, 14)) + "</td>" +
+        "<td>" + esc(fmt(x.powerKw)) + " kW<div class=\"cell-sub\">" + esc(fmt(x.powerPs)) + " Ps</div></td>" +
+        '<td class="clamp-2" title="' + esc(x.cuttingHeader) + " / " + esc(x.feeding) + '">' +
+          esc(fmt(x.cuttingHeader)) + '<div class="cell-sub">' + esc(short(x.feeding, 28)) + "</div></td>" +
+        '<td class="clamp-2" title="' + esc(x.kernelProcessor) + '">' + esc(fmt(x.kernelProcessor)) + "</td>" +
+        '<td class="clamp-2" title="' + esc(x.bin) + '">' + esc(short(x.bin, 34)) + "</td>" +
+        "<td>" + price + "</td>" +
+        "<td>" + photoCell(x) + "</td>" +
+        "<td>" + stateTag + "</td>" +
+        '<td><button class="link-btn" data-id="' + esc(x.id) + '">详情 →</button></td>' +
+        "</tr>";
+    }).join("");
+
+    $("tbody").querySelectorAll(".link-btn").forEach((btn) => {
+      btn.addEventListener("click", () => openDetail(btn.dataset.id));
+    });
+    wirePhotos($("tbody"));
+  }
+
+  function renderOthers() {
+    const list = filteredOthers();
+    $("resultCount").textContent = "共 " + list.length + " / " + (DATA.others || []).length + " 条扩展机型";
+    $("otherCountPill").textContent = list.length + " 条";
+
+    if (!list.length) {
+      $("tbodyOthers").innerHTML = '<tr class="empty-row"><td colspan="7">没有匹配的扩展机型。</td></tr>';
+      return;
+    }
+
+    $("tbodyOthers").innerHTML = list.map((x) => {
+      const evidence = x.needVerify
+        ? '<span class="tag tag-amber">' + esc(x.evidence || "需核实") + "</span>"
+        : '<span class="tag tag-green">' + esc(x.evidence || "明确参数") + "</span>";
+      const sources = (x.sources || []).slice(0, 2).map((u) =>
+        '<a href="' + esc(u) + '" target="_blank" rel="noopener">来源</a>'
+      ).join(" ") || "—";
+      return "<tr>" +
+        "<td>" + esc(x.maker) + "</td>" +
+        '<td class="cell-strong">' + esc(x.brand) + '<div class="cell-sub">' + esc(x.model) + "</div></td>" +
+        '<td class="num">' + esc(cutLabel(x)) + "</td>" +
+        "<td>" + evidence + "</td>" +
+        '<td class="clamp-2" title="' + esc(x.keyParams) + '">' + esc(short(x.keyParams, 62)) + "</td>" +
+        "<td>" + esc(short(x.price, 32)) + "</td>" +
+        "<td>" + sources + "</td>" +
+        "</tr>";
+    }).join("");
+  }
+
+  function renderUpdates() {
+    $("resultCount").textContent = "共 " + LOGS.length + " 条更新记录";
+    if (!LOGS.length) {
+      $("logList").innerHTML = '<div class="empty-row">暂无更新日志。</div>';
+      return;
+    }
+    $("logList").innerHTML = LOGS.map((log) => {
+      const cls = log.kind === "web" ? "web" : (log.kind === "error" ? "error" : "");
+      const lines = log.lines.map((line) => "<li>" + esc(line) + "</li>").join("");
+      return '<div class="log-item ' + cls + '">' +
+        '<div class="log-time">' + esc(log.runAt || "时间未记录") + "</div>" +
+        '<div class="log-title">' + esc(log.title) + "</div>" +
+        '<div class="log-body"><ul>' + lines + "</ul></div>" +
+        "</div>";
+    }).join("");
+  }
+
+  function sourceFor(x, keys) {
+    const fs = x.fieldSources || {};
+    for (const key of keys) {
+      if (fs[key] && fs[key].source) return fs[key];
+    }
+    return null;
+  }
+
+  function linkify(text) {
+    return String(text || "").split(/(https?:\/\/[^\s；;，,）)]+)/).map((part) => {
+      return /^https?:\/\//.test(part)
+        ? '<a href="' + esc(part) + '" target="_blank" rel="noopener">' + esc(part) + "</a>"
+        : esc(part);
+    }).join("");
   }
 
   function openDetail(id) {
-    const x = DATA.models.find(m => m.id === id);
+    const x = (DATA.models || []).find((m) => m.id === id);
     if (!x) return;
-    $("dBrand").textContent = x.brand + (x.group === "ours" ? " · 我方" : " · 竞品");
-    $("dModel").textContent = x.model;
 
+    $("dBrand").textContent = x.brand + (x.group === "ours" ? " · 我方品牌" : " · 竞品");
+    $("dModel").textContent = x.model;
+    $("dSub").textContent = "割幅 " + cutLabel(x) + " mm · " + (x.hasMissing ? "含待核实字段" : "参数完整");
+
+    const direct = (x.photos || []).filter(isImageUrl);
+    const pages = (x.photos || []).filter((u) => !isImageUrl(u));
     let html = "";
-    if (x.photos && x.photos.length) {
-      html += `<div class="section-title">照片</div><div class="photo-strip">` +
-        x.photos.map(u => `<img src="${esc(u)}" alt="整机照片" loading="lazy" onerror="this.style.display='none'">`).join("") + `</div>`;
+
+    if (direct.length || pages.length) {
+      html += '<div class="section-title">照片 / 图文来源</div><div class="photo-strip">';
+      direct.forEach((u) => {
+        html += '<img class="detail-photo" src="' + esc(u) + '" alt="' + esc(x.model) + '照片" loading="lazy" data-zoom>';
+      });
+      pages.forEach((u) => {
+        html += '<a class="photo-chip" href="' + esc(u) + '" target="_blank" rel="noopener" title="' + esc(u) + '">' + esc(short(u, 46)) + "</a>";
+      });
+      html += "</div>";
     }
-    html += `<div class="section-title">核心参数</div>`;
-    const core = [
-      ["割幅(mm)", x.cutWidthText], ["工作状态外形尺寸(mm)", x.dimensions], ["整机质量(kg)", x.mass],
-      ["发动机品牌", x.engineBrand], ["功率 kW", x.powerKw], ["功率 Ps", x.powerPs],
-      ["割台型式", x.cuttingHeader], ["喂入机构型式", x.feeding], ["籽粒破碎机构型式", x.kernelProcessor],
-      ["驱动方式", x.drive], ["导向轮轮胎", x.guideTire], ["驱动轮轮胎", x.driveTire],
-      ["料仓", x.bin], ["作业速度(km/h)", x.speed], ["设计切断长度(mm)", x.chopLength],
-      ["终端参考价格", x.price]
-    ];
-    core.forEach(([k, v]) => {
-      if (!v) v = "未公开/需核实";
-      html += `<div class="field"><div class="field-name">${esc(k)}</div><div class="field-value ${isMissing(v) ? 'missing' : ''}">${esc(v)}</div>`;
-      const fs = x.fieldSources && x.fieldSources[k];
-      if (fs && fs.source) html += `<div class="field-src">来源：${esc(fs.category || "")} ${linkify(fs.source)}</div>`;
-      html += `</div>`;
+
+    html += '<div class="section-title">核心参数与逐字段来源</div>';
+    CORE.forEach(([label, prop, keys]) => {
+      const value = fmt(x[prop]);
+      const fs = sourceFor(x, keys);
+      html += '<div class="field"><div class="field-name">' + esc(label) + "</div>" +
+        '<div class="field-value' + (isMissing(value) ? " missing" : "") + '">' + esc(value) + "</div>";
+      if (fs) {
+        html += '<div class="field-src">来源：' + esc(fs.category || "公开信息") + " " + linkify(fs.source) + "</div>";
+      }
+      html += "</div>";
     });
-    if (x.note) html += `<div class="field"><div class="field-name">备注 / 待核实</div><div class="field-value">${esc(x.note)}</div></div>`;
-    html += `<div class="section-title">全部来源链接</div>`;
+
+    if (x.note) {
+      html += '<div class="field"><div class="field-name">备注 / 待核实</div><div class="field-value">' + esc(x.note) + "</div></div>";
+    }
+
     const allSources = new Set();
-    Object.values(x.fieldSources || {}).forEach(fs => fs.source && allSources.add(fs.source));
-    (x.photos || []).forEach(u => allSources.add(u));
-    html += `<div class="field-value">${allSources.size ? [...allSources].map(u => linkify(u)).join("<br>") : "未公开/需核实"}</div>`;
+    Object.values(x.fieldSources || {}).forEach((fs) => { if (fs && fs.source) allSources.add(String(fs.source)); });
+    (x.photos || []).forEach((u) => allSources.add(String(u)));
+    html += '<div class="section-title">全部来源链接</div><div class="field"><div class="field-value">' +
+      (allSources.size ? [...allSources].map((u) => linkify(u)).join("<br>") : esc(MISSING)) +
+      "</div></div>";
 
     $("dBody").innerHTML = html;
+    wirePhotos($("dBody"));
     $("drawer").classList.remove("hidden");
     $("drawerMask").classList.remove("hidden");
   }
 
-  function linkify(text) {
-    return String(text).split(/(https?:\/\/[^\s；;，,）)]+)/).map(part =>
-      /^https?:\/\//.test(part) ? `<a href="${esc(part)}" target="_blank" rel="noopener">${esc(part)}</a>` : esc(part)
-    ).join("");
+  function closeDrawer() {
+    $("drawer").classList.add("hidden");
+    $("drawerMask").classList.add("hidden");
   }
 
-  function closeDrawer() { $("drawer").classList.add("hidden"); $("drawerMask").classList.add("hidden"); }
-  function openModal() { $("modalMask").classList.remove("hidden"); renderDrafts(); }
-  function closeModal() { $("modalMask").classList.add("hidden"); $("formMsg").textContent = ""; }
+  function openModal() {
+    $("modalMask").classList.remove("hidden");
+    renderDrafts();
+  }
+
+  function closeModal() {
+    $("modalMask").classList.add("hidden");
+    $("formMsg").textContent = "";
+  }
+
+  function readForm() {
+    const payload = Object.fromEntries(new FormData($("addForm")).entries());
+    payload.submittedAt = new Date().toISOString();
+    payload.target = "human-submission";
+    return payload;
+  }
 
   function submitForm(e) {
     e.preventDefault();
     const form = e.target;
-    const payload = Object.fromEntries(new FormData(form).entries());
-    payload.submittedAt = new Date().toISOString();
-    payload.target = "human-submission";
-
+    const payload = readForm();
     if (CFG.formEndpoint) {
       fetch(CFG.formEndpoint, {
         method: "POST",
         headers: { "Accept": "application/json", "Content-Type": "application/json" },
         body: JSON.stringify(payload)
-      }).then(r => {
-        $("formMsg").textContent = r.ok ? "已提交，等待审核合并。" : "提交失败（" + r.status + "），已存为本地草稿。";
-        if (!r.ok) saveDraftObj(payload);
-        form.reset();
-      }).catch(() => { $("formMsg").textContent = "网络错误，已存为本地草稿。"; saveDraftObj(payload); });
+      }).then((r) => {
+        if (r.ok) {
+          $("formMsg").textContent = "已提交，等待审核合并。";
+          form.reset();
+        } else {
+          saveDraftObj(payload);
+          $("formMsg").textContent = "提交失败（" + r.status + "），已存为本地草稿。";
+        }
+      }).catch(() => {
+        saveDraftObj(payload);
+        $("formMsg").textContent = "网络错误，已存为本地草稿。";
+      });
     } else {
       saveDraftObj(payload);
       $("formMsg").textContent = "未配置表单服务，已存为本地草稿。配置 config.js 的 formEndpoint 后可一键提交。";
@@ -200,39 +500,75 @@
   }
 
   function saveDraft() {
-    const payload = Object.fromEntries(new FormData($("addForm")).entries());
-    payload.submittedAt = new Date().toISOString();
-    saveDraftObj(payload);
+    saveDraftObj(readForm());
     $("formMsg").textContent = "已存本地草稿。";
   }
 
+  function loadDrafts() {
+    try {
+      const arr = JSON.parse(localStorage.getItem("yf_drafts") || "[]");
+      return Array.isArray(arr) ? arr : [];
+    } catch (e) {
+      return [];
+    }
+  }
+
   function saveDraftObj(obj) {
-    const drafts = JSON.parse(localStorage.getItem("yf_drafts") || "[]");
+    const drafts = loadDrafts();
     drafts.push(obj);
-    localStorage.setItem("yf_drafts", JSON.stringify(drafts));
+    try {
+      localStorage.setItem("yf_drafts", JSON.stringify(drafts));
+    } catch (e) {
+      $("formMsg").textContent = "浏览器禁止本地存储，草稿未能保留。";
+      return;
+    }
     renderDrafts();
   }
 
   function renderDrafts() {
-    const drafts = JSON.parse(localStorage.getItem("yf_drafts") || "[]");
-    $("draftsBox").innerHTML = `<div class="section-title">本地草稿（${drafts.length}）</div>` +
-      (drafts.length ? drafts.map((d, i) => `<div class="draft-item"><span>${esc(d.brand)} ${esc(d.model)}</span><button class="link-btn" data-i="${i}">删除</button></div>`).join("")
-        : `<div class="cell-sub">暂无草稿</div>`);
-    $("draftsBox").querySelectorAll(".link-btn").forEach(b => b.addEventListener("click", () => {
-      const arr = JSON.parse(localStorage.getItem("yf_drafts") || "[]");
-      arr.splice(parseInt(b.dataset.i, 10), 1);
-      localStorage.setItem("yf_drafts", JSON.stringify(arr));
-      renderDrafts();
-    }));
+    const drafts = loadDrafts();
+    $("draftsBox").innerHTML = '<div class="section-title">本地草稿（' + drafts.length + "）</div>" +
+      (drafts.length
+        ? drafts.map((d, i) => '<div class="draft-item"><span>' + esc(d.brand) + " " + esc(d.model) +
+          '</span><button class="link-btn" data-i="' + i + '">删除</button></div>').join("")
+        : '<div class="cell-sub">暂无草稿</div>');
+    $("draftsBox").querySelectorAll(".link-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const arr = loadDrafts();
+        arr.splice(parseInt(btn.dataset.i, 10), 1);
+        localStorage.setItem("yf_drafts", JSON.stringify(arr));
+        renderDrafts();
+      });
+    });
   }
 
-  function exportJson() {
-    const blob = new Blob([JSON.stringify(filtered(), null, 2)], { type: "application/json" });
+  function exportCurrent() {
+    let items;
+    let name;
+    if (view === "others") {
+      items = filteredOthers();
+      name = "others";
+    } else if (view === "updates") {
+      items = LOGS;
+      name = "updates";
+    } else {
+      items = filteredModels();
+      name = "models";
+    }
+    const out = {
+      exportedAt: new Date().toISOString(),
+      scope: DATA.meta.scope || "",
+      view: name,
+      count: items.length,
+      items: items
+    };
+    const blob = new Blob([JSON.stringify(out, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = "竞品筛选结果.json";
+    a.href = url;
+    a.download = "青贮竞品_" + name + "_" + new Date().toISOString().slice(0, 10) + ".json";
     a.click();
-    URL.revokeObjectURL(a.href);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
   load();
