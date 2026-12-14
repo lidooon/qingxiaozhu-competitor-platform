@@ -56,7 +56,7 @@ def collect_files():
         if rel_dir == ".":
             rel_dir = ""
         for fn in filenames:
-            if fn.startswith(".") and fn != ".gitignore":
+            if fn.startswith(".") and fn not in {".gitignore", ".nojekyll"}:
                 continue
             full = os.path.join(dirpath, fn)
             rel = os.path.join(rel_dir, fn).replace("\\", "/") if rel_dir else fn
