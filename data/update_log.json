@@ -1,0 +1,35 @@
+[
+  {
+    "runAt": "2026-12-14 10:16:23",
+    "sourcesChecked": 9,
+    "changes": [],
+    "errors": [
+      "抓取失败 https://item.nongji360.com/47226：HTTPError"
+    ]
+  },
+  {
+    "runAt": "2026-12-14 09:54:52",
+    "sourcesChecked": 9,
+    "changes": [],
+    "errors": [
+      "抓取失败 http://www.xjjxy.com.cn/p2/1769921.html：HTTPError"
+    ]
+  },
+  {
+    "runAt": "2026-12-14 09:54:29",
+    "sourcesChecked": 9,
+    "changes": [],
+    "errors": [
+      "未匹配到型号：九方泰禾（迪马牧王） 4QZ-2600（来源 https://www.nongjitong.com/product/jotec_2400_corn_harvester.html）"
+    ]
+  },
+  {
+    "runAt": "2026-12-14 09:54:15",
+    "sourcesChecked": 9,
+    "changes": [],
+    "errors": [
+      "未匹配到型号：九方泰禾（迪马牧王） 4QZ-2600（来源 https://www.nongjitong.com/product/jotec_2400_corn_harvester.html）",
+      "抓取失败 http://www.xjjxy.com.cn/p2/1769921.html：HTTPError"
+    ]
+  }
+]
