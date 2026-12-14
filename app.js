@@ -9,6 +9,11 @@
   const MERGE_LOG_URL = CFG.mergeLogUrl || "data/merge_log.json";
   const MISSING = "未公开/需核实";
   const IMAGE_RE = /\.(?:jpe?g|png|webp|gif)(?:![^?#]*)?(?:[?#][^\s]*)?$/i;
+  const BANDS = [
+    { key: "2.0-2.6", label: "2米–2.6米（不含）", short: "2.0–2.6m", lo: 2000, hi: 2600 },
+    { key: "2.6-3.0", label: "2.6米–3米（不含）", short: "2.6–3.0m", lo: 2600, hi: 3000 },
+    { key: "3.0+", label: "3米以上", short: "≥3.0m", lo: 3000, hi: 99999 }
+  ];
 
   const CORE = [
     ["品牌", "brand", ["品牌"]],
@@ -35,6 +40,7 @@
   let DATA = { meta: {}, models: [], others: [] };
   let LOGS = [];
   let view = "models";
+  let activeBand = "2.6-3.0";
 
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({
@@ -114,10 +120,14 @@
         if (e.updated && e.updated.length) lines.push("更新 " + e.updated.length + " 个：" + joinList(e.updated, 8));
         if (e.skipped && e.skipped.length) lines.push("跳过 " + e.skipped.length + " 个：" + joinList(e.skipped, 6));
         if (e.note) lines.push("说明：" + e.note);
+        const titles = {
+          web: "网络补充合并 · 新型号与照片",
+          bands: "割幅区间扩展 · 新增 2米–2.6米 与 3米以上机型"
+        };
         logs.push({
           runAt: e.runAt || "",
           kind: kind,
-          title: kind === "web" ? "网络补充合并 · 新型号与照片" : "用户 Excel 合并 · 自有调研数据",
+          title: titles[kind] || "用户 Excel 合并 · 自有调研数据",
           lines: lines.length ? lines : ["无变更"]
         });
       });
@@ -137,6 +147,7 @@
     $("footNote").textContent = (m.disclaimer || "") + " 自动采集每日执行；人工录入需配置表单服务后进入审核队列。";
 
     renderKpis();
+    applyBandUi();
     fillSelect("fBrand", uniqueSorted(models.map((x) => x.brand)));
     fillSelect("fHeader", uniqueSorted(models.map((x) => x.cuttingHeader).filter(Boolean)));
     fillSelect("fProcessor", uniqueSorted(models.map((x) => x.kernelProcessor).filter(Boolean)));
@@ -158,29 +169,104 @@
     });
   }
 
+  function bandOf(x) {
+    if (x.cutBand) return x.cutBand;
+    const n = cutVal(x);
+    if (n === null) return "";
+    if (n < 2600) return "2.0-2.6";
+    if (n < 3000) return "2.6-3.0";
+    return "3.0+";
+  }
+
+  function bandCount(key) {
+    return (DATA.models || []).filter((x) => bandOf(x) === key).length;
+  }
+
+  function bandText(key) {
+    const b = BANDS.find((x) => x.key === key);
+    return b ? b.label : key;
+  }
+
   function renderKpis() {
     const models = DATA.models || [];
     const items = [
-      [DATA.meta.modelCount || models.length, "收录机型", "2600 ≤ 割幅 < 3000 mm"],
-      [new Set(models.map((x) => x.brand)).size, "覆盖品牌", "含我方与竞品"],
-      [models.filter((x) => x.group === "ours").length, "我方机型", DATA.meta.ourBrand || "五征"],
-      [models.filter((x) => (x.photos || []).length).length, "有照片/图文源", "逐机型可追溯"],
-      [models.filter((x) => x.hasMissing).length, "含待核实字段", "字段级标注来源"]
+      { n: DATA.meta.modelCount || models.length, label: "收录机型", sub: "三大割幅区间合计", key: "all" }
     ];
-    $("kpis").innerHTML = items.map(([n, label, sub]) =>
-      '<div class="kpi"><div class="kpi-value">' + esc(n) + '</div><div class="kpi-label">' +
-      esc(label) + '</div><div class="kpi-sub">' + esc(sub) + '</div></div>'
+    BANDS.forEach((b) => {
+      items.push({
+        n: bandCount(b.key),
+        label: b.label,
+        sub: b.key === "3.0+" ? "割幅 ≥ 3000 mm" :
+          (b.key === "2.0-2.6" ? "2000 ≤ 割幅 < 2600 mm" : "2600 ≤ 割幅 < 3000 mm"),
+        key: b.key,
+        clickable: true
+      });
+    });
+    items.push(
+      { n: models.filter((x) => x.group === "ours").length, label: "我方机型", sub: DATA.meta.ourBrand || "五征" },
+      { n: models.filter((x) => (x.photos || []).length).length, label: "有照片/图文源", sub: "逐机型可追溯" },
+      { n: models.filter((x) => x.hasMissing).length, label: "含待核实字段", sub: "字段级标注来源" }
+    );
+    $("kpis").innerHTML = items.map((it) =>
+      '<div class="kpi' + (it.clickable ? ' kpi-clickable' : '') +
+      (it.key === activeBand ? ' selected' : '') + '"' +
+      (it.clickable ? ' data-band="' + esc(it.key) + '" role="button" tabindex="0"' : '') + '>' +
+      '<div class="kpi-value">' + esc(it.n) + '</div><div class="kpi-label">' +
+      esc(it.label) + '</div><div class="kpi-sub">' + esc(it.sub) + '</div></div>'
     ).join("");
+
+    $("kpis").querySelectorAll("[data-band]").forEach((el) => {
+      const go = () => {
+        const b = BANDS.find((x) => x.key === el.dataset.band);
+        if (b) setBand(b.key, b.lo, b.hi);
+      };
+      el.addEventListener("click", go);
+      el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+    });
+  }
+
+  function applyBandUi() {
+    const b = BANDS.find((x) => x.key === activeBand);
+    document.querySelectorAll("#bandTabs .band-btn").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.band === activeBand);
+    });
+    $("bandHint").textContent = b
+      ? ("当前区间：" + b.label + " · " + bandCount(b.key) + " 个机型")
+      : "自定义割幅区间（未落入标准三区间）";
+  }
+
+  function setBand(key, lo, hi) {
+    activeBand = key;
+    $("cutMin").value = lo;
+    $("cutMax").value = hi;
+    applyBandUi();
+    renderKpis();
+    render();
   }
 
   function bindEvents() {
     document.querySelectorAll(".nav-btn").forEach((btn) => {
       btn.addEventListener("click", () => setView(btn.dataset.view));
     });
+    document.querySelectorAll("#bandTabs .band-btn").forEach((btn) => {
+      btn.addEventListener("click", () => setBand(btn.dataset.band, btn.dataset.lo, btn.dataset.hi));
+    });
     ["search", "fBrand", "fHeader", "fProcessor", "fOurs", "fComplete", "fPhoto", "cutMin", "cutMax"].forEach((id) => {
       const el = $(id);
       el.addEventListener("input", render);
       el.addEventListener("change", render);
+    });
+    ["cutMin", "cutMax"].forEach((id) => {
+      $(id).addEventListener("input", () => {
+        activeBand = "";
+        applyBandUi();
+        renderKpis();
+      });
+      $(id).addEventListener("change", () => {
+        activeBand = "";
+        applyBandUi();
+        renderKpis();
+      });
     });
     $("btnReset").addEventListener("click", () => {
       $("search").value = "";
@@ -190,9 +276,7 @@
       $("fOurs").checked = false;
       $("fComplete").checked = false;
       $("fPhoto").checked = false;
-      $("cutMin").value = 2600;
-      $("cutMax").value = 3000;
-      render();
+      setBand("2.6-3.0", 2600, 3000);
     });
     $("btnExport").addEventListener("click", exportCurrent);
     $("btnAdd").addEventListener("click", openModal);
@@ -304,6 +388,9 @@
     const list = filteredModels();
     $("resultCount").textContent = "共 " + list.length + " / " + (DATA.models || []).length + " 条主销机型";
     $("modelCountPill").textContent = list.length + " 条";
+    const b = BANDS.find((x) => x.key === activeBand);
+    $("tableScopeHint").textContent = "当前割幅：" + (b ? b.label : "自定义区间") +
+      " ｜ 列标题沿用用户 Excel；点击型号下方的“详情”查看完整字段与来源";
 
     if (!list.length) {
       $("tbody").innerHTML = '<tr class="empty-row"><td colspan="20">没有匹配的机型，请放宽筛选条件。</td></tr>';
@@ -384,7 +471,7 @@
       return;
     }
     $("logList").innerHTML = LOGS.map((log) => {
-      const cls = log.kind === "web" ? "web" : (log.kind === "error" ? "error" : "");
+      const cls = (log.kind === "web" || log.kind === "bands") ? "web" : (log.kind === "error" ? "error" : "");
       const lines = log.lines.map((line) => "<li>" + esc(line) + "</li>").join("");
       return '<div class="log-item ' + cls + '">' +
         '<div class="log-time">' + esc(log.runAt || "时间未记录") + "</div>" +
@@ -568,9 +655,11 @@
       items = filteredModels();
       name = "models";
     }
+    const b = BANDS.find((x) => x.key === activeBand);
     const out = {
       exportedAt: new Date().toISOString(),
       scope: DATA.meta.scope || "",
+      band: b ? b.label : "自定义区间",
       view: name,
       count: items.length,
       items: items

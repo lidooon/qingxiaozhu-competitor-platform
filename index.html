@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>青贮机械竞品情报中心 · 自走式青饲料收获机</title>
-<link rel="stylesheet" href="styles.css?v=20261214c">
+<link rel="stylesheet" href="styles.css?v=20261214d">
 <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
 </head>
 <body>
@@ -14,7 +14,7 @@
   <div class="topbar-inner">
     <div class="brand">
       <div class="brand-logo">
-        <img src="assets/wuzheng-logo.png?v=20261214c" alt="五征">
+        <img src="assets/wuzheng-logo.png?v=20261214d" alt="五征">
       </div>
       <div class="brand-text">
         <div class="brand-title">青贮机械竞品情报中心</div>
@@ -40,8 +40,8 @@
   <div class="hero-content">
     <div class="hero-head">
       <div>
-        <div class="eyebrow">MARKET INTELLIGENCE / 割幅区间 2600–3000 mm</div>
-        <h1>青贮收获机竞品参数与照片<small>一屏掌握</small></h1>
+        <div class="eyebrow">MARKET INTELLIGENCE / 割幅 2m–2.6m · 2.6m–3m · 3m以上</div>
+        <h1>青贮收获机竞品参数与照片<small>三大割幅区间一屏掌握</small></h1>
         <p id="metaLine">数据加载中…</p>
       </div>
       <div class="our-brand-chip">
@@ -63,6 +63,17 @@
       <span class="hint" id="resultCount"></span>
       <button class="btn btn-text" id="btnReset">重置条件</button>
     </div>
+    <!-- 三大割幅区间切换 -->
+    <div class="band-bar">
+      <span class="band-label">割幅区间</span>
+      <div class="band-tabs" id="bandTabs">
+        <button class="band-btn" data-band="all" data-lo="0" data-hi="99999">全部机型</button>
+        <button class="band-btn" data-band="2.0-2.6" data-lo="2000" data-hi="2600">2米–2.6米（不含）</button>
+        <button class="band-btn active" data-band="2.6-3.0" data-lo="2600" data-hi="3000">2.6米–3米（不含）</button>
+        <button class="band-btn" data-band="3.0+" data-lo="3000" data-hi="99999">3米以上</button>
+      </div>
+      <span class="band-hint" id="bandHint">当前按用户 Excel 主口径展示</span>
+    </div>
     <div class="filters">
       <div class="filter search-filter">
         <label>关键词检索</label>
@@ -81,7 +92,7 @@
         <select id="fProcessor" class="input"><option value="">全部机构</option></select>
       </div>
       <div class="filter range-filter">
-        <label>割幅区间 (mm)</label>
+        <label>精细割幅 (mm) · 可覆盖区间</label>
         <div class="range">
           <input id="cutMin" class="input" type="number" value="2600" min="0" step="10">
           <span>—</span>
@@ -103,7 +114,7 @@
     <div class="table-card">
       <div class="table-head-bar">
         <h2>主销机型参数对比 <span class="count-pill" id="modelCountPill"></span></h2>
-        <span class="hint">列标题沿用用户 Excel；点击型号下方的“详情”查看完整字段与来源</span>
+        <span class="hint" id="tableScopeHint">列标题沿用用户 Excel；点击型号下方的“详情”查看完整字段与来源</span>
       </div>
       <div class="table-scroll">
         <table class="grid" id="grid">
@@ -193,7 +204,7 @@
         <div class="form-grid">
           <label>品牌 / 厂商<input class="input" name="brand" required placeholder="如：某农机"></label>
           <label>型号<input class="input" name="model" required placeholder="如：4QZ-2700"></label>
-          <label>割幅 (mm)<input class="input" name="cutWidth" type="number" min="2600" max="2999" required></label>
+          <label>割幅 (mm)<input class="input" name="cutWidth" type="number" min="2000" step="10" required></label>
           <label>发动机品牌<input class="input" name="engineBrand"></label>
           <label>功率 kW<input class="input" name="powerKw" type="number" step="0.1"></label>
           <label>功率 Ps<input class="input" name="powerPs" type="number" step="0.1"></label>
@@ -215,7 +226,7 @@
   </div>
 </div>
 
-<script src="config.js?v=20261214c"></script>
-<script src="app.js?v=20261214c"></script>
+<script src="config.js?v=20261214d"></script>
+<script src="app.js?v=20261214d"></script>
 </body>
 </html>
