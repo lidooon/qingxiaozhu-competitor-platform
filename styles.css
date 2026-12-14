@@ -447,12 +447,13 @@ button, input, select, textarea { font: inherit; }
 .cell-strong { font-weight: 700; color: var(--forest-900); }
 .cell-sub { color: var(--muted); font-size: 11px; margin-top: 2px; }
 .missing { color: var(--amber-deep); }
-.clamp-2 {
+.clamp-2, .clamp-3 {
   display: -webkit-box;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
   overflow: hidden;
 }
+.clamp-2 { -webkit-line-clamp: 2; }
+.clamp-3 { -webkit-line-clamp: 3; }
 .tag {
   display: inline-block;
   padding: 2px 7px;

@@ -363,9 +363,9 @@
     else renderModels();
   }
 
-  function clampCell(value, title, n) {
+  function clampCell(value, title, n, lines) {
     const full = title === undefined ? value : title;
-    return '<td class="clamp-cell" title="' + esc(full) + '"><div class="clamp-2">' +
+    return '<td class="clamp-cell" title="' + esc(full) + '"><div class="clamp-' + (lines || 2) + '">' +
       esc(short(value, n || 60)) + "</div></td>";
   }
 
@@ -435,7 +435,7 @@
         lastGroup = g;
       }
       const hidden = collapsedGroups.has(g) ? " group-collapsed" : "";
-      const power = fmt(x.powerKw) + " / " + fmt(x.powerPs);
+      const power = fmt(x.powerKw) + " / " + String(fmt(x.powerPs)).replace(/（按[^）]*）/g, "");
       const fourWheel = x.fourWheelDrive || MISSING;
       const sub = x.sourceKind === "others"
         ? '<div class="cell-sub">扩展机型 · ' + esc(x.evidence || "需核实") + "</div>" : "";
@@ -447,8 +447,8 @@
           '<button class="link-btn model-detail" data-id="' + esc(x.id) + '">详情</button></td>' +
         clampCell(fmt(x.dimensions), x.dimensions, 44) +
         '<td class="num">' + esc(fmt(x.mass)) + "</td>" +
-        clampCell(fmt(x.engineBrand), x.engineBrand, 40) +
-        clampCell(power, power, 24) +
+        clampCell(fmt(x.engineBrand), x.engineBrand, 60, 3) +
+        clampCell(power, power, 30) +
         '<td class="num">' + esc(cutLabel(x)) + "</td>" +
         clampCell(fmt(x.cuttingHeader), x.cuttingHeader, 34) +
         clampCell(fmt(x.feeding), x.feeding, 30) +
