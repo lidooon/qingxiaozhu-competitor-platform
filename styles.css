@@ -380,7 +380,7 @@ button, input, select, textarea { font: inherit; }
 .table-scroll { overflow: auto; max-height: 72vh; }
 .grid { width: 100%; min-width: 1240px; border-collapse: separate; border-spacing: 0; font-size: 12.5px; }
 .grid#grid { min-width: 2360px; table-layout: fixed; }
-.grid#grid thead th { white-space: normal; }
+.grid#grid thead th { white-space: normal; text-align: center; vertical-align: middle; }
 .grid#grid td:nth-child(n+18) { padding: 8px 4px; }
 .model-detail { display: block; margin-top: 2px; padding-left: 0; }
 .clamp-cell { max-width: none; }
