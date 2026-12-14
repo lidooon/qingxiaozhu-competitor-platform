@@ -1,0 +1,3171 @@
+{
+  "meta": {
+    "title": "自走式青饲料收获机竞品信息平台",
+    "scope": "割幅 2600 mm ≤ 割幅 < 3000 mm",
+    "ourBrand": "五征",
+    "updatedAt": "2026-12-14 10:16",
+    "modelCount": 22,
+    "otherCount": 30,
+    "missingMarker": "未公开/需核实",
+    "disclaimer": "数据来自厂家官网、农机补贴目录/投档平台、行业媒体、经销商报价与照片链接；缺失字段标注“未公开/需核实”，不构成采购建议。",
+    "lastAutoCollect": "2026-12-14 10:16:23"
+  },
+  "models": [
+    {
+      "id": "五征-4QZ-M2600-M260A",
+      "brand": "五征",
+      "model": "4QZ-M2600 / M260A",
+      "group": "ours",
+      "cutWidth": 2600.0,
+      "cutWidthText": "2600",
+      "dimensions": "7500×2775×5500（运输态7500×2775×3400）；另一版本7485×2800×3100（投档页）",
+      "mass": "8400",
+      "engineBrand": "玉柴（型号A08）",
+      "powerKw": "235",
+      "powerPs": "320",
+      "cuttingHeader": "直切割台 / 圆盘式割刀，可换多种割台",
+      "feeding": "喂入辊，5个",
+      "kernelProcessor": "对辊式，破碎率98%以上",
+      "drive": "液压驱动；手动变速；盘式制动",
+      "guideTire": "12.5/80-18（商品页）；11.2-20（投档页），两版本冲突需核实",
+      "driveTire": "480/70R24（商品页）；15-24（投档页），两版本冲突需核实",
+      "bin": "无传统料仓（收获打捆一体、直接出捆）；草捆约Φ1000×850 mm、单捆约500 kg；卸料高度未公开/需核实",
+      "speed": "2-8（商品页）；0-10（投档页），两版本冲突需核实",
+      "chopLength": "17 mm；是否可调及范围未公开/需核实",
+      "price": "未公开/需核实（厂商页均标“面议”，未见补贴公示成交价）",
+      "photos": [
+        "https://item.nongji360.com/110491",
+        "http://mp.weixin.qq.com/s?__biz=MzIwNTc3NDM2Mg==&mid=2247498615&idx=1&sn=07f37f70dc9fea87853d1f59ac474211",
+        "http://www.came.net.cn/secondLevelPage/info/314/212200"
+      ],
+      "note": "我方基线；收获打捆一体机；存在两套互相矛盾的参数版本，需向厂家核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "五征（山东五征集团有限公司）",
+          "category": "行业媒体",
+          "source": "农机360网 https://item.nongji360.com/110491"
+        },
+        "型号": {
+          "content": "4QZ-M2600 / M260A（商品页标M260A，参数表标4QZ-M2600）",
+          "category": "行业媒体",
+          "source": "农机360网 https://item.nongji360.com/110491"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "7500×2775×5500（运输态7500×2775×3400）；另一版本7485×2800×3100（投档页）",
+          "category": "行业媒体",
+          "source": "农机360网商品页 https://item.nongji360.com/110491；投档参数 https://wd.nongji360.com/product/view?id=108392&type=20"
+        },
+        "整机质量（kg）": {
+          "content": "8400（商品页）；投档页未列",
+          "category": "行业媒体",
+          "source": "农机360网 https://item.nongji360.com/110491"
+        },
+        "发动机品牌": {
+          "content": "玉柴（型号A08）",
+          "category": "行业媒体",
+          "source": "农机360网 https://item.nongji360.com/110491"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "235 kW / 320 Ps（商品页）；投档页及厂商公众号206 kW（Ps未标，约280 Ps为换算值，非原文）",
+          "category": "行业媒体",
+          "source": "农机360网 https://item.nongji360.com/110491；五征集团公众号 http://mp.weixin.qq.com/s?__biz=MzIwNTc3NDM2Mg==&mid=2247498365&idx=1&sn=09b07a1dcf68020a8f4c02637c967bdd"
+        },
+        "割幅（mm）": {
+          "content": "2600（原文“工作幅宽两米六”）",
+          "category": "行业媒体",
+          "source": "农机360网 https://item.nongji360.com/110491；五征集团公众号（同上）"
+        },
+        "割台型式": {
+          "content": "直切割台 / 圆盘式割刀，可换多种割台",
+          "category": "行业媒体",
+          "source": "农机360网投档参数 https://wd.nongji360.com/product/view?id=108392&type=20"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，5个",
+          "category": "行业媒体",
+          "source": "农机360网 https://item.nongji360.com/110491；投档参数（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式，破碎率98%以上",
+          "category": "行业媒体",
+          "source": "农机360网（同上）；中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/314/212200"
+        },
+        "驱动方式": {
+          "content": "液压驱动；手动变速；盘式制动",
+          "category": "行业媒体",
+          "source": "农机360网（同上两页）"
+        },
+        "导向轮轮胎规格": {
+          "content": "12.5/80-18（商品页）；11.2-20（投档页），两版本冲突需核实",
+          "category": "行业媒体",
+          "source": "农机360网商品页 https://item.nongji360.com/110491；投档页 https://wd.nongji360.com/product/view?id=108392&type=20"
+        },
+        "驱动轮轮胎规格": {
+          "content": "480/70R24（商品页）；15-24（投档页），两版本冲突需核实",
+          "category": "行业媒体",
+          "source": "同上两页"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "无传统料仓（收获打捆一体、直接出捆）；草捆约Φ1000×850 mm、单捆约500 kg；卸料高度未公开/需核实",
+          "category": "行业媒体",
+          "source": "五征集团公众号 http://mp.weixin.qq.com/s?__biz=MzIwNTc3NDM2Mg==&mid=2247498365&idx=1&sn=09b07a1dcf68020a8f4c02637c967bdd"
+        },
+        "作业速度范围（km/h）": {
+          "content": "2-8（商品页）；0-10（投档页），两版本冲突需核实",
+          "category": "行业媒体",
+          "source": "农机360网（同上两页）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "17 mm；是否可调及范围未公开/需核实",
+          "category": "行业媒体",
+          "source": "农机360网（同上两页）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开/需核实（厂商页均标“面议”，未见补贴公示成交价）",
+          "category": "行业媒体",
+          "source": "农机360网 https://item.nongji360.com/110491"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "农机360产品页（含整机图）；厂商实机演示文章；展会报道",
+          "category": "照片链接",
+          "source": "https://item.nongji360.com/110491 ；http://mp.weixin.qq.com/s?__biz=MzIwNTc3NDM2Mg==&mid=2247498615&idx=1&sn=07f37f70dc9fea87853d1f59ac474211 ；http://www.came.net.cn/secondLevelPage/info/314/212200"
+        }
+      }
+    },
+    {
+      "id": "五征-4QZ-2600",
+      "brand": "五征",
+      "model": "4QZ-2600",
+      "group": "ours",
+      "cutWidth": 2600.0,
+      "cutWidthText": "2600",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "玉柴",
+      "powerKw": "1",
+      "powerPs": "320",
+      "cuttingHeader": "2.6 m下传动圆盘割台，齿轮箱传动；可换割台适配玉米/甜高粱/皇竹草",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "对辊式，破碎率97%-98%",
+      "drive": "标配机械四驱、静液压无级变速行走、子午线轮胎",
+      "guideTire": "未公开/需核实（仅知“子午线轮胎”）",
+      "driveTire": "未公开/需核实",
+      "bin": "有，5.5 m³，可二次升降；抛送筒200°旋转、抛送高度4.2 m、最远5 m；卸料高度未明确公开",
+      "speed": "未公开/需核实",
+      "chopLength": "20片人字型双排动刀+可翻转双面定刀，怠速磨刀；切断长度数值及可调范围未公开/需核实",
+      "price": "未公开/需核实",
+      "photos": [
+        "http://mp.weixin.qq.com/s?__biz=MjM5OTEwMTUzNA==&mid=2650813451&idx=2&sn=4067feee7eb6e163530e42d7fb601504"
+      ],
+      "note": "我方基线；2026年新推传统抛送式（带料仓），多数参数未公开",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "五征（山东五征集团）",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号 http://mp.weixin.qq.com/s?__biz=MjM5OTEwMTUzNA==&mid=2650813066&idx=1&sn=8a14ce958a221c8ac140d9658134949a"
+        },
+        "型号": {
+          "content": "4QZ-2600（2026抛送式）",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "发动机品牌": {
+          "content": "玉柴",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "320 Ps（国四）；kW原文未标（按1 kW≈1.36 Ps换算约235 kW，原文未标注）",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "割幅（mm）": {
+          "content": "2600（2.6 m下传动圆盘割台）",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "割台型式": {
+          "content": "2.6 m下传动圆盘割台，齿轮箱传动；可换割台适配玉米/甜高粱/皇竹草",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式，破碎率97%-98%",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "驱动方式": {
+          "content": "标配机械四驱、静液压无级变速行走、子午线轮胎",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实（仅知“子午线轮胎”）",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "有，5.5 m³，可二次升降；抛送筒200°旋转、抛送高度4.2 m、最远5 m；卸料高度未明确公开",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "20片人字型双排动刀+可翻转双面定刀，怠速磨刀；切断长度数值及可调范围未公开/需核实",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "实机作业照片见北方农业机械演示会报道页面",
+          "category": "照片链接",
+          "source": "http://mp.weixin.qq.com/s?__biz=MjM5OTEwMTUzNA==&mid=2650813451&idx=2&sn=4067feee7eb6e163530e42d7fb601504"
+        }
+      }
+    },
+    {
+      "id": "豫东-9QZS-2650A-G4",
+      "brand": "豫东",
+      "model": "9QZS-2650A(G4)",
+      "group": "competitor",
+      "cutWidth": 2650.0,
+      "cutWidthText": "2650",
+      "dimensions": "7200×2800×5130",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实（行业稿称G4系列可选潍柴、东方红等，未确认到本型号）",
+      "powerKw": "139.8",
+      "powerPs": "190",
+      "cuttingHeader": "直切割台；圆盘式割刀（2个圆盘，即双圆盘式）",
+      "feeding": "喂入辊，5辊",
+      "kernelProcessor": "揉搓板式（投档概览标注“无或非对辊式”）",
+      "drive": "液压驱动；手动变速",
+      "guideTire": "10.0/75-15.3",
+      "driveTire": "15-24",
+      "bin": "未公开/需核实",
+      "speed": "2～10",
+      "chopLength": "2～20，可调",
+      "price": "36.8万元（陕西渭南经销商报价；页面未标注年份，抓取时间2026-12，未注明是否含补贴）",
+      "photos": [
+        "https://a.img.s105.cn/UploadFiles/product/2022/5/202205311416546582.png!content.jpg",
+        "https://www.nongjitong.com/dealer/kaideruixin/524752.html"
+      ],
+      "note": "新乡市豫东轻工机械，品牌“豫东农牧/农牧”；2026版国四",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "豫东农牧（新乡市豫东轻工机械有限公司）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网2026版投档参数 https://m.nongjige.com/showinfo-361-169876-0.html"
+        },
+        "型号": {
+          "content": "9QZS-2650A(G4)",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网（同上）"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "7200×2800×5130",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网（同上）"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网（同上，投档参数未列该项）"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实（行业稿称G4系列可选潍柴、东方红等，未确认到本型号）",
+          "category": "行业媒体",
+          "source": "嘉鱼文旅云 http://jywl.cnjiayu.com.cn/hyzx/article-qyll-3864426.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "139.8 kW ≈ 190 Ps（Ps为按1 kW≈1.36换算；原表仅给kW）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网（同上）"
+        },
+        "割幅（mm）": {
+          "content": "2650",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网（同上）"
+        },
+        "割台型式": {
+          "content": "直切割台；圆盘式割刀（2个圆盘，即双圆盘式）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网（同上）"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，5辊",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "揉搓板式（投档概览标注“无或非对辊式”）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网（同上）"
+        },
+        "驱动方式": {
+          "content": "液压驱动；手动变速",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "10.0/75-15.3",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网（同上）"
+        },
+        "驱动轮轮胎规格": {
+          "content": "15-24",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网（同上，投档参数未列）"
+        },
+        "作业速度范围（km/h）": {
+          "content": "2～10",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "2～20，可调",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "36.8万元（陕西渭南经销商报价；页面未标注年份，抓取时间2026-12，未注明是否含补贴）",
+          "category": "经销商报价",
+          "source": "农机通经销商页 https://www.nongjitong.com/dealer/kaideruixin/524752.html"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "豫东农牧9QZS-2650A型自走式青饲料收获机产品图",
+          "category": "照片链接",
+          "source": "https://a.img.s105.cn/UploadFiles/product/2022/5/202205311416546582.png!content.jpg ；页面 https://www.nongjitong.com/dealer/kaideruixin/524752.html"
+        }
+      }
+    },
+    {
+      "id": "豫东-9QZS-2900-G4",
+      "brand": "豫东",
+      "model": "9QZS-2900(G4)",
+      "group": "competitor",
+      "cutWidth": 2800.0,
+      "cutWidthText": "2800",
+      "dimensions": "6400×2950×5620",
+      "mass": "8200",
+      "engineBrand": "未公开/需核实（厂商称可选潍柴、东方红等，未确认到本型号）",
+      "powerKw": "228",
+      "powerPs": "310",
+      "cuttingHeader": "圆盘式（同系列9QZS-2900为双圆盘式收割台，G4页面未单独注明，需核实）",
+      "feeding": "“喂入系统加宽”（G4）；老款为上下两层浮动喂入辊、压扁输送，辊数未公开/需核实",
+      "kernelProcessor": "进口对辊式",
+      "drive": "配备四驱或两驱；G4系列宣传为静液压传动、电控液压系统（需核实本型号）",
+      "guideTire": "未公开/需核实（仅给轮距1550 mm）",
+      "driveTire": "未公开/需核实（仅给轮距2000 mm）",
+      "bin": "自带草箱；G4容积与卸料高度未公开/需核实",
+      "speed": "未公开/需核实（仅给行驶速度≤30 km/h）",
+      "chopLength": "未公开/需核实",
+      "price": "33.6–34.0万元（湖北，2025年主销机型价）；另宁夏2024售价37万元、补贴11万元（补贴额非补贴后价）",
+      "photos": [
+        "https://wd.nongji360.com/product/view?dmname=shop59058145&id=100385",
+        "https://a.img.s105.cn/UploadFiles/product/2022/5/202205311413124960.png!content.jpg"
+      ],
+      "note": "型号2900但实际工作幅宽2800；功率/割台/料仓等版本需核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "豫东农牧（新乡市豫东轻工机械有限公司）",
+          "category": "行业媒体",
+          "source": "农机360产品页 https://wd.nongji360.com/product/view?dmname=shop59058145&id=100385"
+        },
+        "型号": {
+          "content": "9QZS-2900(G4)",
+          "category": "行业媒体",
+          "source": "农机360（同上）"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "6400×2950×5620",
+          "category": "行业媒体",
+          "source": "农机360（同上）"
+        },
+        "整机质量（kg）": {
+          "content": "8200",
+          "category": "行业媒体",
+          "source": "农机360（同上）"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实（厂商称可选潍柴、东方红等，未确认到本型号）",
+          "category": "行业媒体",
+          "source": "嘉鱼文旅云 http://jywl.cnjiayu.com.cn/hyzx/article-qyll-3864426.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "236/228 kW（原表两值含义未注明）≈321/310 Ps（换算）",
+          "category": "行业媒体",
+          "source": "农机360（同上）"
+        },
+        "割幅（mm）": {
+          "content": "2800（型号为2900，实际工作幅宽2800）",
+          "category": "行业媒体",
+          "source": "农机360（同上）"
+        },
+        "割台型式": {
+          "content": "圆盘式（同系列9QZS-2900为双圆盘式收割台，G4页面未单独注明，需核实）",
+          "category": "行业媒体",
+          "source": "农机360（同上）；农机通 https://www.nongjitong.com/product/ydqgjx_9qzs-2900_silage_harvester.html"
+        },
+        "喂入机构型式": {
+          "content": "“喂入系统加宽”（G4）；老款为上下两层浮动喂入辊、压扁输送，辊数未公开/需核实",
+          "category": "行业媒体",
+          "source": "农机360（同上）；农机通（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "进口对辊式",
+          "category": "行业媒体",
+          "source": "农机360（同上）"
+        },
+        "驱动方式": {
+          "content": "配备四驱或两驱；G4系列宣传为静液压传动、电控液压系统（需核实本型号）",
+          "category": "行业媒体",
+          "source": "农机360（同上）；嘉鱼文旅云（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实（仅给轮距1550 mm）",
+          "category": "行业媒体",
+          "source": "农机360（同上）"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实（仅给轮距2000 mm）",
+          "category": "行业媒体",
+          "source": "农机360（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "自带草箱；G4容积与卸料高度未公开/需核实",
+          "category": "行业媒体",
+          "source": "农机360（同上）"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实（仅给行驶速度≤30 km/h）",
+          "category": "行业媒体",
+          "source": "农机360（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "农机360（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "33.6–34.0万元（湖北，2025年主销机型价）；另宁夏2024售价37万元、补贴11万元（补贴额非补贴后价）",
+          "category": "行业媒体",
+          "source": "NSTL重点领域信息门户 http://dtjc.gdinfo.net/choiceness/getChoicenessDetail.htm?directionId=&recommendId=156977&serverId=216 ；中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "厂家产品页（含产品图）；同系列9QZS-2900产品图",
+          "category": "照片链接",
+          "source": "https://wd.nongji360.com/product/view?dmname=shop59058145&id=100385 ；https://a.img.s105.cn/UploadFiles/product/2022/5/202205311413124960.png!content.jpg"
+        }
+      }
+    },
+    {
+      "id": "豫东-4QZ-300-投档版2920",
+      "brand": "豫东",
+      "model": "4QZ-300（投档版2920）",
+      "group": "competitor",
+      "cutWidth": 2920.0,
+      "cutWidthText": "2920",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "未公开/需核实",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "37.5万元（山西，2026年补贴公示口径，是否含补贴未注明）",
+      "photos": [],
+      "note": "另有3000 mm版本（不含在区间外）；2920 mm版参数仅投档平台可查，在售状态需核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "豫东农牧（新乡市豫东轻工机械有限公司）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台 https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2239180"
+        },
+        "型号": {
+          "content": "4QZ-300（投档版割幅2920 mm；另有3000 mm版本不在本区间）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）；农机哥网 https://m.nongjige.com/showinfo-361-8522-0.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "割幅（mm）": {
+          "content": "2920（投档版；厂商页另见3000 mm版本，需核实）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "37.5万元（山西，2026年补贴公示口径，是否含补贴未注明）",
+          "category": "行业媒体",
+          "source": "数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        }
+      }
+    },
+    {
+      "id": "九方泰禾-迪马-4QZ-2650-国四",
+      "brand": "九方泰禾（迪马）",
+      "model": "4QZ-2650（国四）",
+      "group": "competitor",
+      "cutWidth": 2650.0,
+      "cutWidthText": "2650",
+      "dimensions": "7200×2900×5360",
+      "mass": "未公开/需核实",
+      "engineBrand": "玉柴，型号YCA08320-T400（国四）",
+      "powerKw": "235",
+      "powerPs": "320",
+      "cuttingHeader": "直切割台，圆盘式割刀（自走圆盘式）",
+      "feeding": "喂入辊，4辊",
+      "kernelProcessor": "对辊式",
+      "drive": "液压驱动；机械变速箱 + 静液压无级变速",
+      "guideTire": "10.0/75-15.3",
+      "driveTire": "21L-24",
+      "bin": "未公开/需核实",
+      "speed": "3～8",
+      "chopLength": "22（是否可调未注明，需核实）",
+      "price": "宁夏40万元、甘肃41万元、内蒙古35.5万元（2024年9月主销机型售价，非补贴额）",
+      "photos": [
+        "https://td.sxwhkj.com/UpStore/ProductPic/2024/055e06e9-28c6-427f-8a81-63e1c3a99b7c.jpg",
+        "https://td.sxwhkj.com/UpStore/ProductPic/2024/2b20d39d-2560-447e-83e5-45d752c31630.jpg"
+      ],
+      "note": "九方泰禾国际重工（青岛）旗下迪马品牌；巨明为山东巨明机械（中农发集团），并非九方泰禾旗下",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "迪马；生产厂家：九方泰禾国际重工（青岛）股份有限公司",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666投档参数 http://www.nongji666.com/product/37889.1.html"
+        },
+        "型号": {
+          "content": "4QZ-2650（国四，2024年主销机型）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "7200×2900×5360",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "发动机品牌": {
+          "content": "玉柴，型号YCA08320-T400（国四）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "235 kW ≈ 320 Ps（发动机型号含320，Ps为换算值）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "割幅（mm）": {
+          "content": "2650",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "割台型式": {
+          "content": "直切割台，圆盘式割刀（自走圆盘式）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4辊",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "驱动方式": {
+          "content": "液压驱动；机械变速箱 + 静液压无级变速",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "10.0/75-15.3",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "驱动轮轮胎规格": {
+          "content": "21L-24",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "作业速度范围（km/h）": {
+          "content": "3～8",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "22（是否可调未注明，需核实）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "宁夏40万元、甘肃41万元、内蒙古35.5万元（2024年9月主销机型售价，非补贴额）",
+          "category": "行业媒体",
+          "source": "NSTL http://dtjc.gdinfo.net/choiceness/getChoicenessDetail.htm?directionId=&recommendId=156977&serverId=216 ；内蒙古农机信息平台 http://www.nmnjxxpt.com/news/show.php?itemid=37"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "投档产品图（两张）",
+          "category": "照片链接",
+          "source": "https://td.sxwhkj.com/UpStore/ProductPic/2024/055e06e9-28c6-427f-8a81-63e1c3a99b7c.jpg ；https://td.sxwhkj.com/UpStore/ProductPic/2024/2b20d39d-2560-447e-83e5-45d752c31630.jpg"
+        }
+      }
+    },
+    {
+      "id": "九方泰禾-迪马牧王-4QZ-2600-穗茎兼收",
+      "brand": "九方泰禾（迪马牧王）",
+      "model": "4QZ-2600（穗茎兼收）",
+      "group": "competitor",
+      "cutWidth": 2600.0,
+      "cutWidthText": "2600",
+      "dimensions": "7980×2800×5250",
+      "mass": "8500",
+      "engineBrand": "玉柴，型号YCA08300-T301",
+      "powerKw": "220",
+      "powerPs": "300",
+      "cuttingHeader": "低圆盘式割台（2.6 m，适合倒伏作物，可自动反转）",
+      "feeding": "未公开/需核实（产品介绍未列喂入辊数量；同厂4QZ-2650为4辊，不可套用）",
+      "kernelProcessor": "对辊式（适度成熟玉米籽粒破碎率95%以上）",
+      "drive": "静液压驱动系统 + 集中润滑；可选配机械后驱",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "有，草箱容积5 m³，最大卸草高度3400 mm，可升降",
+      "speed": "理论作业速度3～7",
+      "chopLength": "未公开/需核实（仅知采用盘刀式切碎器）",
+      "price": "2023成交价：新疆阿克苏24.0万（补贴14.064万）、辽宁阜新29.5万（补贴11.72万）、内蒙古鄂尔多斯32.0万（补贴10.3万）、河北石家庄38.0万（补贴11.72万）、陕西榆林35.16万（补贴11.72万）；2023多数省补贴额11.72万元（补贴额非售价）",
+      "photos": [
+        "https://a.img.s105.cn/UploadFiles/product/2022/3/202203151724283767.jpg!w400h300.jpg",
+        "https://a.img.s105.cn/UploadFiles/product/2022/3/202203151624373447.jpg!content.jpg"
+      ],
+      "note": "低圆盘式割台；价格含2023年成交价与省级补贴额，口径已分开",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "迪马牧王；生产厂家：九方泰禾国际重工（青岛）股份有限公司",
+          "category": "行业媒体",
+          "source": "农机通产品页 https://www.nongjitong.com/product/jotec_2400_corn_harvester.html"
+        },
+        "型号": {
+          "content": "4QZ-2600",
+          "category": "行业媒体",
+          "source": "农机通（同上）"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "7980×2800×5250",
+          "category": "行业媒体",
+          "source": "农机通经销商页 https://www.nongjitong.com/dealer/kaideruixin/531064.html"
+        },
+        "整机质量（kg）": {
+          "content": "8500",
+          "category": "行业媒体",
+          "source": "农机通经销商页（同上）"
+        },
+        "发动机品牌": {
+          "content": "玉柴，型号YCA08300-T301",
+          "category": "行业媒体",
+          "source": "农机通经销商页（同上）"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "220 kW / 300 Ps（原表双单位）",
+          "category": "行业媒体",
+          "source": "农机通经销商页（同上）"
+        },
+        "割幅（mm）": {
+          "content": "2600（工作幅宽260 cm）",
+          "category": "行业媒体",
+          "source": "农机通经销商页（同上）"
+        },
+        "割台型式": {
+          "content": "低圆盘式割台（2.6 m，适合倒伏作物，可自动反转）",
+          "category": "行业媒体",
+          "source": "农机通产品页 https://www.nongjitong.com/product/jotec_2400_corn_harvester.html"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实（产品介绍未列喂入辊数量；同厂4QZ-2650为4辊，不可套用）",
+          "category": "行业媒体",
+          "source": "农机通产品页（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式（适度成熟玉米籽粒破碎率95%以上）",
+          "category": "行业媒体",
+          "source": "农机通产品页（同上）"
+        },
+        "驱动方式": {
+          "content": "静液压驱动系统 + 集中润滑；可选配机械后驱",
+          "category": "行业媒体",
+          "source": "农机通产品页（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "农机通经销商页（同上）"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "农机通经销商页（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "有，草箱容积5 m³，最大卸草高度3400 mm，可升降",
+          "category": "行业媒体",
+          "source": "农机通经销商页（同上）"
+        },
+        "作业速度范围（km/h）": {
+          "content": "理论作业速度3～7",
+          "category": "行业媒体",
+          "source": "农机通经销商页（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实（仅知采用盘刀式切碎器）",
+          "category": "行业媒体",
+          "source": "农机通产品页（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2023成交价：新疆阿克苏24.0万（补贴14.064万）、辽宁阜新29.5万（补贴11.72万）、内蒙古鄂尔多斯32.0万（补贴10.3万）、河北石家庄38.0万（补贴11.72万）、陕西榆林35.16万（补贴11.72万）；2023多数省补贴额11.72万元（补贴额非售价）",
+          "category": "行业媒体",
+          "source": "农机通 Monitoring 镜像 http://tuoguan.lecyon.com:8001/nongjitong/jotec_2400_corn_harvester.html ；农机通产品页（同上）"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "产品图（作业/静态）",
+          "category": "照片链接",
+          "source": "https://a.img.s105.cn/UploadFiles/product/2022/3/202203151724283767.jpg!w400h300.jpg ；https://a.img.s105.cn/UploadFiles/product/2022/3/202203151624373447.jpg!content.jpg"
+        }
+      }
+    },
+    {
+      "id": "巨明-4QZ-2600",
+      "brand": "巨明",
+      "model": "4QZ-2600",
+      "group": "competitor",
+      "cutWidth": 2600.0,
+      "cutWidthText": "2600",
+      "dimensions": "7900×2750×4980",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "191",
+      "powerPs": "260",
+      "cuttingHeader": "直切割台，圆盘式割刀（自走圆盘式）",
+      "feeding": "喂入辊，4个",
+      "kernelProcessor": "无",
+      "drive": "液压驱动；手动变速；前/后鼓式制动器",
+      "guideTire": "10.0/75-15.3（轮距1800 mm）",
+      "driveTire": "15-24（轮距1900 mm）",
+      "bin": "未公开/需核实",
+      "speed": "2～5",
+      "chopLength": "25（是否可调未注明，需核实）",
+      "price": "未公开/需核实（该机型暂无补贴信息、无成交价、无经销商报价）",
+      "photos": [
+        "https://td.sxwhkj.com/UpStore/ProductPic/2022/bffc8e0c-76d8-4a37-aedb-dc93e9393a67.jpg",
+        "https://td.sxwhkj.com/UpStore/ProductPic/2022/04864168-b1a4-43a7-b333-d9103bf71c96.jpg"
+      ],
+      "note": "山东巨明机械（中国农业发展集团），非九方泰禾旗下；在售状态存疑（厂家店铺未列），价格未公开",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "巨明；山东巨明机械有限公司（隶属中国农业发展集团，非九方泰禾旗下）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666投档参数 http://www.nongji666.com/product/29444.1.html ；买购网品牌归属 https://www.maigoo.com/shida/list_9660.html"
+        },
+        "型号": {
+          "content": "4QZ-2600",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "7900×2750×4980",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "191 kW ≈ 260 Ps（换算）；额定转速2200 r/min",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "割幅（mm）": {
+          "content": "2600",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "割台型式": {
+          "content": "直切割台，圆盘式割刀（自走圆盘式）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "无",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上，参数表为空，概览标注“无”）"
+        },
+        "驱动方式": {
+          "content": "液压驱动；手动变速；前/后鼓式制动器",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "10.0/75-15.3（轮距1800 mm）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "驱动轮轮胎规格": {
+          "content": "15-24（轮距1900 mm）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "作业速度范围（km/h）": {
+          "content": "2～5",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "25（是否可调未注明，需核实）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开/需核实（该机型暂无补贴信息、无成交价、无经销商报价）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机666（同上）"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "投档产品图（两张）",
+          "category": "照片链接",
+          "source": "https://td.sxwhkj.com/UpStore/ProductPic/2022/bffc8e0c-76d8-4a37-aedb-dc93e9393a67.jpg ；https://td.sxwhkj.com/UpStore/ProductPic/2022/04864168-b1a4-43a7-b333-d9103bf71c96.jpg"
+        }
+      }
+    },
+    {
+      "id": "鑫茂-9QZ-2600L-G4",
+      "brand": "鑫茂",
+      "model": "9QZ-2600L(G4)",
+      "group": "competitor",
+      "cutWidth": 2600.0,
+      "cutWidthText": "2600",
+      "dimensions": "6700×2750×5000",
+      "mass": "未公开/需核实",
+      "engineBrand": "潍柴",
+      "powerKw": "222",
+      "powerPs": "302",
+      "cuttingHeader": "直切割台，圆盘式割刀；2023版可加配原厂地滚刀割台",
+      "feeding": "喂入辊，4个",
+      "kernelProcessor": "对辊式",
+      "drive": "液压驱动；2023版为丹佛斯静液压行走系统",
+      "guideTire": "10/75-15.3",
+      "driveTire": "15-24",
+      "bin": "有，容积5 m³；卸料高度未公开/需核实",
+      "speed": "2～7",
+      "chopLength": "20；是否可调及范围未公开/需核实",
+      "price": "2024宁夏成交37.4–44万元，补贴11万元/台；2024宁夏灵武单台39.6/41.6万元、补贴11万元；2026新疆42万元、宁夏38.6–39.8万元（补贴成交价）",
+      "photos": [
+        "http://mp.weixin.qq.com/s?__biz=MjM5OTEwMTUzNA==&mid=2650804080&idx=4&sn=e2bd96c649eb50b6dbd447d1a5bf9246"
+      ],
+      "note": "石家庄鑫茂机械（品牌亦作鑫宏茂）；2021投档版220 kW与2023宣传版302 Ps存在版本差异",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "鑫茂/鑫宏茂（石家庄鑫茂机械有限公司）",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号 http://mp.weixin.qq.com/s?__biz=MjM5OTEwMTUzNA==&mid=2650804080&idx=4&sn=e2bd96c649eb50b6dbd447d1a5bf9246"
+        },
+        "型号": {
+          "content": "9QZ-2600L(G4)（原9QZ-2600L）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "灵武市人民政府补贴公示PDF https://www.nxlw.gov.cn/zzb/tzgg_67772/202410/P020241022376820986874.pdf"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "6700×2750×5000",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网2021版参数 https://m.nongjige.com/showinfo-361-97242-0.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网（同上）"
+        },
+        "发动机品牌": {
+          "content": "潍柴",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上，302马力潍柴高功率7升发动机）"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "2023版宣传302 Ps ≈ 222 kW；2021投档版220 kW ≈ 299 Ps（版本差异需向厂家确认）",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上）；农机哥网2021版（同上）"
+        },
+        "割幅（mm）": {
+          "content": "2600",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网2021版（同上）；北方农业机械公众号（同上）"
+        },
+        "割台型式": {
+          "content": "直切割台，圆盘式割刀；2023版可加配原厂地滚刀割台",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网2021版（同上）；北方农业机械公众号（同上）"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网2021版（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网2021版（同上）；北方农业机械公众号（同上）"
+        },
+        "驱动方式": {
+          "content": "液压驱动；2023版为丹佛斯静液压行走系统",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网2021版（同上）；北方农业机械公众号（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "10/75-15.3",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网2021版（同上）"
+        },
+        "驱动轮轮胎规格": {
+          "content": "15-24",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网2021版（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "有，容积5 m³；卸料高度未公开/需核实",
+          "category": "行业媒体",
+          "source": "北方农业机械公众号（同上，5方加大料仓、抛料筒可放料仓可跟车）"
+        },
+        "作业速度范围（km/h）": {
+          "content": "2～7",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网2021版（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "20；是否可调及范围未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥网2021版（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2024宁夏成交37.4–44万元，补贴11万元/台；2024宁夏灵武单台39.6/41.6万元、补贴11万元；2026新疆42万元、宁夏38.6–39.8万元（补贴成交价）",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820 ；灵武市人民政府PDF（同上）；数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "2023年河北农机推广演示会整机作业/静态照片（页面含多图）",
+          "category": "照片链接",
+          "source": "http://mp.weixin.qq.com/s?__biz=MjM5OTEwMTUzNA==&mid=2650804080&idx=4&sn=e2bd96c649eb50b6dbd447d1a5bf9246"
+        }
+      }
+    },
+    {
+      "id": "鑫茂-9QZ-2600M-G4",
+      "brand": "鑫茂",
+      "model": "9QZ-2600M(G4)",
+      "group": "competitor",
+      "cutWidth": null,
+      "cutWidthText": "未公开/需核实",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "未公开/需核实",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "2023年8月以来新疆36.864–42.0万元；2026年新疆34.9–37.8万元（补贴成交价，2026均价36.94万元/台）",
+      "photos": [
+        "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+      ],
+      "note": "割幅未公开，仅型号推定为2600；暂列观察，需向厂家核实割幅后再确认是否属于本区间",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "鑫茂/鑫宏茂（石家庄鑫茂机械有限公司）",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网 http://www.amic.agri.cn/subsidy/details/2/12803/30"
+        },
+        "型号": {
+          "content": "9QZ-2600M(G4)",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网（同上）"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网（同上）"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网（同上）"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网（同上）"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网（同上）"
+        },
+        "割幅（mm）": {
+          "content": "未公开/需核实（型号含2600，未检索到该型号技术参数表，不据此确认区间）",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网（同上）；数说农机（同上）"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网（同上）"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网（同上）"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网（同上）"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网（同上）"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2023年8月以来新疆36.864–42.0万元；2026年新疆34.9–37.8万元（补贴成交价，2026均价36.94万元/台）",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网 http://www.amic.agri.cn/subsidy/details/2/12803/30 ；数说农机（同上）"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "数说农机2026年文章配图（产品整机图）",
+          "category": "照片链接",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        }
+      }
+    },
+    {
+      "id": "森睿-4QZ-2600",
+      "brand": "森睿",
+      "model": "4QZ-2600",
+      "group": "competitor",
+      "cutWidth": 2620.0,
+      "cutWidthText": "2620",
+      "dimensions": "6250×2800×5000（官网另存旧配置2650×2800×5000，需核实）",
+      "mass": "7765",
+      "engineBrand": "全柴",
+      "powerKw": "235.9",
+      "powerPs": "320",
+      "cuttingHeader": "直切割台，圆盘式割刀",
+      "feeding": "喂入辊，4个（四辊喂入室）",
+      "kernelProcessor": "对辊式（破碎率97%以上）",
+      "drive": "液压驱动，整机静液压驱动",
+      "guideTire": "10.5/80-18",
+      "driveTire": "400/70R24",
+      "bin": "有（自带装料箱，后翻卸料+二次升降）；容积与卸料高度未公开/需核实",
+      "speed": "1.5～5（出口站标≤7）",
+      "chopLength": "20；是否可调及范围未公开/需核实",
+      "price": "2026新疆35.8万元、陕西30.5万元、山西30万元（补贴成交价），均价33.77万元/台",
+      "photos": [
+        "https://www.senruinz.com/products_details/82.html",
+        "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+      ],
+      "note": "官网存在新旧两套参数，需核实当前在售配置",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "森睿（山东森睿农牧装备有限公司）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "型号": {
+          "content": "4QZ-2600",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "6250×2800×5000（官网另存旧配置2650×2800×5000，需核实）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "整机质量（kg）": {
+          "content": "7765（旧版参数页7040，需核实）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "发动机品牌": {
+          "content": "全柴",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "235.9 kW ≈ 320 Ps（旧版191.5 kW≈260 Ps，需核实）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "割幅（mm）": {
+          "content": "2620",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "割台型式": {
+          "content": "直切割台，圆盘式割刀",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个（四辊喂入室）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式（破碎率97%以上）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "驱动方式": {
+          "content": "液压驱动，整机静液压驱动",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "导向轮轮胎规格": {
+          "content": "10.5/80-18",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "驱动轮轮胎规格": {
+          "content": "400/70R24",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "有（自带装料箱，后翻卸料+二次升降）；容积与卸料高度未公开/需核实",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "作业速度范围（km/h）": {
+          "content": "1.5～5（出口站标≤7）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "20；是否可调及范围未公开/需核实",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2026新疆35.8万元、陕西30.5万元、山西30万元（补贴成交价），均价33.77万元/台",
+          "category": "行业媒体",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "厂家官网产品页（含整机图）",
+          "category": "照片链接",
+          "source": "https://www.senruinz.com/products_details/82.html ；价格：数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        }
+      }
+    },
+    {
+      "id": "森睿-4QZ-2800A-G4",
+      "brand": "森睿",
+      "model": "4QZ-2800A(G4)",
+      "group": "competitor",
+      "cutWidth": 2620.0,
+      "cutWidthText": "2620",
+      "dimensions": "6940×2870×5200",
+      "mass": "7380",
+      "engineBrand": "玉柴",
+      "powerKw": "206",
+      "powerPs": "280",
+      "cuttingHeader": "直切割台，圆盘式割刀",
+      "feeding": "喂入辊，2对（4辊，立式夹持喂入，拨轮正反转）",
+      "kernelProcessor": "揉搓板式（出口英文站同型号标对辊式，配置差异需核实）",
+      "drive": "液压驱动，整机静液压驱动",
+      "guideTire": "10.5/80-18（出口站标10.0/80-18）",
+      "driveTire": "460/70R24",
+      "bin": "有（自带装料箱，后翻卸料+二次升降）；容积与卸料高度未公开/需核实",
+      "speed": "≤7（官网/行业媒体）",
+      "chopLength": "20；是否可调及范围未公开/需核实",
+      "price": "2026新疆30.4–46.0万元（补贴成交价，跨度大可能对应不同配置）",
+      "photos": [
+        "https://www.senruinz.com/product-details/63.html"
+      ],
+      "note": "型号2800但实际割幅2620；破碎型式国内/出口站表述冲突",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "森睿（山东森睿农牧装备有限公司）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "型号": {
+          "content": "4QZ-2800A(G4)",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "6940×2870×5200",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "整机质量（kg）": {
+          "content": "7380",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "发动机品牌": {
+          "content": "玉柴",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "206 kW ≈ 280 Ps",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "割幅（mm）": {
+          "content": "2620（出口站部分页面写2800，以国内官网/补贴参数2620为准）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "割台型式": {
+          "content": "直切割台，圆盘式割刀",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，2对（4辊，立式夹持喂入，拨轮正反转）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "揉搓板式（出口英文站同型号标对辊式，配置差异需核实）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "驱动方式": {
+          "content": "液压驱动，整机静液压驱动",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "10.5/80-18（出口站标10.0/80-18）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "驱动轮轮胎规格": {
+          "content": "460/70R24",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "有（自带装料箱，后翻卸料+二次升降）；容积与卸料高度未公开/需核实",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "作业速度范围（km/h）": {
+          "content": "≤7（官网/行业媒体）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "20；是否可调及范围未公开/需核实",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2026新疆30.4–46.0万元（补贴成交价，跨度大可能对应不同配置）",
+          "category": "行业媒体",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "厂家官网产品页（含整机图）",
+          "category": "照片链接",
+          "source": "https://www.senruinz.com/product-details/63.html ；价格：数说农机（同上）"
+        }
+      }
+    },
+    {
+      "id": "森睿-4QZ-2800B",
+      "brand": "森睿",
+      "model": "4QZ-2800B",
+      "group": "competitor",
+      "cutWidth": 2620.0,
+      "cutWidthText": "2620",
+      "dimensions": "7100×2870×5200",
+      "mass": "7950",
+      "engineBrand": "玉柴",
+      "powerKw": "221",
+      "powerPs": "300",
+      "cuttingHeader": "直切割台，圆盘式割刀",
+      "feeding": "喂入辊，4个（2对）",
+      "kernelProcessor": "对辊式",
+      "drive": "液压驱动，整机静液压驱动",
+      "guideTire": "10.5/80-18",
+      "driveTire": "460/70R24",
+      "bin": "有（自带装料箱，后翻卸料+二次升降）；容积与卸料高度未公开/需核实",
+      "speed": "≤7（官网/行业媒体）",
+      "chopLength": "20；是否可调及范围未公开/需核实",
+      "price": "2024宁夏32–33万元（补贴成交价，补贴11万元/台）",
+      "photos": [
+        "https://www.senruinz.com/product-details/62.html",
+        "http://www.came.net.cn/secondLevelPage/info/30/191820"
+      ],
+      "note": "",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "森睿（山东森睿农牧装备有限公司）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "型号": {
+          "content": "4QZ-2800B",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "7100×2870×5200",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "整机质量（kg）": {
+          "content": "7950",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "发动机品牌": {
+          "content": "玉柴",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "221 kW ≈ 300 Ps",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "割幅（mm）": {
+          "content": "2620",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "割台型式": {
+          "content": "直切割台，圆盘式割刀",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个（2对）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "驱动方式": {
+          "content": "液压驱动，整机静液压驱动",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "导向轮轮胎规格": {
+          "content": "10.5/80-18",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "驱动轮轮胎规格": {
+          "content": "460/70R24",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "有（自带装料箱，后翻卸料+二次升降）；容积与卸料高度未公开/需核实",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "作业速度范围（km/h）": {
+          "content": "≤7（官网/行业媒体）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "20；是否可调及范围未公开/需核实",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2024宁夏32–33万元（补贴成交价，补贴11万元/台）",
+          "category": "行业媒体",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "厂家官网产品页（含整机图）",
+          "category": "照片链接",
+          "source": "https://www.senruinz.com/product-details/62.html ；价格：中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        }
+      }
+    },
+    {
+      "id": "森睿-4QZ-3000-G4",
+      "brand": "森睿",
+      "model": "4QZ-3000(G4)",
+      "group": "competitor",
+      "cutWidth": 2840.0,
+      "cutWidthText": "2840",
+      "dimensions": "7300×2950×5200",
+      "mass": "9720",
+      "engineBrand": "玉柴",
+      "powerKw": "257",
+      "powerPs": "350",
+      "cuttingHeader": "直切割台，圆盘式割刀",
+      "feeding": "喂入辊，2对（4辊）",
+      "kernelProcessor": "对辊式",
+      "drive": "液压驱动，整机静液压驱动",
+      "guideTire": "340/80R20",
+      "driveTire": "500/70R24",
+      "bin": "有（自带装料箱，后翻卸料+二次升降）；容积与卸料高度未公开/需核实",
+      "speed": "≤7（官网/行业媒体）",
+      "chopLength": "20；是否可调及范围未公开/需核实",
+      "price": "2024宁夏36.6–40.5万元（补贴成交价，补贴11万元/台）",
+      "photos": [
+        "https://wd.nongji360.com/product/view?id=107836&type=20",
+        "https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg",
+        "http://www.came.net.cn/secondLevelPage/info/30/191820"
+      ],
+      "note": "",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "森睿（山东森睿农牧装备有限公司）",
+          "category": "厂家官网",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "型号": {
+          "content": "4QZ-3000(G4)",
+          "category": "厂家官网",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "7300×2950×5200",
+          "category": "行业媒体",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "整机质量（kg）": {
+          "content": "9720",
+          "category": "行业媒体",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "发动机品牌": {
+          "content": "玉柴",
+          "category": "行业媒体",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "257 kW ≈ 350 Ps",
+          "category": "行业媒体",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "割幅（mm）": {
+          "content": "2840（出口站标2910，以国内投档参数2840为准）",
+          "category": "行业媒体",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "割台型式": {
+          "content": "直切割台，圆盘式割刀",
+          "category": "厂家官网",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，2对（4辊）",
+          "category": "行业媒体",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式",
+          "category": "行业媒体",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "驱动方式": {
+          "content": "液压驱动，整机静液压驱动",
+          "category": "厂家官网",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "导向轮轮胎规格": {
+          "content": "340/80R20",
+          "category": "行业媒体",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "驱动轮轮胎规格": {
+          "content": "500/70R24",
+          "category": "行业媒体",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "有（自带装料箱，后翻卸料+二次升降）；容积与卸料高度未公开/需核实",
+          "category": "厂家官网",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "作业速度范围（km/h）": {
+          "content": "≤7（官网/行业媒体）",
+          "category": "厂家官网",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "20；是否可调及范围未公开/需核实",
+          "category": "厂家官网",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2024宁夏36.6–40.5万元（补贴成交价，补贴11万元/台）",
+          "category": "行业媒体",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "农机360网产品页图片直链",
+          "category": "照片链接",
+          "source": "https://wd.nongji360.com/product/view?id=107836&type=20 ；照片 https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg ；价格 中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/191820"
+        }
+      }
+    },
+    {
+      "id": "森睿-4QZ-3000B",
+      "brand": "森睿",
+      "model": "4QZ-3000B",
+      "group": "competitor",
+      "cutWidth": 2910.0,
+      "cutWidthText": "2910",
+      "dimensions": "7300×3030×5100",
+      "mass": "9740",
+      "engineBrand": "潍柴",
+      "powerKw": "265",
+      "powerPs": "360",
+      "cuttingHeader": "直切割台，圆盘式割刀",
+      "feeding": "喂入辊，4个（四辊喂入室，卧式夹持）",
+      "kernelProcessor": "对辊式（破碎率97%以上）",
+      "drive": "液压驱动，整机静液压驱动",
+      "guideTire": "340/80R20",
+      "driveTire": "500/70R24",
+      "bin": "有（自带装料箱，后翻卸料+二次升降）；容积与卸料高度未公开/需核实",
+      "speed": "1.5～5（出口站标≤7）",
+      "chopLength": "20；是否可调及范围未公开/需核实",
+      "price": "国内终端价未公开/需核实；出口报价US$65,700–69,900/台（2025 FOB，非国内终端价）",
+      "photos": [
+        "https://www.senruinz.com/products_details/83.html",
+        "https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+      ],
+      "note": "",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "森睿（山东森睿农牧装备有限公司）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "型号": {
+          "content": "4QZ-3000B",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "7300×3030×5100",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "整机质量（kg）": {
+          "content": "9740",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "发动机品牌": {
+          "content": "潍柴",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "265 kW ≈ 360 Ps",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "割幅（mm）": {
+          "content": "2910",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "割台型式": {
+          "content": "直切割台，圆盘式割刀",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个（四辊喂入室，卧式夹持）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式（破碎率97%以上）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "驱动方式": {
+          "content": "液压驱动，整机静液压驱动",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "导向轮轮胎规格": {
+          "content": "340/80R20",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "驱动轮轮胎规格": {
+          "content": "500/70R24",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "有（自带装料箱，后翻卸料+二次升降）；容积与卸料高度未公开/需核实",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "作业速度范围（km/h）": {
+          "content": "1.5～5（出口站标≤7）",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "20；是否可调及范围未公开/需核实",
+          "category": "厂家官网",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "国内终端价未公开/需核实；出口报价US$65,700–69,900/台（2025 FOB，非国内终端价）",
+          "category": "外贸B2B平台",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "厂家官网产品页（含整机图）",
+          "category": "照片链接",
+          "source": "https://www.senruinz.com/products_details/83.html ；出口报价 Made-in-China https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
+        }
+      }
+    },
+    {
+      "id": "牧神-4QZ-2600A-G4",
+      "brand": "牧神",
+      "model": "4QZ-2600A(G4)",
+      "group": "competitor",
+      "cutWidth": 2630.0,
+      "cutWidthText": "2630",
+      "dimensions": "7200×2850×5000（工作状态）；运输状态7200×2850×3800",
+      "mass": "8700",
+      "engineBrand": "玉柴（具体型号未公开/需核实）",
+      "powerKw": "221",
+      "powerPs": "300",
+      "cuttingHeader": "一体式矮盘收获割台（低圆盘式、不对行收获）；与3米割台通用",
+      "feeding": "预压喂入装置 + 强制喂入塔轮，喂入拨轮可正反转堵料吐料；喂入辊数量未公开/需核实",
+      "kernelProcessor": "未公开/需核实（厂家称“新型玉米籽粒破碎装置，破碎辊揉搓”，未明确对辊式/揉搓板式）",
+      "drive": "液压驱动；高配静液压驱动行走无级变速，可选四驱",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "有，8.5 m³，卸料高度3.3 m；液压马达驱动链耙定量卸料，可270°旋转抛料筒伴随作业",
+      "speed": "未公开/需核实（仅给纯生产率40–80 t/h）",
+      "chopLength": "7～50，可调",
+      "price": "未公开/需核实（农机通暂无成交价，经销商报价面议；2024–2026该档次中央补贴额11.19万元为档次补贴额，非本机价格）",
+      "photos": [
+        "http://mp.weixin.qq.com/s?__biz=MzA5MDQ0OTExMA==&mid=2649303570&idx=1&sn=a3780477b643f33283e9c64f8342180b",
+        "http://www.xjjxy.com.cn/p2/1769921.html",
+        "https://www.nongjitong.com/product/xjjxy_4qz_2600_corn_harvester.html"
+      ],
+      "note": "新疆机械研究院股份有限公司/牧神农机；本机价格未公开（档次补贴额不可当售价）",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "牧神（新疆机械研究院股份有限公司/牧神农机）",
+          "category": "厂家官网",
+          "source": "厂家官网 http://www.xjjxy.com.cn/p2/1769921.html"
+        },
+        "型号": {
+          "content": "4QZ-2600A(G4)",
+          "category": "厂家官网",
+          "source": "厂家官网（同上）"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "7200×2850×5000（工作状态）；运输状态7200×2850×3800",
+          "category": "厂家官网",
+          "source": "厂家官网参数表 http://www.xjjxy.com.cn/p2/1769921.html"
+        },
+        "整机质量（kg）": {
+          "content": "8700",
+          "category": "厂家官网",
+          "source": "厂家官网参数表（同上）"
+        },
+        "发动机品牌": {
+          "content": "玉柴（具体型号未公开/需核实）",
+          "category": "厂家官网",
+          "source": "厂家官网产品特点 http://www.xjjxy.com.cn/p2/1769921.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "221 kW / 300 Ps",
+          "category": "厂家官网",
+          "source": "厂家官网参数表（同上）"
+        },
+        "割幅（mm）": {
+          "content": "2630",
+          "category": "厂家官网",
+          "source": "厂家官网参数表（同上）"
+        },
+        "割台型式": {
+          "content": "一体式矮盘收获割台（低圆盘式、不对行收获）；与3米割台通用",
+          "category": "厂家官网",
+          "source": "厂家官网产品特点（同上）"
+        },
+        "喂入机构型式": {
+          "content": "预压喂入装置 + 强制喂入塔轮，喂入拨轮可正反转堵料吐料；喂入辊数量未公开/需核实",
+          "category": "厂家官网",
+          "source": "厂家官网产品特点（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实（厂家称“新型玉米籽粒破碎装置，破碎辊揉搓”，未明确对辊式/揉搓板式）",
+          "category": "厂家官网",
+          "source": "厂家官网产品特点（同上）"
+        },
+        "驱动方式": {
+          "content": "液压驱动；高配静液压驱动行走无级变速，可选四驱",
+          "category": "厂家官网",
+          "source": "厂家官网参数表+产品特点（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "厂家官网",
+          "source": "厂家官网/农机通该型号页面均未列"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "厂家官网",
+          "source": "厂家官网/农机通该型号页面均未列"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "有，8.5 m³，卸料高度3.3 m；液压马达驱动链耙定量卸料，可270°旋转抛料筒伴随作业",
+          "category": "厂家官网",
+          "source": "厂家官网产品特点（同上）；农机通 https://www.nongjitong.com/product/xjjxy_4qz_2600_corn_harvester.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实（仅给纯生产率40–80 t/h）",
+          "category": "厂家官网",
+          "source": "厂家官网参数表（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "7～50，可调",
+          "category": "厂家官网",
+          "source": "厂家官网参数表（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开/需核实（农机通暂无成交价，经销商报价面议；2024–2026该档次中央补贴额11.19万元为档次补贴额，非本机价格）",
+          "category": "行业媒体",
+          "source": "农机通产品页（同上）；中国农业机械化信息网 http://www.came.net.cn/secondLevelPage/info/30/189004"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "厂家微信公众号整机与作业照片；厂家官网产品页；农机通产品页",
+          "category": "照片链接",
+          "source": "http://mp.weixin.qq.com/s?__biz=MzA5MDQ0OTExMA==&mid=2649303570&idx=1&sn=a3780477b643f33283e9c64f8342180b ；http://www.xjjxy.com.cn/p2/1769921.html ；https://www.nongjitong.com/product/xjjxy_4qz_2600_corn_harvester.html"
+        }
+      }
+    },
+    {
+      "id": "顶呱呱-9QZ-2600A-G4",
+      "brand": "顶呱呱",
+      "model": "9QZ-2600A(G4)",
+      "group": "competitor",
+      "cutWidth": 2610.0,
+      "cutWidthText": "2610",
+      "dimensions": "7750×2800×5400（G4规格表）",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实（旧版发动机型号WP10G270E341，潍柴WP系列，未明确对应G4）",
+      "powerKw": "206",
+      "powerPs": "280",
+      "cuttingHeader": "直切割台；旋转冲击式割刀（圆盘式割刀）；自走圆盘式",
+      "feeding": "喂入辊，4个（旧版称卧式喂入辊，喂入同时压扁揉搓）",
+      "kernelProcessor": "揉搓板式（旧版称“磨式籽粒揉搓”，效果可比对辊式）",
+      "drive": "液压驱动；标配进口液压驱动系统，可无级变速",
+      "guideTire": "10/75-15.3（旧版10.0/75-15.3）",
+      "driveTire": "460/70R24",
+      "bin": "未公开/需核实",
+      "speed": "2–8",
+      "chopLength": "8 / 16（G4规格表两个设计切段长度值；是否无级可调未公开/需核实）",
+      "price": "2023年9月以来新疆补贴销售价36.000–41.864万元（销售价非补贴额）；2023新疆克州46.0万元、补贴128640元；经销商报价33万元（江苏南京/江西吉峰，年份未标注）；省级补贴额河北102200元、新疆107200元（非价格）",
+      "photos": [
+        "https://www.nongjitong.com/product/dingguagua_9qz-2600a_silage_harvester.html",
+        "https://www.nongji1688.com/sell/show-5466190.html",
+        "https://www.nongjitong.com/video/427389.html"
+      ],
+      "note": "河北顶呱呱机械制造有限公司（非山东）；G4规格2610 mm/206 kW与旧版2670 mm/199 kW冲突，已并列",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "顶呱呱（河北顶呱呱机械制造有限公司）",
+          "category": "行业媒体",
+          "source": "农机360产品页 https://item.nongji360.com/47226"
+        },
+        "型号": {
+          "content": "9QZ-2600A（G4）",
+          "category": "行业媒体",
+          "source": "农机360规格表（同上）"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "7750×2800×5400（G4规格表）",
+          "category": "行业媒体",
+          "source": "农机360 https://item.nongji360.com/47226"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实（G4规格表未列；旧版结构质量7300 kg不可直接等同）",
+          "category": "行业媒体",
+          "source": "农机360（同上）；农机通旧版参数 https://www.nongjitong.com/product/dingguagua_9qz-2600a_silage_harvester.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实（旧版发动机型号WP10G270E341，潍柴WP系列，未明确对应G4）",
+          "category": "行业媒体",
+          "source": "农机360（同上）；农机通（同上）"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "206 kW ≈ 280 Ps（Ps为换算值）；旧版199 kW / 270 Ps",
+          "category": "行业媒体",
+          "source": "农机360（同上）；农机通（同上）"
+        },
+        "割幅（mm）": {
+          "content": "2610（G4规格表）；2670（旧版规格表，冲突但均落在本区间）",
+          "category": "行业媒体",
+          "source": "农机360（同上）；农机通/农机哥旧版参数（同上）"
+        },
+        "割台型式": {
+          "content": "直切割台；旋转冲击式割刀（圆盘式割刀）；自走圆盘式",
+          "category": "行业媒体",
+          "source": "农机360 G4规格表（同上）；农机通旧版参数（同上）"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个（旧版称卧式喂入辊，喂入同时压扁揉搓）",
+          "category": "行业媒体",
+          "source": "农机360（同上）；农机通（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "揉搓板式（旧版称“磨式籽粒揉搓”，效果可比对辊式）",
+          "category": "行业媒体",
+          "source": "农机360（同上）；农机通（同上）"
+        },
+        "驱动方式": {
+          "content": "液压驱动；标配进口液压驱动系统，可无级变速",
+          "category": "行业媒体",
+          "source": "农机360（同上）；农机通（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "10/75-15.3（旧版10.0/75-15.3）",
+          "category": "行业媒体",
+          "source": "农机360（同上）；农机通（同上）"
+        },
+        "驱动轮轮胎规格": {
+          "content": "460/70R24",
+          "category": "行业媒体",
+          "source": "农机360（同上）；农机通（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "农机360/农机通所查页面均未列集料仓容积及卸料高度"
+        },
+        "作业速度范围（km/h）": {
+          "content": "2–8",
+          "category": "行业媒体",
+          "source": "农机360 G4规格表（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "8 / 16（G4规格表两个设计切段长度值；是否无级可调未公开/需核实）",
+          "category": "行业媒体",
+          "source": "农机360（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2023年9月以来新疆补贴销售价36.000–41.864万元（销售价非补贴额）；2023新疆克州46.0万元、补贴128640元；经销商报价33万元（江苏南京/江西吉峰，年份未标注）；省级补贴额河北102200元、新疆107200元（非价格）",
+          "category": "行业媒体",
+          "source": "中国农业机械化信息网 https://www.came.net.cn/secondLevelPage/info/31/176912 ；农机通价格表 https://www.nongjitong.com/app_price/425635.aspx ；农机通产品页（同上）"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "农机通“作业图片展示”；农机1688产品图库；作业视频",
+          "category": "照片链接",
+          "source": "https://www.nongjitong.com/product/dingguagua_9qz-2600a_silage_harvester.html ；https://www.nongji1688.com/sell/show-5466190.html ；https://www.nongjitong.com/video/427389.html"
+        }
+      }
+    },
+    {
+      "id": "顶呱呱-9QZ-2600W-国四",
+      "brand": "顶呱呱",
+      "model": "9QZ-2600W（国四）",
+      "group": "competitor",
+      "cutWidth": 2650.0,
+      "cutWidthText": "2650",
+      "dimensions": "7500×2800×5000",
+      "mass": "未公开/需核实",
+      "engineBrand": "广西玉柴机器股份有限公司，型号YCA07P280-T400（国四）",
+      "powerKw": "206",
+      "powerPs": "280",
+      "cuttingHeader": "自走圆盘式；直切割台，旋转冲击式割刀（圆盘式割刀）",
+      "feeding": "喂入辊，4个",
+      "kernelProcessor": "对辊式（投档明确“对辊式籽粒破碎机构：是”）",
+      "drive": "液压驱动；手动变速",
+      "guideTire": "10/75-15.3",
+      "driveTire": "460/70R24",
+      "bin": "未公开/需核实",
+      "speed": "2–10",
+      "chopLength": "未公开/需核实（投档表该项为“/”）",
+      "price": "销售指导价40.00万元（2024年投档批次，企业自填，非成交价）；分档补贴额111900元（非该型号专属补贴额，也不是成交价）",
+      "photos": [
+        "https://td.sxwhkj.com/UpStore/ProductPic/2023/cd174a27-24e5-4b9d-b86d-5e18ab9ca3fa.jpg",
+        "https://td.sxwhkj.com/UpStore/ProductPic/2023/19ba1f6d-316e-451f-aff1-5b3559813d18.jpg",
+        "https://td.sxwhkj.com/UpStore/ProductPic/2023/82584e2e-21ce-45c9-bdf4-7e7345ec03dd.jpg"
+      ],
+      "note": "2023年鉴定、2024年投档；销售指导价40万元为企业自填，非成交价",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "顶呱呱（河北顶呱呱机械制造有限公司）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台 https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2057012"
+        },
+        "型号": {
+          "content": "9QZ-2600W（国四）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "7500×2800×5000",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台/农机360规格表均未列"
+        },
+        "发动机品牌": {
+          "content": "广西玉柴机器股份有限公司，型号YCA07P280-T400（国四）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台发动机信息（同上）"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "206 kW ≈ 280 Ps（Ps为换算值）；额定转速2200 r/min",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "割幅（mm）": {
+          "content": "2650（投档技术参数另表述2.65 m）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "割台型式": {
+          "content": "自走圆盘式；直切割台，旋转冲击式割刀（圆盘式割刀）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式（投档明确“对辊式籽粒破碎机构：是”）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "驱动方式": {
+          "content": "液压驱动；手动变速",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "10/75-15.3",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "驱动轮轮胎规格": {
+          "content": "460/70R24",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "作业速度范围（km/h）": {
+          "content": "2–10",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实（投档表该项为“/”）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "销售指导价40.00万元（2024年投档批次，企业自填，非成交价）；分档补贴额111900元（非该型号专属补贴额，也不是成交价）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "补贴投档平台产品图片（三张）",
+          "category": "照片链接",
+          "source": "https://td.sxwhkj.com/UpStore/ProductPic/2023/cd174a27-24e5-4b9d-b86d-5e18ab9ca3fa.jpg ；https://td.sxwhkj.com/UpStore/ProductPic/2023/19ba1f6d-316e-451f-aff1-5b3559813d18.jpg ；https://td.sxwhkj.com/UpStore/ProductPic/2023/82584e2e-21ce-45c9-bdf4-7e7345ec03dd.jpg"
+        }
+      }
+    },
+    {
+      "id": "普劳恩德-9QZ-2650-G4",
+      "brand": "普劳恩德",
+      "model": "9QZ-2650(G4)",
+      "group": "competitor",
+      "cutWidth": 2650.0,
+      "cutWidthText": "2650",
+      "dimensions": "6582×2785×4617",
+      "mass": "7520",
+      "engineBrand": "上柴（上海柴油机）",
+      "powerKw": "228",
+      "powerPs": "310",
+      "cuttingHeader": "直切割台 + 圆盘式割刀；厂家称自主研发2.65 m双圆盘式割台",
+      "feeding": "喂入辊，4个（未提预压喂入）",
+      "kernelProcessor": "对辊式，破碎率95%以上",
+      "drive": "液压驱动 / 静液压无级变速（投档表写手动变速，需核实）；液压助力转向",
+      "guideTire": "10/75-15.3（轮距1800 mm）",
+      "driveTire": "15-24（轮距1950 mm）",
+      "bin": "可选装料仓，带翻转油缸；容积与卸料高度未公开/需核实",
+      "speed": "3–8",
+      "chopLength": "10 / 14 / 18 / 25，四档可调；可怠速磨刀",
+      "price": "2026年1–7月补贴销售平均单价38.55万元/台（全国口径，成交均价非补贴额）；早期2023多省补贴额10.0–13.72万元（补贴额非价格）",
+      "photos": [
+        "http://www.plauern.com/product/qclshj/187.html",
+        "https://www.nongjitong.com/product/shenghe_9qz-2650_silage_maize_harvester.html",
+        "https://m.nongji1688.com/sell/show-5472497.html"
+      ],
+      "note": "普劳恩德河北农业机械有限公司（PLAUERN）；官网写作90Z-2650(G4)；G4与非G4版质量/功率不同，已分开",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "普劳恩德（PLAUERN，普劳恩德河北农业机械有限公司）",
+          "category": "行业媒体",
+          "source": "农机通产品页 https://www.nongjitong.com/product/shenghe_9qz-2650_silage_maize_harvester.html"
+        },
+        "型号": {
+          "content": "9QZ-2650(G4)（官网写作90Z-2650(G4)）",
+          "category": "厂家官网",
+          "source": "普劳恩德官网 http://www.plauern.com/product/qclshj/187.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "6582×2785×4617",
+          "category": "行业媒体",
+          "source": "微信公众号“实力登榜 耀世永康”2026-03-13 http://mp.weixin.qq.com/s?__biz=MzIzMzUwNTc3MA==&mid=2247485322&idx=1&sn=2d749c79c77b01594c1a88e6f6f7bef3"
+        },
+        "整机质量（kg）": {
+          "content": "7520（G4版标称；早期非G4版6900 kg，两版本勿混用）",
+          "category": "行业媒体",
+          "source": "微信公众号2026-03-13（同上）；农机通参数表（同上）"
+        },
+        "发动机品牌": {
+          "content": "上柴（上海柴油机）",
+          "category": "厂家官网",
+          "source": "普劳恩德官网（同上，配备上柴310马力涡轮增压发动机）"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "228 kW / 310 Ps（G4版）；早期非G4版202.5 kW / 275 Ps",
+          "category": "行业媒体",
+          "source": "微信公众号2026-03-13（同上）；普劳恩德官网（同上）；农机通（同上）"
+        },
+        "割幅（mm）": {
+          "content": "2650（2.65 m双圆盘割台）",
+          "category": "厂家官网",
+          "source": "普劳恩德官网（同上）；微信公众号2026-03-13（同上）"
+        },
+        "割台型式": {
+          "content": "直切割台 + 圆盘式割刀；厂家称自主研发2.65 m双圆盘式割台",
+          "category": "厂家官网",
+          "source": "普劳恩德官网（同上）；农机通技术参数表（同上）"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个（未提预压喂入）",
+          "category": "行业媒体",
+          "source": "农机通技术参数表（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式，破碎率95%以上",
+          "category": "厂家官网",
+          "source": "普劳恩德官网（同上）；农机通参数表（同上）"
+        },
+        "驱动方式": {
+          "content": "液压驱动 / 静液压无级变速（投档表写手动变速，需核实）；液压助力转向",
+          "category": "厂家官网",
+          "source": "普劳恩德官网（同上）；农机通参数表（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "10/75-15.3（轮距1800 mm）",
+          "category": "行业媒体",
+          "source": "农机1688 https://m.nongji1688.com/sell/show-5472497.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "15-24（轮距1950 mm）",
+          "category": "行业媒体",
+          "source": "农机1688（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "可选装料仓，带翻转油缸；容积与卸料高度未公开/需核实",
+          "category": "厂家官网",
+          "source": "普劳恩德官网产品特点（同上）；农机通产品介绍（同上）"
+        },
+        "作业速度范围（km/h）": {
+          "content": "3–8",
+          "category": "行业媒体",
+          "source": "农机通技术参数表（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "10 / 14 / 18 / 25，四档可调；可怠速磨刀",
+          "category": "厂家官网",
+          "source": "普劳恩德官网（同上）；农机通参数表（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2026年1–7月补贴销售平均单价38.55万元/台（全国口径，成交均价非补贴额）；早期2023多省补贴额10.0–13.72万元（补贴额非价格）",
+          "category": "行业媒体",
+          "source": "数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df ；农机通补贴表（同上）"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "官网产品页；农机通产品图页；农机1688页面",
+          "category": "照片链接",
+          "source": "http://www.plauern.com/product/qclshj/187.html ；https://www.nongjitong.com/product/shenghe_9qz-2650_silage_maize_harvester.html ；https://m.nongji1688.com/sell/show-5472497.html"
+        }
+      }
+    },
+    {
+      "id": "普劳恩德-9QZ-2650A",
+      "brand": "普劳恩德",
+      "model": "9QZ-2650A",
+      "group": "competitor",
+      "cutWidth": 2650.0,
+      "cutWidthText": "2650",
+      "dimensions": "6465×2785×4871",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实（同厂9QZ-2650系列为上柴，但不能据此断定本型号）",
+      "powerKw": "202.5",
+      "powerPs": "275",
+      "cuttingHeader": "直切割台，圆盘式割刀（自走圆盘式）",
+      "feeding": "喂入辊，4个",
+      "kernelProcessor": "对辊式",
+      "drive": "液压驱动（手动变速）",
+      "guideTire": "10/75-15.3（轮距1800 mm）",
+      "driveTire": "15-24（轮距1950 mm）",
+      "bin": "未公开/需核实",
+      "speed": "3–8",
+      "chopLength": "10 / 14 / 18 / 25（可调）",
+      "price": "未公开/需核实（农机1688页面指导价“面议”）",
+      "photos": [
+        "http://www.plauern.com/product/qclshj/188.html",
+        "https://fled.nongji1688.com/sell/itemid-5472456.shtml"
+      ],
+      "note": "2022版投档参数；官网写作90Z-2650A；整机质量/发动机品牌未公开",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "普劳恩德（PLAUERN，普劳恩德河北农业机械有限公司）",
+          "category": "行业媒体",
+          "source": "农机哥 https://m.nongjige.com/showinfo-361-71571-0.html"
+        },
+        "型号": {
+          "content": "9QZ-2650A（官网写作90Z-2650A）",
+          "category": "厂家官网",
+          "source": "普劳恩德官网 http://www.plauern.com/product/qclshj/188.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "6465×2785×4871",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥2022版参数表 https://m.nongjige.com/showinfo-361-71571-0.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥2022版参数表（同上）"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实（同厂9QZ-2650系列为上柴，但不能据此断定本型号）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥2022版参数表（同上）"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "202.5 kW ≈ 275 Ps（Ps为换算值，同系列另处标称275马力）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥2022版参数表（同上）"
+        },
+        "割幅（mm）": {
+          "content": "2650",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥2022版参数表（同上）"
+        },
+        "割台型式": {
+          "content": "直切割台，圆盘式割刀（自走圆盘式）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥2022版参数表（同上）"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥2022版参数表（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥2022版参数表（同上）"
+        },
+        "驱动方式": {
+          "content": "液压驱动（手动变速）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥2022版参数表（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "10/75-15.3（轮距1800 mm）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥2022版参数表（同上）"
+        },
+        "驱动轮轮胎规格": {
+          "content": "15-24（轮距1950 mm）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥2022版参数表（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥2022版参数表（同上）"
+        },
+        "作业速度范围（km/h）": {
+          "content": "3–8",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥2022版参数表（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "10 / 14 / 18 / 25（可调）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "农机哥2022版参数表（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开/需核实（农机1688页面指导价“面议”）",
+          "category": "行业媒体",
+          "source": "农机1688 https://fled.nongji1688.com/sell/itemid-5472456.shtml"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "官网产品页；农机1688页面",
+          "category": "照片链接",
+          "source": "http://www.plauern.com/product/qclshj/188.html ；https://fled.nongji1688.com/sell/itemid-5472456.shtml"
+        }
+      }
+    },
+    {
+      "id": "君峰-9QZ-2620E",
+      "brand": "君峰",
+      "model": "9QZ-2620E",
+      "group": "competitor",
+      "cutWidth": null,
+      "cutWidthText": "未公开/需核实",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "未公开/需核实",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "新疆49.0–49.5万元（2026年7月以来补贴公示成交价，非补贴额）；2026年1–7月全国补贴均价48.81万元/台",
+      "photos": [
+        "http://mp.weixin.qq.com/s?__biz=MjM5OTEwMTUzNA==&mid=2650804386&idx=2&sn=bb10cd5fc6f2be8f2361fc44e7d18c92"
+      ],
+      "note": "2026年1–7月全国青贮机补贴销量第1名；本机技术参数几乎全部未公开，割幅仅为型号推定，暂列观察",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "君峰（河北君峰收获机械有限公司）",
+          "category": "行业媒体",
+          "source": "数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "型号": {
+          "content": "9QZ-2620E",
+          "category": "行业媒体",
+          "source": "数说农机（同上）"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "数说农机（同上）"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "数说农机（同上）"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "数说农机（同上）"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "数说农机（同上）"
+        },
+        "割幅（mm）": {
+          "content": "未公开/需核实（型号含2620，同系列9QZ-2620A明确2620 mm，本机未检索到明确参数表）",
+          "category": "行业媒体",
+          "source": "数说农机（同上）；万鸿投档平台9QZ-2620A https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=890464"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "数说农机（同上）"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "数说农机（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "数说农机（同上）"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "数说农机（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "数说农机（同上）"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "数说农机（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "数说农机（同上）"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "数说农机（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "行业媒体",
+          "source": "数说农机（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "新疆49.0–49.5万元（2026年7月以来补贴公示成交价，非补贴额）；2026年1–7月全国补贴均价48.81万元/台",
+          "category": "行业媒体",
+          "source": "数说农机 http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd ；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "未找到明确标注本型号的照片页；可参见同品牌演示会作业图/视频",
+          "category": "照片链接",
+          "source": "http://mp.weixin.qq.com/s?__biz=MjM5OTEwMTUzNA==&mid=2650804386&idx=2&sn=bb10cd5fc6f2be8f2361fc44e7d18c92"
+        }
+      }
+    },
+    {
+      "id": "君峰-9QZ-2620A-G4",
+      "brand": "君峰",
+      "model": "9QZ-2620A(G4)",
+      "group": "competitor",
+      "cutWidth": 2620.0,
+      "cutWidthText": "2620",
+      "dimensions": "7140×2710×4520（抛送筒向正后方）",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实（2019款宣传提210马力潍柴高压共轨，未明确对应本型号）",
+      "powerKw": "154",
+      "powerPs": "209",
+      "cuttingHeader": "直切割台 + 旋转冲击式割刀（圆盘式割刀）；自走圆盘式；双圆盘设计替代绞龙喂入",
+      "feeding": "喂入辊，4个",
+      "kernelProcessor": "揉搓板式（投档注明“无或非对辊式”，分档为“2.6m及以上自走圆盘式、无或非对辊式籽粒破碎”）",
+      "drive": "液压驱动，手动变速；厂家宣传美国丹佛斯静液压驱动系统（是否专指本型号需核实）",
+      "guideTire": "10/75-15.3（轮距1850 mm）",
+      "driveTire": "15-24（轮距1885 mm）",
+      "bin": "未公开/需核实（资料提及“防倾斜料仓”，未明确对应本型号容积与卸料高度）",
+      "speed": "2–5",
+      "chopLength": "未公开/需核实（投档表该项为“/”）",
+      "price": "2023成交价：河北石家庄32.0万、山东泰安32.5万、新疆喀什37.0万、安徽蚌埠30.0万、内蒙古包头29.5万；2023河北主销价31–32万；投档销售价42.5万；2023多省补贴额5.86–12.72万元（补贴额非价格）",
+      "photos": [
+        "https://td.sxwhkj.com/UpStore/ProductPic/2021/bb8f113d-561f-4eed-b238-852e917ba057.jpg",
+        "https://td.sxwhkj.com/UpStore/ProductPic/2021/af462352-171f-4899-9628-b19731dfb317.jpg",
+        "https://td.sxwhkj.com/UpStore/ProductPic/2021/d3fdab6f-46f8-4b99-87dd-e5290cb31b73.jpg"
+      ],
+      "note": "参数公开较完整；发动机品牌未确认（2019款潍柴210马力不可套用）",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "君峰（河北君峰收获机械有限公司）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台 https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=890464"
+        },
+        "型号": {
+          "content": "9QZ-2620A / 9QZ-2620A(G4)（原9QZ-2620A）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "7140×2710×4520（抛送筒向正后方）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上，未列整机质量）"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实（2019款宣传提210马力潍柴高压共轨，未明确对应本型号）",
+          "category": "行业媒体",
+          "source": "微信公众号“君峰收获机2019款系列产品重磅发布” http://mp.weixin.qq.com/s?__biz=MzkzMzQ5NjY0Nw==&mid=2247507407&idx=3&sn=da67d6fe11577defede5be6b597d6c6e"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "154 kW ≈ 209 Ps（Ps为换算值，公开资料未标称马力）；额定转速2200 r/min",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "割幅（mm）": {
+          "content": "2620",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）；农机通 https://www.nongjitong.com/product/hbjunfeng_9qz-2620a_silage_harvester.html"
+        },
+        "割台型式": {
+          "content": "直切割台 + 旋转冲击式割刀（圆盘式割刀）；自走圆盘式；双圆盘设计替代绞龙喂入",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）；2023河北演示会稿（同上）"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "籽粒破碎机构型式": {
+          "content": "揉搓板式（投档注明“无或非对辊式”，分档为“2.6m及以上自走圆盘式、无或非对辊式籽粒破碎”）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "驱动方式": {
+          "content": "液压驱动，手动变速；厂家宣传美国丹佛斯静液压驱动系统（是否专指本型号需核实）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）；微信公众号2019款发布稿（同上）"
+        },
+        "导向轮轮胎规格": {
+          "content": "10/75-15.3（轮距1850 mm）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "驱动轮轮胎规格": {
+          "content": "15-24（轮距1885 mm）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实（资料提及“防倾斜料仓”，未明确对应本型号容积与卸料高度）",
+          "category": "行业媒体",
+          "source": "微信公众号2019款发布稿（同上）"
+        },
+        "作业速度范围（km/h）": {
+          "content": "2–5",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实（投档表该项为“/”）",
+          "category": "农机补贴目录/投挡平台",
+          "source": "万鸿农机投档平台（同上）"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2023成交价：河北石家庄32.0万、山东泰安32.5万、新疆喀什37.0万、安徽蚌埠30.0万、内蒙古包头29.5万；2023河北主销价31–32万；投档销售价42.5万；2023多省补贴额5.86–12.72万元（补贴额非价格）",
+          "category": "行业媒体",
+          "source": "农机通成交价格表 https://www.nongjitong.com/product/hbjunfeng_9qz-2620a_silage_harvester.html ；中国农业机械化信息网 https://www.came.net.cn/secondLevelPage/info/31/163183 ；万鸿农机投档平台（同上）"
+        },
+        "照片（整机作业或静态照片链接）": {
+          "content": "补贴平台产品图（三张）；农机通产品页",
+          "category": "照片链接",
+          "source": "https://td.sxwhkj.com/UpStore/ProductPic/2021/bb8f113d-561f-4eed-b238-852e917ba057.jpg ；https://td.sxwhkj.com/UpStore/ProductPic/2021/af462352-171f-4899-9628-b19731dfb317.jpg ；https://td.sxwhkj.com/UpStore/ProductPic/2021/d3fdab6f-46f8-4b99-87dd-e5290cb31b73.jpg"
+        }
+      }
+    }
+  ],
+  "others": [
+    {
+      "id": "other-伟凡-美斯柯金牛-京英-4QZ-2600-G4",
+      "maker": "原阳县伟凡农机有限公司",
+      "brand": "伟凡/美斯柯金牛/京英",
+      "model": "4QZ-2600(G4)",
+      "cutWidth": 2620.0,
+      "cutWidthText": "2620",
+      "evidence": "明确参数",
+      "keyParams": "221 kW；喂入辊4个；盘式切碎；揉搓板式籽粒破碎；外形6705×2845×4550 mm",
+      "price": "2023年新疆补贴成交35.864–43.000万元；2023年中央补贴约107200元",
+      "sources": [
+        "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html",
+        "https://m.nongjige.com/showinfo-361-38819-0.html"
+      ],
+      "note": "现型号4QZ-2600(G4)，原4QZ-2600",
+      "needVerify": false
+    },
+    {
+      "id": "other-伟凡-9QZ-2600-G4",
+      "maker": "原阳县伟凡农机有限公司",
+      "brand": "伟凡",
+      "model": "9QZ-2600(G4)",
+      "cutWidth": null,
+      "cutWidthText": "未公开",
+      "evidence": "需核实",
+      "keyParams": "厂家官网列有该型号，未公开割幅参数",
+      "price": "未公开",
+      "sources": [
+        "https://www.yywfnj.com/q/h/about.html"
+      ],
+      "note": "不可断言属于区间",
+      "needVerify": true
+    },
+    {
+      "id": "other-方锐-青储王-9QZ-2650A-G4",
+      "maker": "宁晋县方锐农业机械有限公司",
+      "brand": "方锐/青储王",
+      "model": "9QZ-2650A(G4)",
+      "cutWidth": 2650.0,
+      "cutWidthText": "2650",
+      "evidence": "明确参数",
+      "keyParams": "176.5 kW；喂入辊4个；盘式切碎；揉搓板式籽粒破碎；作业速度2–6 km/h",
+      "price": "2023新疆37.764–38.200万元；2024宁夏34万元；2026政府采购中标42.5万元",
+      "sources": [
+        "https://item.nongji360.com/107602",
+        "https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-方锐-9QZ-2650-G4",
+      "maker": "宁晋县方锐农业机械有限公司",
+      "brand": "方锐",
+      "model": "9QZ-2650(G4)",
+      "cutWidth": null,
+      "cutWidthText": "未公开",
+      "evidence": "需核实",
+      "keyParams": "2026年单品补贴销量4台、均价38.55万元/台",
+      "price": "38.55万元/台（2026均价）",
+      "sources": [
+        "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+      ],
+      "note": "与2650A关系待确认，无独立割幅参数",
+      "needVerify": true
+    },
+    {
+      "id": "other-犇牛-4QZ-2600",
+      "maker": "山东犇牛畜牧机械设备有限公司",
+      "brand": "犇牛",
+      "model": "4QZ-2600",
+      "cutWidth": 2660.0,
+      "cutWidthText": "2660",
+      "evidence": "明确参数",
+      "keyParams": "199 kW；喂入辊2个；盘式切碎；锤片式籽粒破碎；外形7100×2850×4500 mm；结构质量8000 kg",
+      "price": "未公开/需核实",
+      "sources": [
+        "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+      ],
+      "note": "平台报“面议”，旧版参数冲突",
+      "needVerify": false
+    },
+    {
+      "id": "other-巨昌-4QZ-2650",
+      "maker": "赤峰巨昌机械有限公司",
+      "brand": "巨昌",
+      "model": "4QZ-2650",
+      "cutWidth": 2650.0,
+      "cutWidthText": "2650",
+      "evidence": "明确参数",
+      "keyParams": "206 kW（280马力）；喂入辊4个；圆盘式割刀2个；滚筒式切碎；对辊式籽粒破碎；外形7350×2960×5500 mm",
+      "price": "2023年中央补贴多为117200元（补贴额非价格）",
+      "sources": [
+        "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-巨昌-4QZ-2700",
+      "maker": "赤峰巨昌机械有限公司",
+      "brand": "巨昌",
+      "model": "4QZ-2700",
+      "cutWidth": 2700.0,
+      "cutWidthText": "2700",
+      "evidence": "明确参数",
+      "keyParams": "191 kW；整机质量6100 kg",
+      "price": "未公开",
+      "sources": [
+        "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-元一-元正-9QZ-2650",
+      "maker": "河北元正农业机械有限公司",
+      "brand": "元一/元正",
+      "model": "9QZ-2650",
+      "cutWidth": 2650.0,
+      "cutWidthText": "2650",
+      "evidence": "明确参数",
+      "keyParams": "221 kW；喂入辊4个；轮盘式切碎；揉搓板式籽粒破碎",
+      "price": "2022年新疆38万元",
+      "sources": [
+        "http://www.hebeiyuanzheng.com/news_index/29.html"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-元一-元正-9QZ-2610",
+      "maker": "河北元正农业机械有限公司",
+      "brand": "元一/元正",
+      "model": "9QZ-2610",
+      "cutWidth": 2610.0,
+      "cutWidthText": "2610",
+      "evidence": "明确参数",
+      "keyParams": "154 kW；圆盘式割刀；无籽粒破碎机构",
+      "price": "未公开",
+      "sources": [
+        "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-元一-元正-9QZ-2700",
+      "maker": "河北元正农业机械有限公司",
+      "brand": "元一/元正",
+      "model": "9QZ-2700",
+      "cutWidth": 2700.0,
+      "cutWidthText": "2700",
+      "evidence": "明确参数",
+      "keyParams": "243 kW",
+      "price": "未公开",
+      "sources": [
+        "http://www.hebeiyuanzheng.com/news_index/33.html"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-元一-元正-9QZ-2900",
+      "maker": "河北元正农业机械有限公司",
+      "brand": "元一/元正",
+      "model": "9QZ-2900",
+      "cutWidth": 2900.0,
+      "cutWidthText": "2900",
+      "evidence": "明确参数",
+      "keyParams": "247 kW；喂入辊7个；滚筒式；对辊式籽粒破碎",
+      "price": "2022年新疆45–46万元",
+      "sources": [
+        "https://m.nongjige.com/showinfo-361-73731-0.html"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-元一-元正-9QZ-2900A",
+      "maker": "河北元正农业机械有限公司",
+      "brand": "元一/元正",
+      "model": "9QZ-2900A",
+      "cutWidth": 2900.0,
+      "cutWidthText": "2900",
+      "evidence": "明确参数",
+      "keyParams": "243 kW；喂入辊4个；轮盘式；揉搓板式",
+      "price": "未公开",
+      "sources": [
+        "http://www.hebeiyuanzheng.com/news_index/34.html"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-元一-元正-9QZ-3000-非G4",
+      "maker": "河北元正农业机械有限公司",
+      "brand": "元一/元正",
+      "model": "9QZ-3000（非G4）",
+      "cutWidth": 2940.0,
+      "cutWidthText": "2940",
+      "evidence": "明确参数",
+      "keyParams": "265 kW；官网规格表割幅2940 mm（<3000）",
+      "price": "未公开",
+      "sources": [
+        "https://www.hebeiyuanzheng.com/news_index/35.html"
+      ],
+      "note": "G4版割幅是否仍为2940需核实",
+      "needVerify": true
+    },
+    {
+      "id": "other-润达-9QZ-2600-G4",
+      "maker": "山东润达农牧科技有限公司",
+      "brand": "润达",
+      "model": "9QZ-2600(G4)",
+      "cutWidth": 2600.0,
+      "cutWidthText": "2600",
+      "evidence": "明确参数",
+      "keyParams": "176 kW（WP6G240E330/472）；喂入辊4个；滚筒式切碎；揉搓板式籽粒破碎；6 m³自卸料箱",
+      "price": "未公开",
+      "sources": [
+        "http://www.rdnongmu.com/2021/harvester_1202/6.html",
+        "https://m.nongjige.com/showinfo-361-166845-0.html"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-润达-9QZ-2800",
+      "maker": "山东润达农牧科技有限公司",
+      "brand": "润达",
+      "model": "9QZ-2800",
+      "cutWidth": 2800.0,
+      "cutWidthText": "2800",
+      "evidence": "明确参数",
+      "keyParams": "206 kW；四驱；喂入辊4个；滚筒式切碎；对辊式籽粒破碎",
+      "price": "未公开",
+      "sources": [
+        "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-奥特丰-9QZ-2650",
+      "maker": "石家庄万通机械制造有限公司",
+      "brand": "奥特丰",
+      "model": "9QZ-2650",
+      "cutWidth": 2615.0,
+      "cutWidthText": "2615（鉴定）/2650（宣传）",
+      "evidence": "明确参数（两值均在区间）",
+      "keyParams": "162 kW（上柴SC9D220G3，宣传另称155 kW/210马力）；喂入辊4个；盘式切碎；揉搓板式籽粒破碎；280°抛送筒回转",
+      "price": "未公开/需核实",
+      "sources": [
+        "https://www.nongjige.com/showinfo-248-47635-0.html",
+        "https://item.nongji360.com/64992"
+      ],
+      "note": "建议以鉴定参数2615 mm为准",
+      "needVerify": false
+    },
+    {
+      "id": "other-信聚-9QZ-2650-滚刀式",
+      "maker": "石家庄信聚农牧机械有限公司",
+      "brand": "信聚",
+      "model": "9QZ-2650（滚刀式）",
+      "cutWidth": 2650.0,
+      "cutWidthText": "2650/2600",
+      "evidence": "明确参数（两值均在区间）",
+      "keyParams": "247 kW（336马力）；自走其他式（滚刀/地滚刀割台）；滚筒式切碎；破碎率标称90%以上",
+      "price": "未公开",
+      "sources": [
+        "https://item.nongji360.com/67066",
+        "https://www.nongjitong.com/product/xinju_47266203.html"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-信聚-9QZ-2800",
+      "maker": "石家庄信聚农牧机械有限公司",
+      "brand": "信聚",
+      "model": "9QZ-2800",
+      "cutWidth": 2750.0,
+      "cutWidthText": "2750（鉴定）/2850（宣传）",
+      "evidence": "明确参数（两值均在区间）",
+      "keyParams": "206 kW；喂入辊4个（往复式版为8辊）；滚筒式切碎；无籽粒破碎配置",
+      "price": "未公开",
+      "sources": [
+        "https://m.nongjige.com/showinfo-361-76439-0.html",
+        "https://www.nongjige.com/showinfo-248-28482-0.html",
+        "https://item.nongji360.com/66501"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-利裕丰-9QZ-2600B",
+      "maker": "河北利裕丰机械有限公司",
+      "brand": "利裕丰",
+      "model": "9QZ-2600B",
+      "cutWidth": 2650.0,
+      "cutWidthText": "2650",
+      "evidence": "明确参数",
+      "keyParams": "228 kW；喂入辊5个；滚筒式切碎；对辊式籽粒破碎；外形6300×2840×4950 mm",
+      "price": "2024年宁夏35.0–35.5万元；该档次中央补贴117200元",
+      "sources": [
+        "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002",
+        "http://www.nongji666.com/product/38522.1.html"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-美诺-9265A-G4",
+      "maker": "中机美诺科技股份有限公司",
+      "brand": "美诺",
+      "model": "9265A(G4)",
+      "cutWidth": 2900.0,
+      "cutWidthText": "2900",
+      "evidence": "明确参数",
+      "keyParams": "官网242 kW/投档265 kW；喂入辊5个；滚刀式切碎、弯刀组合动刀24片；对辊式籽粒破碎；静液压驱动",
+      "price": "2025年甘肃78万元、河南50万元；2023年中央补贴多为117200元",
+      "sources": [
+        "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984",
+        "http://www.menoble.com/product/277380651"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-神牛-4QZ-2800",
+      "maker": "获嘉县神牛机械制造有限公司",
+      "brand": "神牛",
+      "model": "4QZ-2800",
+      "cutWidth": 2800.0,
+      "cutWidthText": "2800",
+      "evidence": "明确参数",
+      "keyParams": "206 kW（国四）；喂入辊4个；盘式切碎；揉搓板式籽粒破碎；外形7300×2900×4950 mm",
+      "price": "本型号价格未公开；品牌整体2026年1–7月均价28.57万元/台（非本型号专属价）",
+      "sources": [
+        "https://m.nongjige.com/showinfo-361-131473-0.html",
+        "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-京英-9QZ-2600-G4",
+      "maker": "河南远方农业机械有限公司",
+      "brand": "京英",
+      "model": "9QZ-2600(G4)",
+      "cutWidth": 2620.0,
+      "cutWidthText": "2620",
+      "evidence": "明确参数",
+      "keyParams": "221 kW；喂入辊1对；盘式切碎；揉搓板式籽粒破碎；外形6700×2850×4550 mm",
+      "price": "投档销售价375200元；2023年新疆346440元；2022年新疆32.864万元",
+      "sources": [
+        "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934",
+        "https://m.nongjige.com/showinfo-361-29638-0.html"
+      ],
+      "note": "—",
+      "needVerify": false
+    },
+    {
+      "id": "other-豫舒-4QZ-2600-G4",
+      "maker": "河南省豫舒机械设备制造有限公司",
+      "brand": "豫舒",
+      "model": "4QZ-2600(G4)",
+      "cutWidth": 2600.0,
+      "cutWidthText": "2600",
+      "evidence": "明确参数",
+      "keyParams": "160 kW（页面另标202.5 kW，需核实）；喂入辊5个；滚筒式切碎；无籽粒破碎；外形6250×2700×4300 mm",
+      "price": "未公开/需核实",
+      "sources": [
+        "https://m.nongjige.com/showinfo-361-136976-0.html"
+      ],
+      "note": "功率口径冲突",
+      "needVerify": false
+    },
+    {
+      "id": "other-福沃-4QZ-2700-G4",
+      "maker": "赤峰市福沃机械有限公司",
+      "brand": "福沃",
+      "model": "4QZ-2700(G4)",
+      "cutWidth": 2680.0,
+      "cutWidthText": "2680/2690",
+      "evidence": "明确参数（版本差异）",
+      "keyParams": "202.5 kW；喂入辊5个；滚筒式切碎；投档为对辊式破碎、2021版为揉搓板式（版本差异需核实）",
+      "price": "未公开",
+      "sources": [
+        "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080",
+        "https://m.nongjige.com/showinfo-361-67058-0.html"
+      ],
+      "note": "山东审核表另列新乡市福沃4QZ-2700割幅2700，是否同产品需核实",
+      "needVerify": true
+    },
+    {
+      "id": "other-中农博远-4QZ-2800-2800配置",
+      "maker": "中农博远",
+      "brand": "中农博远",
+      "model": "4QZ-2800（2800配置）",
+      "cutWidth": 2800.0,
+      "cutWidthText": "2800",
+      "evidence": "明确参数",
+      "keyParams": "160 kW（220马力）/190 kW（260马力）；喂入辊8个；往复式割台；切碎长度15–35 mm",
+      "price": "未公开",
+      "sources": [
+        "https://www.nongjitong.com/product/354491.html",
+        "https://m.nongjige.com/showinfo-248-28833-0.html"
+      ],
+      "note": "3000 mm配置版本排除",
+      "needVerify": false
+    },
+    {
+      "id": "other-驰立-4QZ-2800",
+      "maker": "河南驰立机械有限公司",
+      "brand": "驰立",
+      "model": "4QZ-2800",
+      "cutWidth": 2800.0,
+      "cutWidthText": "2800",
+      "evidence": "需核实",
+      "keyParams": "补贴记录出现在新疆多县，配套参数页面显示工作幅宽2800 mm",
+      "price": "未公开",
+      "sources": [
+        "https://m.nongjige.com/showinfo-248-28833-0.html"
+      ],
+      "note": "厂家与参数对应关系需核实",
+      "needVerify": true
+    },
+    {
+      "id": "other-开元刀神-9QZ-2800",
+      "maker": "开元刀神（厂家全称待核实）",
+      "brand": "开元刀神",
+      "model": "9QZ-2800",
+      "cutWidth": 2800.0,
+      "cutWidthText": "2800",
+      "evidence": "明确参数（厂家待核实）",
+      "keyParams": "160 kW（上柴SC9D220G2B1）；喂入辊8个；卧式往复割台",
+      "price": "未公开",
+      "sources": [
+        "https://m.nongji1688.com/sell/show-5456501.html"
+      ],
+      "note": "厂家全称需核实",
+      "needVerify": true
+    },
+    {
+      "id": "other-迪美-4QZ-2600-G4",
+      "maker": "洛阳迪美",
+      "brand": "迪美",
+      "model": "4QZ-2600(G4)",
+      "cutWidth": 2600.0,
+      "cutWidthText": "2600（电商标题）",
+      "evidence": "需核实",
+      "keyParams": "LR6M240-44发动机、176.5 kW、滚筒式切碎、20动刀",
+      "price": "平台8.89万元起（价格异常低，需核实）",
+      "sources": [
+        "https://m.51sole.com/b2b/pd_446618337.htm"
+      ],
+      "note": "正式鉴定割幅参数未公开",
+      "needVerify": true
+    },
+    {
+      "id": "other-花溪-4QZ-2600-G4",
+      "maker": "新乡市花溪科技股份有限公司",
+      "brand": "花溪",
+      "model": "4QZ-2600(G4)",
+      "cutWidth": null,
+      "cutWidthText": "未公开",
+      "evidence": "需核实",
+      "keyParams": "数说农机文章提及该型号新疆27万元；厂家公开资料未见割幅参数",
+      "price": "新疆27万元（2026）",
+      "sources": [
+        "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+      ],
+      "note": "不确认属于区间",
+      "needVerify": true
+    },
+    {
+      "id": "other-元一-元正-9QZ-3000-G4",
+      "maker": "河北元正农业机械有限公司",
+      "brand": "元一/元正",
+      "model": "9QZ-3000(G4)",
+      "cutWidth": null,
+      "cutWidthText": "未公开",
+      "evidence": "需核实",
+      "keyParams": "2026年均价49.33万元；非G4版9QZ-3000官网割幅2940 mm",
+      "price": "49.33万元/台（2026均价）",
+      "sources": [
+        "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+      ],
+      "note": "G4版割幅未核实",
+      "needVerify": true
+    }
+  ]
+}
