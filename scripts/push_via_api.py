@@ -17,7 +17,8 @@ REPO = "qingxiaozhu-competitor-platform"
 BRANCH = "main"
 API = f"https://api.github.com/repos/{OWNER}/{REPO}"
 
-SKIP_DIRS = {".git", "__pycache__", ".github"}
+SKIP_DIRS = {".git", "__pycache__"}
+SKIP_FILES = {"data/models.backup.json"}  # 本地回滚备份，不部署到 Pages
 INCLUDE_DOTGITHUB = True  # 需要上传 workflow
 
 
@@ -58,6 +59,8 @@ def collect_files():
                 continue
             full = os.path.join(dirpath, fn)
             rel = os.path.join(rel_dir, fn).replace("\\", "/") if rel_dir else fn
+            if rel in SKIP_FILES:
+                continue
             files.append((rel, full))
     return files
 
