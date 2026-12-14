@@ -40,6 +40,7 @@
   let DATA = { meta: {}, models: [], others: [] };
   let LOGS = [];
   let view = "models";
+  let subview = "main";
   let activeBand = "2.6-3.0";
 
   const $ = (id) => document.getElementById(id);
@@ -148,6 +149,8 @@
 
     renderKpis();
     applyBandUi();
+    $("subMainCount").textContent = models.length;
+    $("subOtherCount").textContent = others.length;
     fillSelect("fBrand", uniqueSorted(models.map((x) => x.brand)));
     fillSelect("fHeader", uniqueSorted(models.map((x) => x.cuttingHeader).filter(Boolean)));
     fillSelect("fProcessor", uniqueSorted(models.map((x) => x.kernelProcessor).filter(Boolean)));
@@ -248,6 +251,9 @@
     document.querySelectorAll(".nav-btn").forEach((btn) => {
       btn.addEventListener("click", () => setView(btn.dataset.view));
     });
+    document.querySelectorAll("#modelSubtabs .subtab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => setSubView(btn.dataset.subview));
+    });
     document.querySelectorAll("#bandTabs .band-btn").forEach((btn) => {
       btn.addEventListener("click", () => setBand(btn.dataset.band, btn.dataset.lo, btn.dataset.hi));
     });
@@ -293,10 +299,20 @@
 
   function setView(next) {
     view = next;
-    const map = { models: "viewModels", others: "viewOthers", updates: "viewUpdates" };
+    const map = { models: "viewModels", updates: "viewUpdates" };
     document.querySelectorAll(".nav-btn").forEach((btn) => btn.classList.toggle("active", btn.dataset.view === next));
     Object.values(map).forEach((id) => $(id).classList.remove("active"));
     $(map[next] || map.models).classList.add("active");
+    render();
+  }
+
+  function setSubView(next) {
+    subview = next === "others" ? "others" : "main";
+    document.querySelectorAll("#modelSubtabs .subtab-btn").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.subview === subview);
+    });
+    $("subviewMain").classList.toggle("active", subview === "main");
+    $("subviewOthers").classList.toggle("active", subview === "others");
     render();
   }
 
@@ -352,8 +368,8 @@
   }
 
   function render() {
-    if (view === "others") renderOthers();
-    else if (view === "updates") renderUpdates();
+    if (view === "updates") renderUpdates();
+    else if (subview === "others") renderOthers();
     else renderModels();
   }
 
@@ -645,12 +661,12 @@
   function exportCurrent() {
     let items;
     let name;
-    if (view === "others") {
-      items = filteredOthers();
-      name = "others";
-    } else if (view === "updates") {
+    if (view === "updates") {
       items = LOGS;
       name = "updates";
+    } else if (subview === "others") {
+      items = filteredOthers();
+      name = "others";
     } else {
       items = filteredModels();
       name = "models";

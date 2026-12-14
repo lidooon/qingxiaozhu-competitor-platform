@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>青贮机械竞品情报中心 · 自走式青饲料收获机</title>
-<link rel="stylesheet" href="styles.css?v=20261214e">
+<link rel="stylesheet" href="styles.css?v=20261214f">
 <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
 </head>
 <body>
@@ -14,7 +14,7 @@
   <div class="topbar-inner">
     <div class="brand">
       <div class="brand-logo">
-        <img src="assets/wuzheng-logo.png?v=20261214e" alt="五征">
+        <img src="assets/wuzheng-logo.png?v=20261214f" alt="五征">
       </div>
       <div class="brand-text">
         <div class="brand-title">青贮机械竞品情报中心</div>
@@ -22,8 +22,7 @@
       </div>
     </div>
     <nav class="topnav">
-      <button class="nav-btn active" data-view="models">竞品机型</button>
-      <button class="nav-btn" data-view="others">扩展机型</button>
+      <button class="nav-btn active" data-view="models">机型库</button>
       <button class="nav-btn" data-view="updates">更新日志</button>
     </nav>
     <div class="topbar-actions">
@@ -109,8 +108,13 @@
     </div>
   </section>
 
-  <!-- ===== 主表 ===== -->
+  <!-- ===== 机型库：主销机型 / 扩展机型 ===== -->
   <section id="viewModels" class="view active">
+    <div class="subtabs" id="modelSubtabs">
+      <button class="subtab-btn active" data-subview="main">主销机型 <span class="subtab-count" id="subMainCount"></span></button>
+      <button class="subtab-btn" data-subview="others">扩展机型 <span class="subtab-count" id="subOtherCount"></span></button>
+    </div>
+    <div id="subviewMain" class="subview active">
     <div class="table-card">
       <div class="table-head-bar">
         <h2>主销机型参数对比 <span class="count-pill" id="modelCountPill"></span></h2>
@@ -146,10 +150,9 @@
         </table>
       </div>
     </div>
-  </section>
+    </div>
 
-  <!-- ===== 扩展机型 ===== -->
-  <section id="viewOthers" class="view">
+    <div id="subviewOthers" class="subview">
     <div class="table-card">
       <div class="table-head-bar">
         <h2>其他合规厂家 <span class="count-pill" id="otherCountPill"></span></h2>
@@ -163,6 +166,7 @@
           <tbody id="tbodyOthers"></tbody>
         </table>
       </div>
+    </div>
     </div>
   </section>
 
@@ -226,7 +230,7 @@
   </div>
 </div>
 
-<script src="config.js?v=20261214e"></script>
-<script src="app.js?v=20261214e"></script>
+<script src="config.js?v=20261214f"></script>
+<script src="app.js?v=20261214f"></script>
 </body>
 </html>
