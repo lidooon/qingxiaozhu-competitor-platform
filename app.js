@@ -41,6 +41,8 @@
   let LOGS = [];
   let view = "models";
   let activeBand = "2.6-3.0";
+  const collapsedGroups = new Set();
+  const groupKeyOf = (x) => x.company || x.brand || "未标注厂商";
 
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({
@@ -290,6 +292,12 @@
       setBand("2.6-3.0", 2600, 3000);
     });
     $("btnExport").addEventListener("click", exportCurrent);
+    $("btnToggleGroups").addEventListener("click", () => {
+      const groups = new Set(filteredModels().map(groupKeyOf));
+      if (groups.size && collapsedGroups.size >= groups.size) collapsedGroups.clear();
+      else groups.forEach((g) => collapsedGroups.add(g));
+      renderModels();
+    });
     $("btnAdd").addEventListener("click", openModal);
     $("btnCloseModal").addEventListener("click", closeModal);
     $("modalMask").addEventListener("click", (e) => { if (e.target === $("modalMask")) closeModal(); });
@@ -384,52 +392,89 @@
 
   function renderModels() {
     const list = filteredModels();
-    $("resultCount").textContent = "共 " + list.length + " / " + (DATA.models || []).length + " 条主销机型";
+    const total = (DATA.models || []).length;
+    const groups = new Map();
+    list.forEach((x) => {
+      const g = groupKeyOf(x);
+      groups.set(g, (groups.get(g) || 0) + 1);
+    });
+    const ordered = [...list].sort((a, b) => {
+      const ga = groupKeyOf(a);
+      const gb = groupKeyOf(b);
+      if (ga !== gb) {
+        const oa = a.group === "ours" ? -1 : 1;
+        const ob = b.group === "ours" ? -1 : 1;
+        if (oa !== ob) return oa - ob;
+        return ga.localeCompare(gb, "zh-CN");
+      }
+      return String(a.model || "").localeCompare(String(b.model || ""), "zh-CN");
+    });
+
+    $("resultCount").textContent = "共 " + list.length + " / " + total + " 条竞品，分 " + groups.size + " 个厂商";
     $("modelCountPill").textContent = list.length + " 条";
+    $("btnToggleGroups").textContent = (groups.size && collapsedGroups.size >= groups.size) ? "全部展开" : "全部收起";
     const b = BANDS.find((x) => x.key === activeBand);
     $("tableScopeHint").textContent = "当前割幅：" + (b ? b.label : "自定义区间") +
-      " ｜ 共 " + (DATA.models || []).length + " 条竞品（原主销 + 扩展已合并）；点击型号下方“详情”查看完整字段与来源";
+      " ｜ 已按厂商分组，点击厂商行可折叠；共 " + total + " 条竞品（原主销 + 扩展已合并）";
 
     if (!list.length) {
       $("tbody").innerHTML = '<tr class="empty-row"><td colspan="20">没有匹配的机型，请放宽筛选条件。</td></tr>';
       return;
     }
 
-    $("tbody").innerHTML = list.map((x) => {
-      const price = isMissing(x.price)
-        ? '<span class="missing">' + esc(short(x.price, 42)) + "</span>"
-        : esc(short(x.price, 42));
+    let lastGroup = null;
+    let html = "";
+    ordered.forEach((x) => {
+      const g = groupKeyOf(x);
+      if (g !== lastGroup) {
+        const collapsed = collapsedGroups.has(g);
+        html += '<tr class="group-row' + (collapsed ? " collapsed" : "") + '" data-group="' + esc(g) + '">' +
+          '<td colspan="20"><span class="group-caret">▾</span><strong>' + esc(g) + "</strong>" +
+          '<span class="group-count">' + groups.get(g) + " 条</span>" +
+          (x.group === "ours" ? '<span class="group-ours">我方</span>' : "") + "</td></tr>";
+        lastGroup = g;
+      }
+      const hidden = collapsedGroups.has(g) ? " group-collapsed" : "";
+      const power = fmt(x.powerKw) + " / " + fmt(x.powerPs);
       const fourWheel = x.fourWheelDrive || MISSING;
-
-      return '<tr class="' + (x.group === "ours" ? "ours" : "") + '">' +
-        '<td class="col-brand cell-strong" title="' + esc(x.brand) + '">' + esc(fmt(x.company || x.brand)) +
+      const sub = x.sourceKind === "others"
+        ? '<div class="cell-sub">扩展机型 · ' + esc(x.evidence || "需核实") + "</div>" : "";
+      html += '<tr class="' + (x.group === "ours" ? "ours" : "") + hidden + '">' +
+        '<td class="col-brand cell-strong" title="' + esc(g) + '"><div class="clamp-2">' + esc(fmt(g)) + "</div>" +
           (x.group === "ours" ? '<div class="cell-sub">我方</div>' : "") + "</td>" +
-        '<td class="cell-strong">' + esc(fmt(x.model)) +
-          (x.sourceKind === "others"
-            ? '<div class="cell-sub">扩展机型 · ' + esc(x.evidence || "需核实") + "</div>"
-            : "") +
+        '<td class="cell-strong" title="' + esc(fmt(x.model)) + '"><div class="clamp-2">' + esc(fmt(x.model)) + "</div>" +
+          sub +
           '<button class="link-btn model-detail" data-id="' + esc(x.id) + '">详情</button></td>' +
-        clampCell(fmt(x.dimensions), x.dimensions, 56) +
+        clampCell(fmt(x.dimensions), x.dimensions, 44) +
         '<td class="num">' + esc(fmt(x.mass)) + "</td>" +
-        "<td>" + esc(fmt(x.engineBrand)) + "</td>" +
-        "<td>" + esc(fmt(x.powerKw)) + " / " + esc(fmt(x.powerPs)) + "</td>" +
+        clampCell(fmt(x.engineBrand), x.engineBrand, 40) +
+        clampCell(power, power, 24) +
         '<td class="num">' + esc(cutLabel(x)) + "</td>" +
-        clampCell(fmt(x.cuttingHeader), x.cuttingHeader, 46) +
-        clampCell(fmt(x.feeding), x.feeding, 34) +
-        clampCell(fmt(x.kernelProcessor), x.kernelProcessor, 34) +
-        clampCell(fmt(x.bin), x.bin, 34) +
-        clampCell(fmt(x.guideTire), x.guideTire, 34) +
-        clampCell(fmt(x.driveTire), x.driveTire, 34) +
-        "<td>" + esc(fmt(x.speed)) + "</td>" +
-        '<td><span class="missing">' + esc(fourWheel) + "</span></td>" +
-        clampCell(fmt(x.chopLength), x.chopLength, 34) +
-        "<td>" + price + "</td>" +
+        clampCell(fmt(x.cuttingHeader), x.cuttingHeader, 34) +
+        clampCell(fmt(x.feeding), x.feeding, 30) +
+        clampCell(fmt(x.kernelProcessor), x.kernelProcessor, 30) +
+        clampCell(fmt(x.bin), x.bin, 30) +
+        clampCell(fmt(x.guideTire), x.guideTire, 28) +
+        clampCell(fmt(x.driveTire), x.driveTire, 28) +
+        clampCell(fmt(x.speed), x.speed, 22) +
+        clampCell(fourWheel, fourWheel, 18) +
+        clampCell(fmt(x.chopLength), x.chopLength, 28) +
+        clampCell(fmt(x.price), x.price, 38) +
         "<td>" + photoCell(x, 0) + "</td>" +
         "<td>" + photoCell(x, 1) + "</td>" +
         "<td>" + photoCell(x, 2) + "</td>" +
         "</tr>";
-    }).join("");
+    });
+    $("tbody").innerHTML = html;
 
+    $("tbody").querySelectorAll(".group-row").forEach((row) => {
+      row.addEventListener("click", () => {
+        const g = row.dataset.group;
+        if (collapsedGroups.has(g)) collapsedGroups.delete(g);
+        else collapsedGroups.add(g);
+        renderModels();
+      });
+    });
     $("tbody").querySelectorAll(".model-detail").forEach((btn) => {
       btn.addEventListener("click", () => openDetail(btn.dataset.id));
     });
