@@ -317,7 +317,7 @@
       const fourWheel = x.fourWheelDrive || MISSING;
 
       return '<tr class="' + (x.group === "ours" ? "ours" : "") + '">' +
-        '<td class="col-brand cell-strong">' + esc(fmt(x.brand)) +
+        '<td class="col-brand cell-strong" title="' + esc(x.brand) + '">' + esc(fmt(x.company || x.brand)) +
           (x.group === "ours" ? '<div class="cell-sub">我方</div>' : "") + "</td>" +
         '<td class="cell-strong">' + esc(fmt(x.model)) +
           '<button class="link-btn model-detail" data-id="' + esc(x.id) + '">详情</button></td>' +
@@ -414,7 +414,7 @@
     const x = (DATA.models || []).find((m) => m.id === id);
     if (!x) return;
 
-    $("dBrand").textContent = x.brand + (x.group === "ours" ? " · 我方品牌" : " · 竞品");
+    $("dBrand").textContent = (x.company || x.brand) + (x.group === "ours" ? " · 我方品牌" : " · 竞品");
     $("dModel").textContent = x.model;
     $("dSub").textContent = "割幅 " + cutLabel(x) + " mm · " + (x.hasMissing ? "含待核实字段" : "参数完整");
 
