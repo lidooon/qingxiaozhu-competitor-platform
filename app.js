@@ -40,7 +40,6 @@
   let DATA = { meta: {}, models: [], others: [] };
   let LOGS = [];
   let view = "models";
-  let subview = "main";
   let activeBand = "2.6-3.0";
 
   const $ = (id) => document.getElementById(id);
@@ -123,7 +122,8 @@
         if (e.note) lines.push("说明：" + e.note);
         const titles = {
           web: "网络补充合并 · 新型号与照片",
-          bands: "割幅区间扩展 · 新增 2米–2.6米 与 3米以上机型"
+          bands: "割幅区间扩展 · 新增 2米–2.6米 与 3米以上机型",
+          combined: "机型库合并 · 主销机型与扩展机型统一展示"
         };
         logs.push({
           runAt: e.runAt || "",
@@ -142,15 +142,15 @@
     const others = DATA.others || [];
     const brands = new Set(models.map((x) => x.brand)).size;
 
+    const merged = m.mergedOtherCount || 0;
     $("metaLine").textContent =
-      (m.scope || "") + " ｜ " + (m.modelCount || models.length) + " 个主销型号、" +
-      (m.otherCount || others.length) + " 条扩展机型 ｜ " + brands + " 个品牌 ｜ 更新于 " + (m.updatedAt || "—");
+      (m.scope || "") + " ｜ " + (m.modelCount || models.length) + " 条竞品机型（原主销 " +
+      ((m.modelCount || models.length) - merged) + " + 扩展 " + merged + "）｜ " + brands +
+      " 个品牌 ｜ 更新于 " + (m.updatedAt || "—");
     $("footNote").textContent = (m.disclaimer || "") + " 自动采集每日执行；人工录入需配置表单服务后进入审核队列。";
 
     renderKpis();
     applyBandUi();
-    $("subMainCount").textContent = models.length;
-    $("subOtherCount").textContent = others.length;
     fillSelect("fBrand", uniqueSorted(models.map((x) => x.brand)));
     fillSelect("fHeader", uniqueSorted(models.map((x) => x.cuttingHeader).filter(Boolean)));
     fillSelect("fProcessor", uniqueSorted(models.map((x) => x.kernelProcessor).filter(Boolean)));
@@ -192,8 +192,14 @@
 
   function renderKpis() {
     const models = DATA.models || [];
+    const merged = DATA.meta.mergedOtherCount || 0;
     const items = [
-      { n: DATA.meta.modelCount || models.length, label: "收录机型", sub: "三大割幅区间合计", key: "all" }
+      {
+        n: DATA.meta.modelCount || models.length,
+        label: "收录机型",
+        sub: "主销 " + ((DATA.meta.modelCount || models.length) - merged) + " + 扩展 " + merged,
+        key: "all"
+      }
     ];
     BANDS.forEach((b) => {
       items.push({
@@ -233,9 +239,11 @@
     document.querySelectorAll("#bandTabs .band-btn").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.band === activeBand);
     });
-    $("bandHint").textContent = b
+    const unknown = (DATA.models || []).filter((x) => !bandOf(x)).length;
+    const extra = unknown ? "；另 " + unknown + " 条割幅未公开，仅在“全部机型”显示" : "";
+    $("bandHint").textContent = (b
       ? ("当前区间：" + b.label + " · " + bandCount(b.key) + " 个机型")
-      : "自定义割幅区间（未落入标准三区间）";
+      : "自定义割幅区间（未落入标准三区间）") + extra;
   }
 
   function setBand(key, lo, hi) {
@@ -250,9 +258,6 @@
   function bindEvents() {
     document.querySelectorAll(".nav-btn").forEach((btn) => {
       btn.addEventListener("click", () => setView(btn.dataset.view));
-    });
-    document.querySelectorAll("#modelSubtabs .subtab-btn").forEach((btn) => {
-      btn.addEventListener("click", () => setSubView(btn.dataset.subview));
     });
     document.querySelectorAll("#bandTabs .band-btn").forEach((btn) => {
       btn.addEventListener("click", () => setBand(btn.dataset.band, btn.dataset.lo, btn.dataset.hi));
@@ -306,16 +311,6 @@
     render();
   }
 
-  function setSubView(next) {
-    subview = next === "others" ? "others" : "main";
-    document.querySelectorAll("#modelSubtabs .subtab-btn").forEach((btn) => {
-      btn.classList.toggle("active", btn.dataset.subview === subview);
-    });
-    $("subviewMain").classList.toggle("active", subview === "main");
-    $("subviewOthers").classList.toggle("active", subview === "others");
-    render();
-  }
-
   function rangeValues() {
     const lo = parseFloat($("cutMin").value);
     const hi = parseFloat($("cutMax").value);
@@ -355,21 +350,8 @@
     });
   }
 
-  function filteredOthers() {
-    const q = $("search").value.trim().toLowerCase();
-    const brand = $("fBrand").value;
-    const { lo, hi } = rangeValues();
-    return (DATA.others || []).filter((x) => {
-      if (brand && String(x.brand || "").indexOf(brand) === -1 && String(x.maker || "").indexOf(brand) === -1) return false;
-      if (!inRange(x, lo, hi)) return false;
-      if (q && JSON.stringify(x).toLowerCase().indexOf(q) === -1) return false;
-      return true;
-    });
-  }
-
   function render() {
     if (view === "updates") renderUpdates();
-    else if (subview === "others") renderOthers();
     else renderModels();
   }
 
@@ -406,7 +388,7 @@
     $("modelCountPill").textContent = list.length + " 条";
     const b = BANDS.find((x) => x.key === activeBand);
     $("tableScopeHint").textContent = "当前割幅：" + (b ? b.label : "自定义区间") +
-      " ｜ 列标题沿用用户 Excel；点击型号下方的“详情”查看完整字段与来源";
+      " ｜ 共 " + (DATA.models || []).length + " 条竞品（原主销 + 扩展已合并）；点击型号下方“详情”查看完整字段与来源";
 
     if (!list.length) {
       $("tbody").innerHTML = '<tr class="empty-row"><td colspan="20">没有匹配的机型，请放宽筛选条件。</td></tr>';
@@ -423,6 +405,9 @@
         '<td class="col-brand cell-strong" title="' + esc(x.brand) + '">' + esc(fmt(x.company || x.brand)) +
           (x.group === "ours" ? '<div class="cell-sub">我方</div>' : "") + "</td>" +
         '<td class="cell-strong">' + esc(fmt(x.model)) +
+          (x.sourceKind === "others"
+            ? '<div class="cell-sub">扩展机型 · ' + esc(x.evidence || "需核实") + "</div>"
+            : "") +
           '<button class="link-btn model-detail" data-id="' + esc(x.id) + '">详情</button></td>' +
         clampCell(fmt(x.dimensions), x.dimensions, 56) +
         '<td class="num">' + esc(fmt(x.mass)) + "</td>" +
@@ -451,35 +436,6 @@
     wirePhotos($("tbody"));
   }
 
-  function renderOthers() {
-    const list = filteredOthers();
-    $("resultCount").textContent = "共 " + list.length + " / " + (DATA.others || []).length + " 条扩展机型";
-    $("otherCountPill").textContent = list.length + " 条";
-
-    if (!list.length) {
-      $("tbodyOthers").innerHTML = '<tr class="empty-row"><td colspan="7">没有匹配的扩展机型。</td></tr>';
-      return;
-    }
-
-    $("tbodyOthers").innerHTML = list.map((x) => {
-      const evidence = x.needVerify
-        ? '<span class="tag tag-amber">' + esc(x.evidence || "需核实") + "</span>"
-        : '<span class="tag tag-green">' + esc(x.evidence || "明确参数") + "</span>";
-      const sources = (x.sources || []).slice(0, 2).map((u) =>
-        '<a href="' + esc(u) + '" target="_blank" rel="noopener">来源</a>'
-      ).join(" ") || "—";
-      return "<tr>" +
-        "<td>" + esc(x.maker) + "</td>" +
-        '<td class="cell-strong">' + esc(x.brand) + '<div class="cell-sub">' + esc(x.model) + "</div></td>" +
-        '<td class="num">' + esc(cutLabel(x)) + "</td>" +
-        "<td>" + evidence + "</td>" +
-        clampCell(fmt(x.keyParams), x.keyParams, 62) +
-        "<td>" + esc(short(x.price, 32)) + "</td>" +
-        "<td>" + sources + "</td>" +
-        "</tr>";
-    }).join("");
-  }
-
   function renderUpdates() {
     $("resultCount").textContent = "共 " + LOGS.length + " 条更新记录";
     if (!LOGS.length) {
@@ -487,7 +443,7 @@
       return;
     }
     $("logList").innerHTML = LOGS.map((log) => {
-      const cls = (log.kind === "web" || log.kind === "bands") ? "web" : (log.kind === "error" ? "error" : "");
+      const cls = (log.kind === "web" || log.kind === "bands" || log.kind === "combined") ? "web" : (log.kind === "error" ? "error" : "");
       const lines = log.lines.map((line) => "<li>" + esc(line) + "</li>").join("");
       return '<div class="log-item ' + cls + '">' +
         '<div class="log-time">' + esc(log.runAt || "时间未记录") + "</div>" +
@@ -519,7 +475,9 @@
 
     $("dBrand").textContent = (x.company || x.brand) + (x.group === "ours" ? " · 我方品牌" : " · 竞品");
     $("dModel").textContent = x.model;
-    $("dSub").textContent = "割幅 " + cutLabel(x) + " mm · " + (x.hasMissing ? "含待核实字段" : "参数完整");
+    $("dSub").textContent = "割幅 " + cutLabel(x) + " mm · " +
+      (x.sourceKind === "others" ? "扩展机型 · " + (x.evidence || "需核实") + " · " : "") +
+      (x.hasMissing ? "含待核实字段" : "参数完整");
 
     const direct = (x.photos || []).filter(isImageUrl);
     const pages = (x.photos || []).filter((u) => !isImageUrl(u));
@@ -664,9 +622,6 @@
     if (view === "updates") {
       items = LOGS;
       name = "updates";
-    } else if (subview === "others") {
-      items = filteredOthers();
-      name = "others";
     } else {
       items = filteredModels();
       name = "models";

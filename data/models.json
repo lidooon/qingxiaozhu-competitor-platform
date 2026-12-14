@@ -3,8 +3,8 @@
     "title": "青贮机械竞品情报中心",
     "scope": "割幅区间：2000 mm ≤ 割幅 < 2600 mm；2600 mm ≤ 割幅 < 3000 mm；割幅 ≥ 3000 mm",
     "ourBrand": "五征",
-    "updatedAt": "2026-12-14 13:05",
-    "modelCount": 62,
+    "updatedAt": "2026-12-14 13:40",
+    "modelCount": 92,
     "otherCount": 30,
     "missingMarker": "未公开/需核实",
     "disclaimer": "数据来自厂家官网、农机补贴目录/投档平台、行业媒体、经销商报价与照片链接；缺失字段标注“未公开/需核实”，不构成采购建议。",
@@ -16,7 +16,8 @@
       "2.0-2.6": 8,
       "2.6-3.0": 40,
       "3.0+": 14
-    }
+    },
+    "mergedOtherCount": 30
   },
   "models": [
     {
@@ -6718,6 +6719,3726 @@
           "content": "48-51万",
           "category": "用户自有调研",
           "source": "竞品分析.xlsx · H系列（3米以上） 第16行"
+        }
+      }
+    },
+    {
+      "id": "other-伟凡-美斯柯金牛-京英-4QZ-2600-G4",
+      "brand": "伟凡/美斯柯金牛/京英",
+      "company": "原阳县伟凡农机有限公司",
+      "model": "4QZ-2600(G4)",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2620.0,
+      "cutWidthText": "2620",
+      "cutBand": "2.6-3.0",
+      "dimensions": "6705×2845×4550",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "221",
+      "powerPs": "300（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "盘式切碎",
+      "feeding": "喂入辊，4个",
+      "kernelProcessor": "揉搓板式",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "2023年新疆补贴成交35.864–43.000万元；2023年中央补贴约107200元",
+      "photos": [],
+      "note": "现型号4QZ-2600(G4)，原4QZ-2600；关键参数：221 kW；喂入辊4个；盘式切碎；揉搓板式籽粒破碎；外形6705×2845×4550 mm；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "原阳县伟凡农机有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "型号": {
+          "content": "伟凡/美斯柯金牛/京英 4QZ-2600(G4)",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "割幅（mm）": {
+          "content": "2620",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "6705×2845×4550",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "221 / 300（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "割台型式": {
+          "content": "盘式切碎",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "揉搓板式",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2023年新疆补贴成交35.864–43.000万元；2023年中央补贴约107200元",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/yyweifan_9qz-2600_silage_harvester.html；https://m.nongjige.com/showinfo-361-38819-0.html"
+        }
+      }
+    },
+    {
+      "id": "other-伟凡-9QZ-2600-G4",
+      "brand": "伟凡",
+      "company": "原阳县伟凡农机有限公司",
+      "model": "9QZ-2600(G4)",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "需核实",
+      "needVerify": true,
+      "cutWidth": null,
+      "cutWidthText": "未公开",
+      "cutBand": "",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "未公开/需核实",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开",
+      "photos": [],
+      "note": "不可断言属于区间；关键参数：厂家官网列有该型号，未公开割幅参数；证据等级：需核实；需进一步核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "原阳县伟凡农机有限公司",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "型号": {
+          "content": "伟凡 9QZ-2600(G4)",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "割幅（mm）": {
+          "content": "未公开",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "未公开/需核实 / 未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开",
+          "category": "需核实（扩展机型）",
+          "source": "https://www.yywfnj.com/q/h/about.html"
+        }
+      }
+    },
+    {
+      "id": "other-方锐-青储王-9QZ-2650A-G4",
+      "brand": "方锐/青储王",
+      "company": "宁晋县方锐农业机械有限公司",
+      "model": "9QZ-2650A(G4)",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2650.0,
+      "cutWidthText": "2650",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "176.5",
+      "powerPs": "240（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "盘式切碎",
+      "feeding": "喂入辊，4个",
+      "kernelProcessor": "揉搓板式",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "2-6",
+      "chopLength": "未公开/需核实",
+      "price": "2023新疆37.764–38.200万元；2024宁夏34万元；2026政府采购中标42.5万元",
+      "photos": [],
+      "note": "关键参数：176.5 kW；喂入辊4个；盘式切碎；揉搓板式籽粒破碎；作业速度2–6 km/h；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "宁晋县方锐农业机械有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "型号": {
+          "content": "方锐/青储王 9QZ-2650A(G4)",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "割幅（mm）": {
+          "content": "2650",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "176.5 / 240（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "割台型式": {
+          "content": "盘式切碎",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "籽粒破碎机构型式": {
+          "content": "揉搓板式",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "作业速度范围（km/h）": {
+          "content": "2-6",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2023新疆37.764–38.200万元；2024宁夏34万元；2026政府采购中标42.5万元",
+          "category": "明确参数（扩展机型）",
+          "source": "https://item.nongji360.com/107602；https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202604/t20260420_26430063.htm"
+        }
+      }
+    },
+    {
+      "id": "other-方锐-9QZ-2650-G4",
+      "brand": "方锐",
+      "company": "宁晋县方锐农业机械有限公司",
+      "model": "9QZ-2650(G4)",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "需核实",
+      "needVerify": true,
+      "cutWidth": null,
+      "cutWidthText": "未公开",
+      "cutBand": "",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "未公开/需核实",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "38.55万元/台（2026均价）",
+      "photos": [],
+      "note": "与2650A关系待确认，无独立割幅参数；关键参数：2026年单品补贴销量4台、均价38.55万元/台；证据等级：需核实；需进一步核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "宁晋县方锐农业机械有限公司",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "型号": {
+          "content": "方锐 9QZ-2650(G4)",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "割幅（mm）": {
+          "content": "未公开",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "未公开/需核实 / 未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "38.55万元/台（2026均价）",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        }
+      }
+    },
+    {
+      "id": "other-犇牛-4QZ-2600",
+      "brand": "犇牛",
+      "company": "山东犇牛畜牧机械设备有限公司",
+      "model": "4QZ-2600",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2660.0,
+      "cutWidthText": "2660",
+      "cutBand": "2.6-3.0",
+      "dimensions": "7100×2850×4500",
+      "mass": "8000",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "199",
+      "powerPs": "271（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "盘式切碎",
+      "feeding": "喂入辊，2个",
+      "kernelProcessor": "锤片式",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开/需核实",
+      "photos": [],
+      "note": "平台报“面议”，旧版参数冲突；关键参数：199 kW；喂入辊2个；盘式切碎；锤片式籽粒破碎；外形7100×2850×4500 mm；结构质量8000 kg；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "山东犇牛畜牧机械设备有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "型号": {
+          "content": "犇牛 4QZ-2600",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "割幅（mm）": {
+          "content": "2660",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "7100×2850×4500",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "整机质量（kg）": {
+          "content": "8000",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "199 / 271（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "割台型式": {
+          "content": "盘式切碎",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，2个",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "籽粒破碎机构型式": {
+          "content": "锤片式",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://njbt.nync.tj.gov.cn:2018/GouZBT_2018T20/BuTCP/Info?id=11d76783-a584-4a1d-bf8b-571305ec88a2"
+        }
+      }
+    },
+    {
+      "id": "other-巨昌-4QZ-2650",
+      "brand": "巨昌",
+      "company": "赤峰巨昌机械有限公司",
+      "model": "4QZ-2650",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2650.0,
+      "cutWidthText": "2650",
+      "cutBand": "2.6-3.0",
+      "dimensions": "7350×2960×5500",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "206",
+      "powerPs": "280",
+      "cuttingHeader": "圆盘式",
+      "feeding": "喂入辊，4个",
+      "kernelProcessor": "对辊式",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "2023年中央补贴多为117200元（补贴额非价格）",
+      "photos": [],
+      "note": "关键参数：206 kW（280马力）；喂入辊4个；圆盘式割刀2个；滚筒式切碎；对辊式籽粒破碎；外形7350×2960×5500 mm；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "赤峰巨昌机械有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "型号": {
+          "content": "巨昌 4QZ-2650",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "割幅（mm）": {
+          "content": "2650",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "7350×2960×5500",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "206 / 280",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "割台型式": {
+          "content": "圆盘式",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2023年中央补贴多为117200元（补贴额非价格）",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/cfjuchang_4qz-2650_silage_harvester.html"
+        }
+      }
+    },
+    {
+      "id": "other-巨昌-4QZ-2700",
+      "brand": "巨昌",
+      "company": "赤峰巨昌机械有限公司",
+      "model": "4QZ-2700",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2700.0,
+      "cutWidthText": "2700",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "6100",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "191",
+      "powerPs": "260（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开",
+      "photos": [],
+      "note": "关键参数：191 kW；整机质量6100 kg；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "赤峰巨昌机械有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "型号": {
+          "content": "巨昌 4QZ-2700",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "割幅（mm）": {
+          "content": "2700",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "整机质量（kg）": {
+          "content": "6100",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "191 / 260（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.juchangjx.cn/pro_xq/945637142308659200.html"
+        }
+      }
+    },
+    {
+      "id": "other-元一-元正-9QZ-2650",
+      "brand": "元一/元正",
+      "company": "河北元正农业机械有限公司",
+      "model": "9QZ-2650",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2650.0,
+      "cutWidthText": "2650",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "221",
+      "powerPs": "300（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "盘式切碎",
+      "feeding": "喂入辊，4个",
+      "kernelProcessor": "揉搓板式",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "2022年新疆38万元",
+      "photos": [],
+      "note": "关键参数：221 kW；喂入辊4个；轮盘式切碎；揉搓板式籽粒破碎；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "河北元正农业机械有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "型号": {
+          "content": "元一/元正 9QZ-2650",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "割幅（mm）": {
+          "content": "2650",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "221 / 300（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "割台型式": {
+          "content": "盘式切碎",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "揉搓板式",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2022年新疆38万元",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/29.html"
+        }
+      }
+    },
+    {
+      "id": "other-元一-元正-9QZ-2610",
+      "brand": "元一/元正",
+      "company": "河北元正农业机械有限公司",
+      "model": "9QZ-2610",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2610.0,
+      "cutWidthText": "2610",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "154",
+      "powerPs": "209（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "圆盘式",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开",
+      "photos": [],
+      "note": "关键参数：154 kW；圆盘式割刀；无籽粒破碎机构；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "河北元正农业机械有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "型号": {
+          "content": "元一/元正 9QZ-2610",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "割幅（mm）": {
+          "content": "2610",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "154 / 209（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "割台型式": {
+          "content": "圆盘式",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/hebeiyuanzheng_9qz-2610_silage_harvester.html"
+        }
+      }
+    },
+    {
+      "id": "other-元一-元正-9QZ-2700",
+      "brand": "元一/元正",
+      "company": "河北元正农业机械有限公司",
+      "model": "9QZ-2700",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2700.0,
+      "cutWidthText": "2700",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "243",
+      "powerPs": "330（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开",
+      "photos": [],
+      "note": "关键参数：243 kW；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "河北元正农业机械有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "型号": {
+          "content": "元一/元正 9QZ-2700",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "割幅（mm）": {
+          "content": "2700",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "243 / 330（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/33.html"
+        }
+      }
+    },
+    {
+      "id": "other-元一-元正-9QZ-2900",
+      "brand": "元一/元正",
+      "company": "河北元正农业机械有限公司",
+      "model": "9QZ-2900",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2900.0,
+      "cutWidthText": "2900",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "247",
+      "powerPs": "336（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "喂入辊，7个",
+      "kernelProcessor": "对辊式",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "2022年新疆45–46万元",
+      "photos": [],
+      "note": "关键参数：247 kW；喂入辊7个；滚筒式；对辊式籽粒破碎；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "河北元正农业机械有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "型号": {
+          "content": "元一/元正 9QZ-2900",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "割幅（mm）": {
+          "content": "2900",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "247 / 336（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，7个",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2022年新疆45–46万元",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-73731-0.html"
+        }
+      }
+    },
+    {
+      "id": "other-元一-元正-9QZ-2900A",
+      "brand": "元一/元正",
+      "company": "河北元正农业机械有限公司",
+      "model": "9QZ-2900A",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2900.0,
+      "cutWidthText": "2900",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "243",
+      "powerPs": "330（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "喂入辊，4个",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开",
+      "photos": [],
+      "note": "关键参数：243 kW；喂入辊4个；轮盘式；揉搓板式；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "河北元正农业机械有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "型号": {
+          "content": "元一/元正 9QZ-2900A",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "割幅（mm）": {
+          "content": "2900",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "243 / 330（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.hebeiyuanzheng.com/news_index/34.html"
+        }
+      }
+    },
+    {
+      "id": "other-元一-元正-9QZ-3000-非G4",
+      "brand": "元一/元正",
+      "company": "河北元正农业机械有限公司",
+      "model": "9QZ-3000（非G4）",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": true,
+      "cutWidth": 2940.0,
+      "cutWidthText": "2940",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "265",
+      "powerPs": "360（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开",
+      "photos": [],
+      "note": "G4版割幅是否仍为2940需核实；关键参数：265 kW；官网规格表割幅2940 mm（<3000）；证据等级：明确参数；需进一步核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "河北元正农业机械有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "型号": {
+          "content": "元一/元正 9QZ-3000（非G4）",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "割幅（mm）": {
+          "content": "2940",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "265 / 360（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.hebeiyuanzheng.com/news_index/35.html"
+        }
+      }
+    },
+    {
+      "id": "other-润达-9QZ-2600-G4",
+      "brand": "润达",
+      "company": "山东润达农牧科技有限公司",
+      "model": "9QZ-2600(G4)",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2600.0,
+      "cutWidthText": "2600",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "176",
+      "powerPs": "239（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "喂入辊，4个",
+      "kernelProcessor": "揉搓板式",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开",
+      "photos": [],
+      "note": "关键参数：176 kW（WP6G240E330/472）；喂入辊4个；滚筒式切碎；揉搓板式籽粒破碎；6 m³自卸料箱；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "山东润达农牧科技有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "型号": {
+          "content": "润达 9QZ-2600(G4)",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "割幅（mm）": {
+          "content": "2600",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "176 / 239（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "揉搓板式",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2021/harvester_1202/6.html；https://m.nongjige.com/showinfo-361-166845-0.html"
+        }
+      }
+    },
+    {
+      "id": "other-润达-9QZ-2800",
+      "brand": "润达",
+      "company": "山东润达农牧科技有限公司",
+      "model": "9QZ-2800",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2800.0,
+      "cutWidthText": "2800",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "206",
+      "powerPs": "280（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "喂入辊，4个",
+      "kernelProcessor": "对辊式",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开",
+      "photos": [],
+      "note": "关键参数：206 kW；四驱；喂入辊4个；滚筒式切碎；对辊式籽粒破碎；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "山东润达农牧科技有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "型号": {
+          "content": "润达 9QZ-2800",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "割幅（mm）": {
+          "content": "2800",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "206 / 280（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开",
+          "category": "明确参数（扩展机型）",
+          "source": "http://www.rdnongmu.com/2023/harvester_0313/15.html"
+        }
+      }
+    },
+    {
+      "id": "other-奥特丰-9QZ-2650",
+      "brand": "奥特丰",
+      "company": "石家庄万通机械制造有限公司",
+      "model": "9QZ-2650",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数（两值均在区间）",
+      "needVerify": false,
+      "cutWidth": 2615.0,
+      "cutWidthText": "2615（鉴定）/2650（宣传）",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "162",
+      "powerPs": "210",
+      "cuttingHeader": "盘式切碎",
+      "feeding": "喂入辊，4个",
+      "kernelProcessor": "揉搓板式",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开/需核实",
+      "photos": [],
+      "note": "建议以鉴定参数2615 mm为准；关键参数：162 kW（上柴SC9D220G3，宣传另称155 kW/210马力）；喂入辊4个；盘式切碎；揉搓板式籽粒破碎；280°抛送筒回转；证据等级：明确参数（两值均在区间）",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "石家庄万通机械制造有限公司",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "型号": {
+          "content": "奥特丰 9QZ-2650",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "割幅（mm）": {
+          "content": "2615（鉴定）/2650（宣传）",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "162 / 210",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "割台型式": {
+          "content": "盘式切碎",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "籽粒破碎机构型式": {
+          "content": "揉搓板式",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://www.nongjige.com/showinfo-248-47635-0.html；https://item.nongji360.com/64992"
+        }
+      }
+    },
+    {
+      "id": "other-信聚-9QZ-2650-滚刀式",
+      "brand": "信聚",
+      "company": "石家庄信聚农牧机械有限公司",
+      "model": "9QZ-2650（滚刀式）",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数（两值均在区间）",
+      "needVerify": false,
+      "cutWidth": 2650.0,
+      "cutWidthText": "2650/2600",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "247",
+      "powerPs": "336",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开",
+      "photos": [],
+      "note": "关键参数：247 kW（336马力）；自走其他式（滚刀/地滚刀割台）；滚筒式切碎；破碎率标称90%以上；证据等级：明确参数（两值均在区间）",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "石家庄信聚农牧机械有限公司",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "型号": {
+          "content": "信聚 9QZ-2650（滚刀式）",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "割幅（mm）": {
+          "content": "2650/2600",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "247 / 336",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://item.nongji360.com/67066；https://www.nongjitong.com/product/xinju_47266203.html"
+        }
+      }
+    },
+    {
+      "id": "other-信聚-9QZ-2800",
+      "brand": "信聚",
+      "company": "石家庄信聚农牧机械有限公司",
+      "model": "9QZ-2800",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数（两值均在区间）",
+      "needVerify": false,
+      "cutWidth": 2750.0,
+      "cutWidthText": "2750（鉴定）/2850（宣传）",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "206",
+      "powerPs": "280（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "喂入辊，4个",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开",
+      "photos": [],
+      "note": "关键参数：206 kW；喂入辊4个（往复式版为8辊）；滚筒式切碎；无籽粒破碎配置；证据等级：明确参数（两值均在区间）",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "石家庄信聚农牧机械有限公司",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "型号": {
+          "content": "信聚 9QZ-2800",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "割幅（mm）": {
+          "content": "2750（鉴定）/2850（宣传）",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "206 / 280（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开",
+          "category": "明确参数（两值均在区间）（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-76439-0.html；https://www.nongjige.com/showinfo-248-28482-0.html"
+        }
+      }
+    },
+    {
+      "id": "other-利裕丰-9QZ-2600B",
+      "brand": "利裕丰",
+      "company": "河北利裕丰机械有限公司",
+      "model": "9QZ-2600B",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2650.0,
+      "cutWidthText": "2650",
+      "cutBand": "2.6-3.0",
+      "dimensions": "6300×2840×4950",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "228",
+      "powerPs": "310（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "喂入辊，5个",
+      "kernelProcessor": "对辊式",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "2024年宁夏35.0–35.5万元；该档次中央补贴117200元",
+      "photos": [],
+      "note": "关键参数：228 kW；喂入辊5个；滚筒式切碎；对辊式籽粒破碎；外形6300×2840×4950 mm；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "河北利裕丰机械有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "型号": {
+          "content": "利裕丰 9QZ-2600B",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "割幅（mm）": {
+          "content": "2650",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "6300×2840×4950",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "228 / 310（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，5个",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2024年宁夏35.0–35.5万元；该档次中央补贴117200元",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1564002；http://www.nongji666.com/product/38522.1.html"
+        }
+      }
+    },
+    {
+      "id": "other-美诺-9265A-G4",
+      "brand": "美诺",
+      "company": "中机美诺科技股份有限公司",
+      "model": "9265A(G4)",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2900.0,
+      "cutWidthText": "2900",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "242",
+      "powerPs": "329（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "喂入辊，5个",
+      "kernelProcessor": "对辊式",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "2025年甘肃78万元、河南50万元；2023年中央补贴多为117200元",
+      "photos": [],
+      "note": "关键参数：官网242 kW/投档265 kW；喂入辊5个；滚刀式切碎、弯刀组合动刀24片；对辊式籽粒破碎；静液压驱动；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "中机美诺科技股份有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "型号": {
+          "content": "美诺 9265A(G4)",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "割幅（mm）": {
+          "content": "2900",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "242 / 329（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，5个",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "籽粒破碎机构型式": {
+          "content": "对辊式",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "2025年甘肃78万元、河南50万元；2023年中央补贴多为117200元",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1639984；http://www.menoble.com/product/277380651"
+        }
+      }
+    },
+    {
+      "id": "other-神牛-4QZ-2800",
+      "brand": "神牛",
+      "company": "获嘉县神牛机械制造有限公司",
+      "model": "4QZ-2800",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2800.0,
+      "cutWidthText": "2800",
+      "cutBand": "2.6-3.0",
+      "dimensions": "7300×2900×4950",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "206",
+      "powerPs": "280（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "盘式切碎",
+      "feeding": "喂入辊，4个",
+      "kernelProcessor": "揉搓板式",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "本型号价格未公开；品牌整体2026年1–7月均价28.57万元/台（非本型号专属价）",
+      "photos": [],
+      "note": "关键参数：206 kW（国四）；喂入辊4个；盘式切碎；揉搓板式籽粒破碎；外形7300×2900×4950 mm；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "获嘉县神牛机械制造有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "型号": {
+          "content": "神牛 4QZ-2800",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "割幅（mm）": {
+          "content": "2800",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "7300×2900×4950",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "206 / 280（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "割台型式": {
+          "content": "盘式切碎",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，4个",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "籽粒破碎机构型式": {
+          "content": "揉搓板式",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "本型号价格未公开；品牌整体2026年1–7月均价28.57万元/台（非本型号专属价）",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-131473-0.html；http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506576&idx=1&sn=291066c0d55ac6caa2e0499dd4092cd2"
+        }
+      }
+    },
+    {
+      "id": "other-京英-9QZ-2600-G4",
+      "brand": "京英",
+      "company": "河南远方农业机械有限公司",
+      "model": "9QZ-2600(G4)",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2620.0,
+      "cutWidthText": "2620",
+      "cutBand": "2.6-3.0",
+      "dimensions": "6700×2850×4550",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "221",
+      "powerPs": "300（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "盘式切碎",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "揉搓板式",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "投档销售价375200元；2023年新疆346440元；2022年新疆32.864万元",
+      "photos": [],
+      "note": "关键参数：221 kW；喂入辊1对；盘式切碎；揉搓板式籽粒破碎；外形6700×2850×4550 mm；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "河南远方农业机械有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "型号": {
+          "content": "京英 9QZ-2600(G4)",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "割幅（mm）": {
+          "content": "2620",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "6700×2850×4550",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "221 / 300（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "割台型式": {
+          "content": "盘式切碎",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "揉搓板式",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "投档销售价375200元；2023年新疆346440元；2022年新疆32.864万元",
+          "category": "明确参数（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=1258934；https://m.nongjige.com/showinfo-361-29638-0.html"
+        }
+      }
+    },
+    {
+      "id": "other-豫舒-4QZ-2600-G4",
+      "brand": "豫舒",
+      "company": "河南省豫舒机械设备制造有限公司",
+      "model": "4QZ-2600(G4)",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2600.0,
+      "cutWidthText": "2600",
+      "cutBand": "2.6-3.0",
+      "dimensions": "6250×2700×4300",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "160",
+      "powerPs": "218（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "喂入辊，5个",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开/需核实",
+      "photos": [],
+      "note": "功率口径冲突；关键参数：160 kW（页面另标202.5 kW，需核实）；喂入辊5个；滚筒式切碎；无籽粒破碎；外形6250×2700×4300 mm；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "河南省豫舒机械设备制造有限公司",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "型号": {
+          "content": "豫舒 4QZ-2600(G4)",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "割幅（mm）": {
+          "content": "2600",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "6250×2700×4300",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "160 / 218（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，5个",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-361-136976-0.html"
+        }
+      }
+    },
+    {
+      "id": "other-福沃-4QZ-2700-G4",
+      "brand": "福沃",
+      "company": "赤峰市福沃机械有限公司",
+      "model": "4QZ-2700(G4)",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数（版本差异）",
+      "needVerify": true,
+      "cutWidth": 2680.0,
+      "cutWidthText": "2680/2690",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "202.5",
+      "powerPs": "275（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "喂入辊，5个",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开",
+      "photos": [],
+      "note": "山东审核表另列新乡市福沃4QZ-2700割幅2700，是否同产品需核实；关键参数：202.5 kW；喂入辊5个；滚筒式切碎；投档为对辊式破碎、2021版为揉搓板式（版本差异需核实）；证据等级：明确参数（版本差异）；需进一步核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "赤峰市福沃机械有限公司",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "型号": {
+          "content": "福沃 4QZ-2700(G4)",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "割幅（mm）": {
+          "content": "2680/2690",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "202.5 / 275（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，5个",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开",
+          "category": "明确参数（版本差异）（扩展机型）",
+          "source": "https://td.sxwhkj.com/mebmgr/MachineInfoPush/BTPubDetails?Id=2249080；https://m.nongjige.com/showinfo-361-67058-0.html"
+        }
+      }
+    },
+    {
+      "id": "other-中农博远-4QZ-2800-2800配置",
+      "brand": "中农博远",
+      "company": "中农博远",
+      "model": "4QZ-2800（2800配置）",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数",
+      "needVerify": false,
+      "cutWidth": 2800.0,
+      "cutWidthText": "2800",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "160",
+      "powerPs": "220",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "喂入辊，8个",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开",
+      "photos": [],
+      "note": "3000 mm配置版本排除；关键参数：160 kW（220马力）/190 kW（260马力）；喂入辊8个；往复式割台；切碎长度15–35 mm；证据等级：明确参数",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "中农博远",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "型号": {
+          "content": "中农博远 4QZ-2800（2800配置）",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "割幅（mm）": {
+          "content": "2800",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "160 / 220",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，8个",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开",
+          "category": "明确参数（扩展机型）",
+          "source": "https://www.nongjitong.com/product/354491.html；https://m.nongjige.com/showinfo-248-28833-0.html"
+        }
+      }
+    },
+    {
+      "id": "other-驰立-4QZ-2800",
+      "brand": "驰立",
+      "company": "河南驰立机械有限公司",
+      "model": "4QZ-2800",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "需核实",
+      "needVerify": true,
+      "cutWidth": 2800.0,
+      "cutWidthText": "2800",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "未公开/需核实",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开",
+      "photos": [],
+      "note": "厂家与参数对应关系需核实；关键参数：补贴记录出现在新疆多县，配套参数页面显示工作幅宽2800 mm；证据等级：需核实；需进一步核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "河南驰立机械有限公司",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "型号": {
+          "content": "驰立 4QZ-2800",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "割幅（mm）": {
+          "content": "2800",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "未公开/需核实 / 未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.nongjige.com/showinfo-248-28833-0.html"
+        }
+      }
+    },
+    {
+      "id": "other-开元刀神-9QZ-2800",
+      "brand": "开元刀神",
+      "company": "开元刀神（厂家全称待核实）",
+      "model": "9QZ-2800",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "明确参数（厂家待核实）",
+      "needVerify": true,
+      "cutWidth": 2800.0,
+      "cutWidthText": "2800",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "160",
+      "powerPs": "218（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "喂入辊，8个",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开",
+      "photos": [],
+      "note": "厂家全称需核实；关键参数：160 kW（上柴SC9D220G2B1）；喂入辊8个；卧式往复割台；证据等级：明确参数（厂家待核实）；需进一步核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "开元刀神（厂家全称待核实）",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "型号": {
+          "content": "开元刀神 9QZ-2800",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "割幅（mm）": {
+          "content": "2800",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "160 / 218（按1kW≈1.3596Ps换算）",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "喂入机构型式": {
+          "content": "喂入辊，8个",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "未公开",
+          "category": "明确参数（厂家待核实）（扩展机型）",
+          "source": "https://m.nongji1688.com/sell/show-5456501.html"
+        }
+      }
+    },
+    {
+      "id": "other-迪美-4QZ-2600-G4",
+      "brand": "迪美",
+      "company": "洛阳迪美",
+      "model": "4QZ-2600(G4)",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "需核实",
+      "needVerify": true,
+      "cutWidth": 2600.0,
+      "cutWidthText": "2600（电商标题）",
+      "cutBand": "2.6-3.0",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "176.5",
+      "powerPs": "240（按1kW≈1.3596Ps换算）",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "平台8.89万元起（价格异常低，需核实）",
+      "photos": [],
+      "note": "正式鉴定割幅参数未公开；关键参数：LR6M240-44发动机、176.5 kW、滚筒式切碎、20动刀；证据等级：需核实；需进一步核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "洛阳迪美",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "型号": {
+          "content": "迪美 4QZ-2600(G4)",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "割幅（mm）": {
+          "content": "2600（电商标题）",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "176.5 / 240（按1kW≈1.3596Ps换算）",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "平台8.89万元起（价格异常低，需核实）",
+          "category": "需核实（扩展机型）",
+          "source": "https://m.51sole.com/b2b/pd_446618337.htm"
+        }
+      }
+    },
+    {
+      "id": "other-花溪-4QZ-2600-G4",
+      "brand": "花溪",
+      "company": "新乡市花溪科技股份有限公司",
+      "model": "4QZ-2600(G4)",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "需核实",
+      "needVerify": true,
+      "cutWidth": null,
+      "cutWidthText": "未公开",
+      "cutBand": "",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "未公开/需核实",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "新疆27万元（2026）",
+      "photos": [],
+      "note": "不确认属于区间；关键参数：数说农机文章提及该型号新疆27万元；厂家公开资料未见割幅参数；证据等级：需核实；需进一步核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "新乡市花溪科技股份有限公司",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "型号": {
+          "content": "花溪 4QZ-2600(G4)",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "割幅（mm）": {
+          "content": "未公开",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "未公开/需核实 / 未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "新疆27万元（2026）",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
+        }
+      }
+    },
+    {
+      "id": "other-元一-元正-9QZ-3000-G4",
+      "brand": "元一/元正",
+      "company": "河北元正农业机械有限公司",
+      "model": "9QZ-3000(G4)",
+      "group": "competitor",
+      "sourceKind": "others",
+      "evidence": "需核实",
+      "needVerify": true,
+      "cutWidth": null,
+      "cutWidthText": "未公开",
+      "cutBand": "",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "未公开/需核实",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "fourWheelDrive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "49.33万元/台（2026均价）",
+      "photos": [],
+      "note": "G4版割幅未核实；关键参数：2026年均价49.33万元；非G4版9QZ-3000官网割幅2940 mm；证据等级：需核实；需进一步核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "品牌": {
+          "content": "河北元正农业机械有限公司",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "型号": {
+          "content": "元一/元正 9QZ-3000(G4)",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "割幅（mm）": {
+          "content": "未公开",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "工作状态外形尺寸（长×宽×高，mm）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "整机质量（kg）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "发动机品牌": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "发动机功率/马力（kW/Ps）": {
+          "content": "未公开/需核实 / 未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "割台型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "喂入机构型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "籽粒破碎机构型式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "驱动方式": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "四驱": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "导向轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "驱动轮轮胎规格": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "料仓（有/无，容积m³，卸料高度）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "作业速度范围（km/h）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "设计切断长度（mm，是否可调及范围）": {
+          "content": "未公开/需核实",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        },
+        "终端参考价格（万元，地区/年份/是否含补贴）": {
+          "content": "49.33万元/台（2026均价）",
+          "category": "需核实（扩展机型）",
+          "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
         }
       }
     }

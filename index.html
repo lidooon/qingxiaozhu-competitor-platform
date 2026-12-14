@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>青贮机械竞品情报中心 · 自走式青饲料收获机</title>
-<link rel="stylesheet" href="styles.css?v=20261214f">
+<link rel="stylesheet" href="styles.css?v=20261214g">
 <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
 </head>
 <body>
@@ -14,7 +14,7 @@
   <div class="topbar-inner">
     <div class="brand">
       <div class="brand-logo">
-        <img src="assets/wuzheng-logo.png?v=20261214f" alt="五征">
+        <img src="assets/wuzheng-logo.png?v=20261214g" alt="五征">
       </div>
       <div class="brand-text">
         <div class="brand-title">青贮机械竞品情报中心</div>
@@ -108,17 +108,12 @@
     </div>
   </section>
 
-  <!-- ===== 机型库：主销机型 / 扩展机型 ===== -->
+  <!-- ===== 统一竞品机型表 ===== -->
   <section id="viewModels" class="view active">
-    <div class="subtabs" id="modelSubtabs">
-      <button class="subtab-btn active" data-subview="main">主销机型 <span class="subtab-count" id="subMainCount"></span></button>
-      <button class="subtab-btn" data-subview="others">扩展机型 <span class="subtab-count" id="subOtherCount"></span></button>
-    </div>
-    <div id="subviewMain" class="subview active">
     <div class="table-card">
       <div class="table-head-bar">
-        <h2>主销机型参数对比 <span class="count-pill" id="modelCountPill"></span></h2>
-        <span class="hint" id="tableScopeHint">列标题沿用用户 Excel；点击型号下方的“详情”查看完整字段与来源</span>
+        <h2>竞品机型参数对比 <span class="count-pill" id="modelCountPill"></span></h2>
+        <span class="hint" id="tableScopeHint">62 条主销机型 + 30 条扩展机型已合并；列标题沿用用户 Excel，缺失字段标注“未公开/需核实”</span>
       </div>
       <div class="table-scroll">
         <table class="grid" id="grid">
@@ -149,24 +144,6 @@
           <tbody id="tbody"></tbody>
         </table>
       </div>
-    </div>
-    </div>
-
-    <div id="subviewOthers" class="subview">
-    <div class="table-card">
-      <div class="table-head-bar">
-        <h2>其他合规厂家 <span class="count-pill" id="otherCountPill"></span></h2>
-        <span class="hint">公开检索到的补充机型，证据等级已标注</span>
-      </div>
-      <div class="table-scroll">
-        <table class="grid" id="gridOthers">
-          <thead>
-            <tr><th>厂家</th><th>品牌 / 型号</th><th class="num">割幅 mm</th><th>证据</th><th>关键参数</th><th>价格</th><th>来源</th></tr>
-          </thead>
-          <tbody id="tbodyOthers"></tbody>
-        </table>
-      </div>
-    </div>
     </div>
   </section>
 
@@ -230,7 +207,7 @@
   </div>
 </div>
 
-<script src="config.js?v=20261214f"></script>
-<script src="app.js?v=20261214f"></script>
+<script src="config.js?v=20261214g"></script>
+<script src="app.js?v=20261214g"></script>
 </body>
 </html>
