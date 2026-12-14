@@ -3,14 +3,15 @@
     "title": "自走式青饲料收获机竞品信息平台",
     "scope": "割幅 2600 mm ≤ 割幅 < 3000 mm",
     "ourBrand": "五征",
-    "updatedAt": "2026-12-14 10:38",
+    "updatedAt": "2026-12-14 11:25",
     "modelCount": 40,
     "otherCount": 30,
     "missingMarker": "未公开/需核实",
     "disclaimer": "数据来自厂家官网、农机补贴目录/投档平台、行业媒体、经销商报价与照片链接；缺失字段标注“未公开/需核实”，不构成采购建议。",
     "lastAutoCollect": "2026-12-14 10:16:23",
     "lastUserMerge": "2026-12-14 10:37:06",
-    "lastWebCollect": "2026-12-14 10:38:34"
+    "lastWebCollect": "2026-12-14 10:38:34",
+    "lastPhotoMerge": "2026-12-14 11:25"
   },
   "models": [
     {
@@ -36,6 +37,7 @@
       "chopLength": "17 mm；是否可调及范围未公开/需核实",
       "price": "未公开/需核实（厂商页均标“面议”，未见补贴公示成交价）",
       "photos": [
+        "https://img4.nongji360.com/n/zyd/product/2026/10/10115825819199_600x450.png",
         "https://item.nongji360.com/110491",
         "http://mp.weixin.qq.com/s?__biz=MzIwNTc3NDM2Mg==&mid=2247498615&idx=1&sn=07f37f70dc9fea87853d1f59ac474211",
         "http://www.came.net.cn/secondLevelPage/info/314/212200"
@@ -315,7 +317,8 @@
       "chopLength": "2～20，可调",
       "price": "36.8万元（陕西渭南经销商报价；页面未标注年份，抓取时间2026-12，未注明是否含补贴）",
       "photos": [
-        "https://a.img.s105.cn/UploadFiles/product/2022/5/202205311416546582.png!content.jpg",
+        "https://img4.nongji360.com/n/zyd/product/2024/06/17103623772941_600x450.jpg",
+        "https://img4.nongji360.com/n/zyd/product/2024/0617/103658362611.jpg",
         "https://www.nongjitong.com/dealer/kaideruixin/524752.html"
       ],
       "note": "新乡市豫东轻工机械，品牌“豫东农牧/农牧”；2026版国四",
@@ -437,8 +440,9 @@
       "chopLength": "2～20",
       "price": "33.6–34.0万元（湖北，2025年主销机型价）；另宁夏2024售价37万元、补贴11万元（补贴额非补贴后价）",
       "photos": [
-        "https://wd.nongji360.com/product/view?dmname=shop59058145&id=100385",
-        "https://a.img.s105.cn/UploadFiles/product/2022/5/202205311413124960.png!content.jpg"
+        "https://img4.nongji360.com/n/zyd/product/2024/06/17103623772941_600x450.jpg",
+        "https://img4.nongji360.com/n/zyd/product/2024/0617/103658362611.jpg",
+        "https://wd.nongji360.com/product/view?dmname=shop59058145&id=100385"
       ],
       "note": "型号2900但实际工作幅宽2800；功率/割台/料仓等版本需核实",
       "hasMissing": false,
@@ -834,10 +838,7 @@
       "speed": "理论作业速度3～7",
       "chopLength": "未公开/需核实（仅知采用盘刀式切碎器）",
       "price": "2023成交价：新疆阿克苏24.0万（补贴14.064万）、辽宁阜新29.5万（补贴11.72万）、内蒙古鄂尔多斯32.0万（补贴10.3万）、河北石家庄38.0万（补贴11.72万）、陕西榆林35.16万（补贴11.72万）；2023多数省补贴额11.72万元（补贴额非售价）",
-      "photos": [
-        "https://a.img.s105.cn/UploadFiles/product/2022/3/202203151724283767.jpg!w400h300.jpg",
-        "https://a.img.s105.cn/UploadFiles/product/2022/3/202203151624373447.jpg!content.jpg"
-      ],
+      "photos": [],
       "note": "低圆盘式割台；价格含2023年成交价与省级补贴额，口径已分开",
       "hasMissing": true,
       "fieldSources": {
@@ -1366,6 +1367,8 @@
       "chopLength": "20",
       "price": "2026新疆35.8万元、陕西30.5万元、山西30万元（补贴成交价），均价33.77万元/台",
       "photos": [
+        "https://img4.nongji360.com/n/zyd/product/2024/10/17114103941384_600x450.png",
+        "https://img4.nongji360.com/n/zyd/product/2024/10/17140051851958_600x450.png",
         "https://www.senruinz.com/products_details/82.html",
         "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506581&idx=1&sn=faf273038763dbb837c93c134fa4fefd"
       ],
@@ -1498,6 +1501,8 @@
       "chopLength": "20；是否可调及范围未公开/需核实",
       "price": "2026新疆30.4–46.0万元（补贴成交价，跨度大可能对应不同配置）",
       "photos": [
+        "https://img4.nongji360.com/n/zyd/product/2024/10/17114103941384_600x450.png",
+        "https://img4.nongji360.com/n/zyd/product/2024/10/17140051851958_600x450.png",
         "https://www.senruinz.com/product-details/63.html"
       ],
       "note": "型号2800但实际割幅2620；破碎型式国内/出口站表述冲突",
@@ -1619,6 +1624,8 @@
       "chopLength": "20；是否可调及范围未公开/需核实",
       "price": "2024宁夏32–33万元（补贴成交价，补贴11万元/台）",
       "photos": [
+        "https://img4.nongji360.com/n/zyd/product/2024/10/17114103941384_600x450.png",
+        "https://img4.nongji360.com/n/zyd/product/2024/10/17140051851958_600x450.png",
         "https://www.senruinz.com/product-details/62.html",
         "http://www.came.net.cn/secondLevelPage/info/30/191820"
       ],
@@ -1741,8 +1748,8 @@
       "chopLength": "20；是否可调及范围未公开/需核实",
       "price": "2024宁夏36.6–40.5万元（补贴成交价，补贴11万元/台）",
       "photos": [
-        "https://wd.nongji360.com/product/view?id=107836&type=20",
         "https://img4.nongji360.com/n/zyd/product/2024/1017/113009460806.jpg",
+        "https://wd.nongji360.com/product/view?id=107836&type=20",
         "http://www.came.net.cn/secondLevelPage/info/30/191820"
       ],
       "note": "",
@@ -1864,6 +1871,8 @@
       "chopLength": "20；是否可调及范围未公开/需核实",
       "price": "国内终端价未公开/需核实；出口报价US$65,700–69,900/台（2025 FOB，非国内终端价）",
       "photos": [
+        "https://img4.nongji360.com/n/zyd/product/2024/10/17114103941384_600x450.png",
+        "https://img4.nongji360.com/n/zyd/product/2024/10/17140051851958_600x450.png",
         "https://www.senruinz.com/products_details/83.html",
         "https://www.sourcingai.com/smart-products/senruiagricultural/new-design-4qz-3000-industrial-grade-heavy-duty-4wd-alfalfa-corn-silage-harvester-machine-for-farm-KUvbyCtmRFGA"
       ],
@@ -1986,6 +1995,7 @@
       "chopLength": "7～50，可调",
       "price": "34-37万",
       "photos": [
+        "assets/mushen-test.jpg",
         "http://mp.weixin.qq.com/s?__biz=MzA5MDQ0OTExMA==&mid=2649303570&idx=1&sn=a3780477b643f33283e9c64f8342180b",
         "http://www.xjjxy.com.cn/p2/1769921.html",
         "https://www.nongjitong.com/product/xjjxy_4qz_2600_corn_harvester.html"
@@ -2129,6 +2139,8 @@
       "chopLength": "8到16",
       "price": "2023年9月以来新疆补贴销售价36.000–41.864万元（销售价非补贴额）；2023新疆克州46.0万元、补贴128640元；经销商报价33万元（江苏南京/江西吉峰，年份未标注）；省级补贴额河北102200元、新疆107200元（非价格）",
       "photos": [
+        "https://img4.nongji360.com/n/zyd/product/2024/05/31104035963076_600x450.jpg",
+        "https://img4.nongji360.com/n/zyd/product/2024/05/31102941465574_600x450.jpg",
         "https://www.nongjitong.com/product/dingguagua_9qz-2600a_silage_harvester.html",
         "https://www.nongji1688.com/sell/show-5466190.html",
         "https://www.nongjitong.com/video/427389.html"
@@ -2390,6 +2402,8 @@
       "chopLength": "10 / 14 / 18 / 25，四档可调；可怠速磨刀",
       "price": "2026年1–7月补贴销售平均单价38.55万元/台（全国口径，成交均价非补贴额）；早期2023多省补贴额10.0–13.72万元（补贴额非价格）",
       "photos": [
+        "assets/plauern-1.jpg",
+        "assets/plauern-2.jpg",
         "http://www.plauern.com/product/qclshj/187.html",
         "https://www.nongjitong.com/product/shenghe_9qz-2650_silage_maize_harvester.html",
         "https://m.nongji1688.com/sell/show-5472497.html"
@@ -2513,6 +2527,8 @@
       "chopLength": "10 / 14 / 18 / 25（可调）",
       "price": "未公开/需核实（农机1688页面指导价“面议”）",
       "photos": [
+        "assets/plauern-1.jpg",
+        "assets/plauern-2.jpg",
         "http://www.plauern.com/product/qclshj/188.html",
         "https://fled.nongji1688.com/sell/itemid-5472456.shtml"
       ],
@@ -2635,6 +2651,9 @@
       "chopLength": "8 10 14 18",
       "price": "新疆49.0–49.5万元（2026年7月以来补贴公示成交价，非补贴额）；2026年1–7月全国补贴均价48.81万元/台",
       "photos": [
+        "https://td.sxwhkj.com/UpStore/ProductPic/2021/bb8f113d-561f-4eed-b238-852e917ba057.jpg",
+        "https://td.sxwhkj.com/UpStore/ProductPic/2021/af462352-171f-4899-9628-b19731dfb317.jpg",
+        "https://td.sxwhkj.com/UpStore/ProductPic/2021/d3fdab6f-46f8-4b99-87dd-e5290cb31b73.jpg",
         "http://mp.weixin.qq.com/s?__biz=MjM5OTEwMTUzNA==&mid=2650804386&idx=2&sn=bb10cd5fc6f2be8f2361fc44e7d18c92"
       ],
       "note": "2026年1–7月全国青贮机补贴销量第1名；本机技术参数几乎全部未公开，割幅仅为型号推定，暂列观察",
@@ -2985,7 +3004,11 @@
           "source": "竞品分析.xlsx · H系列（2.6-3米）"
         }
       },
-      "photos": [],
+      "photos": [
+        "https://img2.nongji360.com/n/zyd/product/2019/12/25100616395340_600x450.jpg",
+        "https://img2.nongji360.com/n/zyd/product/2017/0728/151212807461_600x450.jpg",
+        "https://img2.nongji360.com/n/zyd/product/2020/0312/103130838067.jpg"
+      ],
       "note": "数据来源：用户自有调研表（竞品分析.xlsx / H系列2.6-3米）",
       "hasMissing": false,
       "dimensions": "7220×3100×5700",
@@ -3089,7 +3112,11 @@
           "source": "竞品分析.xlsx · H系列（2.6-3米）"
         }
       },
-      "photos": [],
+      "photos": [
+        "https://img2.nongji360.com/n/zyd/product/2019/12/25102507518319_600x450.jpg",
+        "https://img.nongji360.com/n/zyd/product/2016/06/20/183752412066.jpg",
+        "https://img.nongji360.com/n/zyd/product/2016/06/20/183752614691.jpg"
+      ],
       "note": "数据来源：用户自有调研表（竞品分析.xlsx / H系列2.6-3米）",
       "hasMissing": false,
       "dimensions": "7300×3100×5700",
@@ -3303,7 +3330,8 @@
         }
       },
       "photos": [
-        "https://a.img.s105.cn/UploadFiles/product/2018/3/201803051337164192.png!content.jpg"
+        "assets/liyufeng-1.jpg",
+        "assets/liyufeng-2.jpg"
       ],
       "note": "数据来源：用户自有调研表（竞品分析.xlsx / H系列2.6-3米）",
       "hasMissing": false,
@@ -3393,7 +3421,10 @@
           "source": "竞品分析.xlsx · H系列（2.6-3米）"
         }
       },
-      "photos": [],
+      "photos": [
+        "assets/excel-fangrui.png",
+        "https://img4.nongji360.com/n/zyd/product/2024/04/28151135393998_600x450.jpg"
+      ],
       "note": "数据来源：用户自有调研表（竞品分析.xlsx / H系列2.6-3米）",
       "hasMissing": false,
       "engineBrand": "玉柴",
@@ -3479,7 +3510,9 @@
           "source": "竞品分析.xlsx · H系列（2.6-3米）"
         }
       },
-      "photos": [],
+      "photos": [
+        "assets/excel-weifan.jpeg"
+      ],
       "note": "数据来源：用户自有调研表（竞品分析.xlsx / H系列2.6-3米）",
       "hasMissing": false,
       "engineBrand": "潍柴",
@@ -3519,7 +3552,8 @@
       "chopLength": "",
       "price": "未公开/需核实",
       "photos": [
-        "https://a.img.s105.cn/UploadFiles/product/2018/5/201805181334403989.jpg!content.jpg"
+        "https://img2.nongji360.com/n/zyd/product/2017/1015/101353190864_600x450.jpg",
+        "https://img2.nongji360.com/n/zyd/product/2017/1015/102115206456_600x450.jpg"
       ],
       "note": "双圆盘；来源：农机通产品页",
       "hasMissing": true,
@@ -3580,7 +3614,9 @@
       "chopLength": "",
       "price": "未公开/需核实",
       "photos": [
-        "https://a.img.s105.cn/UploadFiles/product/2022/4/202204211348458491.jpg!content.jpg"
+        "assets/kaiweisi-2.jpg",
+        "assets/kaiweisi-3.jpg",
+        "assets/kaiweisi-4.jpg"
       ],
       "note": "国四；来源：农机通/投档",
       "hasMissing": true,
@@ -3630,7 +3666,11 @@
       "speed": "",
       "chopLength": "",
       "price": "未公开/需核实",
-      "photos": [],
+      "photos": [
+        "assets/kaiweisi-2.jpg",
+        "assets/kaiweisi-3.jpg",
+        "assets/kaiweisi-4.jpg"
+      ],
       "note": "割幅依据宣传幅宽，需向厂家核实；照片/参数来自网络采集，需复核",
       "hasMissing": true,
       "fieldSources": {
@@ -3776,7 +3816,10 @@
       "speed": "",
       "chopLength": "",
       "price": "未公开/需核实",
-      "photos": [],
+      "photos": [
+        "https://img.nongji360.com/n/zyd/product/2017/05/18/142857127094_600x450.jpg",
+        "https://img.nongji360.com/n/zyd/product/2016/05/10/184620482094.jpg"
+      ],
       "note": "来源：厂家官网；照片/参数来自网络采集，需复核",
       "hasMissing": true,
       "fieldSources": {
@@ -3825,7 +3868,9 @@
       "speed": "",
       "chopLength": "",
       "price": "未公开/需核实",
-      "photos": [],
+      "photos": [
+        "https://img.nongji360.com/n/zyd/product/2017/04/01/110238662016_600x450.jpg"
+      ],
       "note": "来源：厂家官网；照片/参数来自网络采集，需复核",
       "hasMissing": true,
       "fieldSources": {
@@ -3874,7 +3919,11 @@
       "speed": "",
       "chopLength": "",
       "price": "未公开/需核实",
-      "photos": [],
+      "photos": [
+        "https://img.nongji360.com/n/zyd/product/2016/05/10/190651260081_600x450.jpg",
+        "https://img.nongji360.com/n/zyd/product/2016/05/10/192028926634.jpg",
+        "https://img.nongji360.com/n/zyd/product/2016/05/10/192834116170.jpg"
+      ],
       "note": "型号3000但官网割幅2960mm，落在区间内；来源：厂家官网；照片/参数来自网络采集，需复核",
       "hasMissing": true,
       "fieldSources": {
@@ -4024,7 +4073,9 @@
       "chopLength": "",
       "price": "未公开/需核实",
       "photos": [
-        "https://a.img.s105.cn/UploadFiles/product/2018/1/201801171623322261.jpg!content.jpg"
+        "assets/yinfeng-2.jpg",
+        "assets/yinfeng-3.jpg",
+        "assets/yinfeng-4.jpg"
       ],
       "note": "来源：农机通产品页",
       "hasMissing": true,
@@ -4069,7 +4120,11 @@
       "speed": "",
       "chopLength": "",
       "price": "未公开/需核实",
-      "photos": [],
+      "photos": [
+        "https://td.sxwhkj.com/UpStore/ProductPic/2025/376e203f-03df-4679-8be7-4cf80f3adfaa.jpg",
+        "https://td.sxwhkj.com/UpStore/ProductPic/2025/1316199a-5161-4c8a-94df-b98b56c6c08e.jpg",
+        "https://td.sxwhkj.com/UpStore/ProductPic/2025/cae5f439-c515-450f-8135-8f7ccc2cdc4b.jpg"
+      ],
       "note": "河南鉴定割幅2650，厂家未公开；需核实；照片/参数来自网络采集，需复核",
       "hasMissing": true,
       "fieldSources": {
