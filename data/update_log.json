@@ -1,5 +1,13 @@
 [
   {
+    "runAt": "2026-12-16 08:58:06",
+    "sourcesChecked": 9,
+    "changes": [],
+    "errors": [
+      "抓取失败 https://item.nongji360.com/47226：SSLError"
+    ]
+  },
+  {
     "runAt": "2026-12-15 09:20:12",
     "sourcesChecked": 9,
     "changes": [
