@@ -2,7 +2,9 @@ name: 自动更新竞品数据
 
 on:
   schedule:
-    # 每天北京时间 08:00（UTC 00:00）运行
+    # 预跑：北京时间 07:00（UTC 23:00），抵消 GitHub Actions 队列延迟
+    - cron: '0 23 * * *'
+    # 主任务：北京时间 08:00（UTC 00:00）
     - cron: '0 0 * * *'
   workflow_dispatch:
 
