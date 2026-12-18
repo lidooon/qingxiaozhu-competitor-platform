@@ -1,5 +1,35 @@
 [
   {
+    "runAt": "2026-12-18 08:41:28",
+    "sourcesChecked": 9,
+    "changes": [],
+    "errors": []
+  },
+  {
+    "runAt": "2026-12-17 08:43:47",
+    "sourcesChecked": 9,
+    "changes": [],
+    "errors": []
+  },
+  {
+    "runAt": "2026-12-16 08:58:06",
+    "sourcesChecked": 9,
+    "changes": [],
+    "errors": [
+      "抓取失败 https://item.nongji360.com/47226：SSLError"
+    ]
+  },
+  {
+    "runAt": "2026-12-15 09:20:12",
+    "sourcesChecked": 9,
+    "changes": [
+      "九方泰禾（迪马牧王） 4QZ-2600（穗茎兼收） · 新增照片 5 张 ← https://www.nongjitong.com/product/jotec_2400_corn_harvester.html"
+    ],
+    "errors": [
+      "抓取失败 https://item.nongji360.com/47226：SSLError"
+    ]
+  },
+  {
     "runAt": "2026-12-14 10:16:23",
     "sourcesChecked": 9,
     "changes": [],

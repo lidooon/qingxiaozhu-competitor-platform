@@ -19,7 +19,12 @@ BRANCH = "main"
 API = f"https://api.github.com/repos/{OWNER}/{REPO}"
 
 SKIP_DIRS = {".git", "__pycache__"}
-SKIP_FILES = {"data/models.backup.json"}  # 本地回滚备份，不部署到 Pages
+SKIP_FILES = {  # 本地回滚备份，不部署到 Pages
+    "data/models.backup.json",
+    "data/models.local-stale-backup.json",
+    "data/update_log.local-stale-backup.json",
+}
+PROTECTED_DATA = ["data/models.json", "data/update_log.json"]
 INCLUDE_DOTGITHUB = True  # 需要上传 workflow
 
 
@@ -66,6 +71,44 @@ def collect_files():
     return sorted(files)
 
 
+def _stamp(meta):
+    """取数据中最新时间戳，格式 YYYY-MM-DD HH:MM，可直接字符串比较。"""
+    return max(str(meta.get("updatedAt") or ""), str(meta.get("lastAutoCollect") or ""))
+
+
+def local_data_stamp():
+    try:
+        with open(os.path.join(ROOT, "data/models.json"), encoding="utf-8") as f:
+            return _stamp(json.load(f).get("meta", {}))
+    except Exception:
+        return ""
+
+
+def remote_data_stamp():
+    try:
+        obj = api("/contents/data/models.json")
+        return _stamp(json.loads(base64.b64decode(obj["content"])).get("meta", {}))
+    except Exception as e:
+        print("无法读取线上数据时间:", e)
+        return ""
+
+
+def guard_stale_push():
+    """防止本地旧数据覆盖线上自动采集的新数据。"""
+    remote_t = remote_data_stamp()
+    local_t = local_data_stamp()
+    if remote_t and local_t and remote_t > local_t:
+        print(f"线上数据较新（{remote_t} > {local_t}），先拉回本地，避免覆盖自动采集结果…")
+        for rel in PROTECTED_DATA:
+            obj = api("/contents/" + rel)
+            raw = base64.b64decode(obj["content"])
+            with open(os.path.join(ROOT, rel.replace("/", os.sep)), "wb") as f:
+                f.write(raw)
+            print("已同步", rel, len(raw))
+    elif local_t and remote_t:
+        print(f"数据时间：本地 {local_t} / 线上 {remote_t}")
+
+
 def get_branch_head():
     ref = api("GET", f"/git/ref/heads/{BRANCH}")
     commit_sha = ref["object"]["sha"]
@@ -92,6 +135,8 @@ def main():
     if not TOKEN:
         print("未找到 GitHub 凭据")
         return
+
+    guard_stale_push()
 
     files = collect_files()
     print(f"待上传文件 {len(files)} 个（单个 commit）")
