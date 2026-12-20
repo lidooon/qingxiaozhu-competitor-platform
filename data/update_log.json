@@ -1,5 +1,13 @@
 [
   {
+    "runAt": "2026-12-20 08:33:22",
+    "sourcesChecked": 9,
+    "changes": [],
+    "errors": [
+      "抓取失败 https://item.nongji360.com/47226：HTTPError"
+    ]
+  },
+  {
     "runAt": "2026-12-20 07:25:18",
     "sourcesChecked": 9,
     "changes": [],
