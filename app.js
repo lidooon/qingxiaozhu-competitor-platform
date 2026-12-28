@@ -104,12 +104,17 @@
       updateRes.value.forEach((e) => {
         const errors = e.errors || [];
         const changes = e.changes || [];
-        const lines = ["字段变更：" + (changes.length ? joinList(changes, 6) : "无")];
+        const newModels = e.newModels || [];
+        const lines = [];
+        if (e.pagesDiscovered) lines.push("联网发现详情页：" + e.pagesDiscovered + " 个");
+        if (newModels.length) lines.push("新增机型 " + newModels.length + " 个：" + joinList(newModels, 6));
+        lines.push("字段与照片变更：" + (changes.length ? joinList(changes, 6) : "无"));
         errors.forEach((err) => lines.push("异常：" + err));
         logs.push({
           runAt: e.runAt || "",
           kind: errors.length ? "error" : "auto",
-          title: "自动采集 · 检查 " + (e.sourcesChecked ?? 0) + " 个来源",
+          title: "每日联网更新 · 检查 " + (e.sourcesChecked ?? 0) + " 个来源" +
+            (newModels.length ? " · 新增 " + newModels.length + " 机型" : ""),
           lines: lines
         });
       });
