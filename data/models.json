@@ -3,12 +3,12 @@
     "title": "青贮机械竞品情报中心",
     "scope": "割幅区间：2000 mm ≤ 割幅 < 2600 mm；2600 mm ≤ 割幅 < 3000 mm；割幅 ≥ 3000 mm",
     "ourBrand": "五征",
-    "updatedAt": "2026-12-28 08:44",
-    "modelCount": 92,
+    "updatedAt": "2026-12-28 16:02",
+    "modelCount": 101,
     "otherCount": 30,
     "missingMarker": "未公开/需核实",
     "disclaimer": "数据来自厂家官网、农机补贴目录/投档平台、行业媒体、经销商报价与照片链接；缺失字段标注“未公开/需核实”，不构成采购建议。",
-    "lastAutoCollect": "2026-12-28 08:43:53",
+    "lastAutoCollect": "2026-12-28 16:01:57",
     "lastUserMerge": "2026-12-14 10:37:06",
     "lastWebCollect": "2026-12-14 10:38:34",
     "lastPhotoMerge": "2026-12-14 11:25",
@@ -17,7 +17,8 @@
       "2.6-3.0": 40,
       "3.0+": 14
     },
-    "mergedOtherCount": 30
+    "mergedOtherCount": 30,
+    "lastLiveDiscover": "2026-12-28 16:01:57"
   },
   "models": [
     {
@@ -3256,7 +3257,12 @@
           "source": "竞品分析.xlsx · H系列（2.6-3米）"
         }
       },
-      "photos": [],
+      "photos": [
+        "https://a.img.s105.cn/UploadFiles/product/2025/8/202508261359487118.jpg!w400h300.jpg",
+        "https://storage.nongjitong.com/UploadFiles/201311/28/company/201311281941400891.jpg!w200h100.jpg",
+        "https://vodmedia.s105.cn/image/video/UploadFiles/video/2026/11/cbkzdbb4r5ib.jpg!w180h135.jpg",
+        "https://vodmedia.s105.cn/image/video/UploadFiles/video/2024/6/skkrfxn54mrm.jpg!w180h135.jpg"
+      ],
       "note": "数据来源：用户自有调研表（竞品分析.xlsx / H系列2.6-3米）",
       "hasMissing": false,
       "dimensions": "7500×3100×5600",
@@ -4020,7 +4026,12 @@
       "speed": "",
       "chopLength": "",
       "price": "未公开/需核实",
-      "photos": [],
+      "photos": [
+        "https://a.img.s105.cn/UploadFiles/product/2022/6/202206061520407432.jpg!w400h300.jpg",
+        "https://a.img.s105.cn/UploadFiles/company/2019/1/201901111101184562.jpg!w200h100.jpg",
+        "https://a.img.s105.cn/UploadFiles/video/2017/11/201711151608504521.png!w180h135.jpg",
+        "https://a.img.s105.cn/UploadFiles/video/2016/1/201601191730553262.png!w180h135.jpg"
+      ],
       "note": "投档割幅2620；来源：投档平台/农机通；照片/参数来自网络采集，需复核",
       "hasMissing": true,
       "fieldSources": {
@@ -4337,7 +4348,11 @@
       "speed": "≤7",
       "chopLength": "20",
       "price": "26万",
-      "photos": [],
+      "photos": [
+        "https://omo-oss-image.thefastimg.com/portal-saas/pg2024123016463486031/cms/image/0de970a9-3044-4d31-8dcb-f59e1eac324e.png",
+        "https://omo-oss-image.thefastimg.com/portal-saas/pg2024123016463486031/cms/image/b2fe0bf7-9771-4f0f-8fd4-e1d5fa2ee338.png",
+        "https://www.senruinz.com/npublic/img/s.png"
+      ],
       "note": "来源：竞品分析.xlsx · H系列（2-2.6） 第4行；原表未提供的字段标注“未公开/需核实”。",
       "hasMissing": false,
       "fieldSources": {
@@ -4452,7 +4467,11 @@
       "speed": "≤6",
       "chopLength": "20",
       "price": "17-20万",
-      "photos": [],
+      "photos": [
+        "https://omo-oss-image.thefastimg.com/portal-saas/pg2024123016463486031/cms/image/0de970a9-3044-4d31-8dcb-f59e1eac324e.png",
+        "https://omo-oss-image.thefastimg.com/portal-saas/pg2024123016463486031/cms/image/b2fe0bf7-9771-4f0f-8fd4-e1d5fa2ee338.png",
+        "https://www.senruinz.com/npublic/img/s.png"
+      ],
       "note": "来源：竞品分析.xlsx · H系列（2-2.6） 第5行；原表未提供的字段标注“未公开/需核实”。",
       "hasMissing": false,
       "fieldSources": {
@@ -6292,7 +6311,12 @@
       "speed": "1～8",
       "chopLength": "9/20/23",
       "price": "56-60万",
-      "photos": [],
+      "photos": [
+        "https://a.img.s105.cn/UploadFiles/product/2025/8/202508261343427420.jpg!w400h300.jpg",
+        "https://storage.nongjitong.com/UploadFiles/201311/28/company/201311281941400891.jpg!w200h100.jpg",
+        "https://vodmedia.s105.cn/image/video/UploadFiles/video/2024/6/mbc65six86jk.jpg!w180h135.jpg",
+        "https://vodmedia.s105.cn/image/video/UploadFiles/video/2026/11/cbkzdbb4r5ib.jpg!w180h135.jpg"
+      ],
       "note": "来源：竞品分析.xlsx · H系列（3米以上） 第13行；原表未提供的字段标注“未公开/需核实”。",
       "hasMissing": true,
       "fieldSources": {
@@ -10445,6 +10469,411 @@
           "content": "49.33万元/台（2026均价）",
           "category": "需核实（扩展机型）",
           "source": "http://mp.weixin.qq.com/s?__biz=Mzg2NDg3NjExNQ==&mid=2247506589&idx=1&sn=6df9bdc41f9049591cdcad49635255df"
+        }
+      }
+    },
+    {
+      "id": "live-e11ab969",
+      "brand": "森睿",
+      "model": "4QZ-2000A",
+      "group": "discovered",
+      "company": "森睿",
+      "cutBand": "2.0-2.6",
+      "cutWidthText": "2020",
+      "cutWidth": "2020",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "175",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开/需核实",
+      "photos": [
+        "https://omo-oss-image.thefastimg.com/portal-saas/pg2024123016463486031/cms/image/0de970a9-3044-4d31-8dcb-f59e1eac324e.png",
+        "https://omo-oss-image.thefastimg.com/portal-saas/pg2024123016463486031/cms/image/b2fe0bf7-9771-4f0f-8fd4-e1d5fa2ee338.png",
+        "https://www.senruinz.com/npublic/img/s.png"
+      ],
+      "note": "联网自动发现，参数待核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "功率(Ps)": {
+          "content": "175",
+          "category": "联网自动发现",
+          "source": "https://www.senruinz.com/product-details/66.html"
+        },
+        "割幅(mm)": {
+          "content": "2020",
+          "category": "联网自动发现",
+          "source": "https://www.senruinz.com/product-details/66.html"
+        }
+      }
+    },
+    {
+      "id": "live-5d8bccd9",
+      "brand": "森睿",
+      "model": "4QZ-2000B",
+      "group": "discovered",
+      "company": "森睿",
+      "cutBand": "2.0-2.6",
+      "cutWidthText": "2020",
+      "cutWidth": "2020",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "175",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开/需核实",
+      "photos": [
+        "https://omo-oss-image.thefastimg.com/portal-saas/pg2024123016463486031/cms/image/0de970a9-3044-4d31-8dcb-f59e1eac324e.png",
+        "https://omo-oss-image.thefastimg.com/portal-saas/pg2024123016463486031/cms/image/b2fe0bf7-9771-4f0f-8fd4-e1d5fa2ee338.png",
+        "https://www.senruinz.com/npublic/img/s.png"
+      ],
+      "note": "联网自动发现，参数待核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "功率(Ps)": {
+          "content": "175",
+          "category": "联网自动发现",
+          "source": "https://www.senruinz.com/products_details/79.html"
+        },
+        "割幅(mm)": {
+          "content": "2020",
+          "category": "联网自动发现",
+          "source": "https://www.senruinz.com/products_details/79.html"
+        }
+      }
+    },
+    {
+      "id": "live-1b48ef33",
+      "brand": "森睿",
+      "model": "4QZ-2000C",
+      "group": "discovered",
+      "company": "森睿",
+      "cutBand": "2.0-2.6",
+      "cutWidthText": "2020",
+      "cutWidth": "2020",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "175",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开/需核实",
+      "photos": [
+        "https://omo-oss-image.thefastimg.com/portal-saas/pg2024123016463486031/cms/image/0de970a9-3044-4d31-8dcb-f59e1eac324e.png",
+        "https://omo-oss-image.thefastimg.com/portal-saas/pg2024123016463486031/cms/image/b2fe0bf7-9771-4f0f-8fd4-e1d5fa2ee338.png",
+        "https://www.senruinz.com/npublic/img/s.png"
+      ],
+      "note": "联网自动发现，参数待核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "功率(Ps)": {
+          "content": "175",
+          "category": "联网自动发现",
+          "source": "https://www.senruinz.com/products_details/80.html"
+        },
+        "割幅(mm)": {
+          "content": "2020",
+          "category": "联网自动发现",
+          "source": "https://www.senruinz.com/products_details/80.html"
+        }
+      }
+    },
+    {
+      "id": "live-23254837",
+      "brand": "森睿",
+      "model": "4QZ-2100",
+      "group": "discovered",
+      "company": "森睿",
+      "cutBand": "2.0-2.6",
+      "cutWidthText": "2050",
+      "cutWidth": "2050",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "220",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开/需核实",
+      "photos": [
+        "https://omo-oss-image.thefastimg.com/portal-saas/pg2024123016463486031/cms/image/0de970a9-3044-4d31-8dcb-f59e1eac324e.png",
+        "https://omo-oss-image.thefastimg.com/portal-saas/pg2024123016463486031/cms/image/b2fe0bf7-9771-4f0f-8fd4-e1d5fa2ee338.png",
+        "https://www.senruinz.com/npublic/img/s.png"
+      ],
+      "note": "联网自动发现，参数待核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "功率(Ps)": {
+          "content": "220",
+          "category": "联网自动发现",
+          "source": "https://www.senruinz.com/products_details/81.html"
+        },
+        "割幅(mm)": {
+          "content": "2050",
+          "category": "联网自动发现",
+          "source": "https://www.senruinz.com/products_details/81.html"
+        }
+      }
+    },
+    {
+      "id": "live-184f1d67",
+      "brand": "森睿",
+      "model": "4QZ-2400",
+      "group": "discovered",
+      "company": "森睿",
+      "cutBand": "2.0-2.6",
+      "cutWidthText": "2220",
+      "cutWidth": "2220",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "220",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开/需核实",
+      "photos": [
+        "https://omo-oss-image.thefastimg.com/portal-saas/pg2024123016463486031/cms/image/0de970a9-3044-4d31-8dcb-f59e1eac324e.png",
+        "https://omo-oss-image.thefastimg.com/portal-saas/pg2024123016463486031/cms/image/b2fe0bf7-9771-4f0f-8fd4-e1d5fa2ee338.png",
+        "https://www.senruinz.com/npublic/img/s.png"
+      ],
+      "note": "联网自动发现，参数待核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "功率(Ps)": {
+          "content": "220",
+          "category": "联网自动发现",
+          "source": "https://www.senruinz.com/product-details/65.html"
+        },
+        "割幅(mm)": {
+          "content": "2220",
+          "category": "联网自动发现",
+          "source": "https://www.senruinz.com/product-details/65.html"
+        }
+      }
+    },
+    {
+      "id": "live-b04cefbf",
+      "brand": "牧神",
+      "model": "4QZ-6000",
+      "group": "discovered",
+      "company": "牧神",
+      "cutBand": "3.0+",
+      "cutWidthText": "6000",
+      "cutWidth": "6000",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "775",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开/需核实",
+      "photos": [
+        "http://www.xjjxy.com.cn/templates/pc_wjdh/img/home.png",
+        "http://img.dlwjdh.com/upload/6829/250717/ee12ebc35b163d2ec1f83075f65b73c5.jpg",
+        "http://img.dlwjdh.com/upload/6829/250717/6f3883913d714bcb07c27c65b6f0fd2c.jpg",
+        "http://img.dlwjdh.com/upload/6829/250717/e71d9ade4af073eee90493c60e0884f4.jpg"
+      ],
+      "note": "联网自动发现，参数待核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "功率(Ps)": {
+          "content": "775",
+          "category": "联网自动发现",
+          "source": "http://www.xjjxy.com.cn/p2/2074313.html"
+        },
+        "割幅(mm)": {
+          "content": "6000",
+          "category": "联网自动发现",
+          "source": "http://www.xjjxy.com.cn/p2/2074313.html"
+        }
+      }
+    },
+    {
+      "id": "live-b06a0754",
+      "brand": "牧神",
+      "model": "4QZ-4500",
+      "group": "discovered",
+      "company": "牧神",
+      "cutBand": "3.0+",
+      "cutWidthText": "4500",
+      "cutWidth": "4500",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "775",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开/需核实",
+      "photos": [
+        "http://www.xjjxy.com.cn/templates/pc_wjdh/img/home.png",
+        "http://img.dlwjdh.com/upload/6829/250717/ee12ebc35b163d2ec1f83075f65b73c5.jpg",
+        "http://img.dlwjdh.com/upload/6829/250717/6f3883913d714bcb07c27c65b6f0fd2c.jpg",
+        "http://img.dlwjdh.com/upload/6829/250717/e71d9ade4af073eee90493c60e0884f4.jpg"
+      ],
+      "note": "联网自动发现，参数待核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "功率(Ps)": {
+          "content": "775",
+          "category": "联网自动发现",
+          "source": "http://www.xjjxy.com.cn/p2/2074312.html"
+        },
+        "割幅(mm)": {
+          "content": "4500",
+          "category": "联网自动发现",
+          "source": "http://www.xjjxy.com.cn/p2/2074312.html"
+        }
+      }
+    },
+    {
+      "id": "live-ae9e54c3",
+      "brand": "牧泽",
+      "model": "4QZ-18A",
+      "group": "discovered",
+      "company": "牧泽",
+      "cutBand": "3.0+",
+      "cutWidthText": "3000",
+      "cutWidth": "3000",
+      "dimensions": "未公开/需核实",
+      "mass": "9810",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "280",
+      "powerPs": "380",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开/需核实",
+      "photos": [
+        "https://a.img.s105.cn/UploadFiles/product/2023/6/202306061018538622.jpg!w400h300.jpg",
+        "https://a.img.s105.cn/UploadFiles/company/2017/9/201709151015321655.png!w400h200.png",
+        "https://vodmedia.s105.cn/image/video/UploadFiles/video/2022/9/rjdcmey8mwc6.jpg!w180h135.jpg",
+        "https://vodmedia.s105.cn/image/video/UploadFiles/video/2022/9/4apx64dpsx7a.jpg!w180h135.jpg"
+      ],
+      "note": "联网自动发现，参数待核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "整机质量(kg)": {
+          "content": "9810",
+          "category": "联网自动发现",
+          "source": "https://www.nongjitong.com/product/hbmuze_4qz-18a_silage_harvester.html"
+        },
+        "功率(kW)": {
+          "content": "280",
+          "category": "联网自动发现",
+          "source": "https://www.nongjitong.com/product/hbmuze_4qz-18a_silage_harvester.html"
+        },
+        "功率(Ps)": {
+          "content": "380",
+          "category": "联网自动发现",
+          "source": "https://www.nongjitong.com/product/hbmuze_4qz-18a_silage_harvester.html"
+        },
+        "割幅(mm)": {
+          "content": "3000",
+          "category": "联网自动发现",
+          "source": "https://www.nongjitong.com/product/hbmuze_4qz-18a_silage_harvester.html"
+        }
+      }
+    },
+    {
+      "id": "live-895f7651",
+      "brand": "美迪",
+      "model": "9QS-3300",
+      "group": "discovered",
+      "company": "美迪",
+      "cutBand": "3.0+",
+      "cutWidthText": "3331",
+      "cutWidth": "3331",
+      "dimensions": "未公开/需核实",
+      "mass": "未公开/需核实",
+      "engineBrand": "未公开/需核实",
+      "powerKw": "未公开/需核实",
+      "powerPs": "未公开/需核实",
+      "cuttingHeader": "未公开/需核实",
+      "feeding": "未公开/需核实",
+      "kernelProcessor": "未公开/需核实",
+      "drive": "未公开/需核实",
+      "guideTire": "未公开/需核实",
+      "driveTire": "未公开/需核实",
+      "bin": "未公开/需核实",
+      "speed": "未公开/需核实",
+      "chopLength": "未公开/需核实",
+      "price": "未公开/需核实",
+      "photos": [
+        "https://a.img.s105.cn/UploadFiles/product/2023/3/202303031502319742.jpg!w400h300.jpg",
+        "https://a.img.s105.cn/UploadFiles/company/2015/10/201510191041566200.jpg!w200h100.jpg",
+        "https://a.img.s105.cn/UploadFiles/video/2019/11/201911220952341739.jpg!w180h135.jpg",
+        "https://a.img.s105.cn/UploadFiles/video/2018/11/201811261654449027.png!w180h135.jpg"
+      ],
+      "note": "联网自动发现，参数待核实",
+      "hasMissing": true,
+      "fieldSources": {
+        "割幅(mm)": {
+          "content": "3331",
+          "category": "联网自动发现",
+          "source": "https://www.nongjitong.com/product/meidi_9qs-3300_silage_harvester.html"
         }
       }
     }

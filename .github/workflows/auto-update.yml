@@ -23,14 +23,11 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 安装依赖
-        run: pip install requests beautifulsoup4
-
-      - name: 运行采集脚本
-        run: python scripts/collect.py
+      - name: 运行联网采集与新型号发现
+        run: python scripts/collect_live.py
 
       - name: 提交更新
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: 自动更新竞品数据 [skip ci]"
-          file_pattern: data/models.json data/update_log.json
+          commit_message: "chore: 每日联网更新竞品数据 [skip ci]"
+          file_pattern: data/models.json data/update_log.json data/discovery_log.json

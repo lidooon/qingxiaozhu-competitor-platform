@@ -23,17 +23,23 @@ SKIP_FILES = {  # 本地回滚备份，不部署到 Pages
     "data/models.backup.json",
     "data/models.local-stale-backup.json",
     "data/update_log.local-stale-backup.json",
+    "data/models.before-live.json",
+    "data/update_log.before-live.json",
 }
 PROTECTED_DATA = ["data/models.json", "data/update_log.json"]
 INCLUDE_DOTGITHUB = True  # 需要上传 workflow
 
 
 def get_token():
-    out = subprocess.run(
-        ["git", "credential-manager", "get"],
-        input="protocol=https\nhost=github.com\n\n",
-        capture_output=True, text=True
-    ).stdout
+    try:
+        out = subprocess.run(
+            ["git", "credential-manager", "get"],
+            input="protocol=https\nhost=github.com\n\n",
+            capture_output=True, text=True, timeout=30
+        ).stdout
+    except subprocess.TimeoutExpired:
+        print("读取 GitHub 凭据超时，请稍后重试")
+        return ""
     cred = dict(line.split("=", 1) for line in out.strip().splitlines() if "=" in line)
     return cred.get("password", "")
 
@@ -86,7 +92,7 @@ def local_data_stamp():
 
 def remote_data_stamp():
     try:
-        obj = api("/contents/data/models.json")
+        obj = api("GET", "/contents/data/models.json")
         return _stamp(json.loads(base64.b64decode(obj["content"])).get("meta", {}))
     except Exception as e:
         print("无法读取线上数据时间:", e)
@@ -100,7 +106,7 @@ def guard_stale_push():
     if remote_t and local_t and remote_t > local_t:
         print(f"线上数据较新（{remote_t} > {local_t}），先拉回本地，避免覆盖自动采集结果…")
         for rel in PROTECTED_DATA:
-            obj = api("/contents/" + rel)
+            obj = api("GET", "/contents/" + rel)
             raw = base64.b64decode(obj["content"])
             with open(os.path.join(ROOT, rel.replace("/", os.sep)), "wb") as f:
                 f.write(raw)

@@ -1,5 +1,37 @@
 [
   {
+    "runAt": "2026-12-28 16:01:57",
+    "sourcesChecked": 40,
+    "pagesDiscovered": 28,
+    "newModels": [
+      "森睿 4QZ-2000A · 割幅 2020mm · 2.0-2.6 ← https://www.senruinz.com/product-details/66.html",
+      "森睿 4QZ-2000B · 割幅 2020mm · 2.0-2.6 ← https://www.senruinz.com/products_details/79.html",
+      "森睿 4QZ-2000C · 割幅 2020mm · 2.0-2.6 ← https://www.senruinz.com/products_details/80.html",
+      "森睿 4QZ-2100 · 割幅 2050mm · 2.0-2.6 ← https://www.senruinz.com/products_details/81.html",
+      "森睿 4QZ-2400 · 割幅 2220mm · 2.0-2.6 ← https://www.senruinz.com/product-details/65.html",
+      "牧神 4QZ-6000 · 割幅 6000mm · 3.0+ ← http://www.xjjxy.com.cn/p2/2074313.html",
+      "牧神 4QZ-4500 · 割幅 4500mm · 3.0+ ← http://www.xjjxy.com.cn/p2/2074312.html",
+      "牧泽 4QZ-18A · 割幅 3000mm · 3.0+ ← https://www.nongjitong.com/product/hbmuze_4qz-18a_silage_harvester.html",
+      "美迪 9QS-3300 · 割幅 3331mm · 3.0+ ← https://www.nongjitong.com/product/meidi_9qs-3300_silage_harvester.html"
+    ],
+    "pendingCandidates": [
+      "森睿 4QZ-1600（割幅待核实）",
+      "牧神 4QZ-3000BS（割幅待核实）",
+      "牧神 4QZ-2200A（割幅待核实）",
+      "五征 4QZ-30A（割幅待核实）",
+      "河北益丰泰 9QZ-2900B（割幅待核实）"
+    ],
+    "changes": [
+      "森睿 4QZ-2000 · 新增照片 3 张 ← https://www.senruinz.com/product-details/67.html",
+      "森睿 4QZ-2400A · 新增照片 3 张 ← https://www.senruinz.com/product-details/64.html",
+      "勇猛 4QZ-360 · 新增照片 4 张 ← https://www.nongjitong.com/product/yongmeng_4qz-360_silage_harvester.html",
+      "勇猛 4QZ-300 · 新增照片 4 张 ← https://www.nongjitong.com/product/yongmeng_4qz-300_silage_harvester.html",
+      "德农 4QZ-2800 · 新增照片 4 张 ← https://www.nongjitong.com/product/denong_4qz-2800_silage_harvester.html",
+      "发现 5 个新机型待核实割幅，已记录候选清单"
+    ],
+    "errors": []
+  },
+  {
     "runAt": "2026-12-28 08:43:53",
     "sourcesChecked": 9,
     "changes": [],
