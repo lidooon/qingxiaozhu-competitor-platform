@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-29 09:07:53",
+  "updatedAt": "2026-12-30 07:32:05",
   "fingerprints": {
     "https://www.senruinz.com/products_list/2.html": "ee33645dde2d7fde",
     "http://www.xjjxy.com.cn/p2/": "4c14917e6fe3ebb5",
-    "https://www.nongjitong.com/product/93706.html": "5521a2e406768f46",
+    "https://www.nongjitong.com/product/93706.html": "346486c6bdf03283",
     "https://www.nongjitong.com/product/ydqgjx_9qzs-2900_silage_harvester.html": "0af23c1ae7e5de7f",
     "https://www.nongjitong.com/product/xjjxy_4qz_2600_corn_harvester.html": "6764ef2d3e95c3d3",
     "https://www.nongjitong.com/product/jotec_2400_corn_harvester.html": "4aafd4e0b315c5ad",
     "https://www.senruinz.com/products_details/82.html": "aa8d618a024b2414",
     "https://www.senruinz.com/product-details/63.html": "203ae5fe676a8376",
     "http://www.xjjxy.com.cn/p2/1769921.html": "209d3be6228471a7",
-    "https://item.nongji360.com/47226": "85986ef539bf95c0",
+    "https://item.nongji360.com/47226": "ddb9a76bdafe92c6",
     "https://www.nongjitong.com/product/hbjunfeng_9qz-2620a_silage_harvester.html": "1e46f75725b227d5",
     "https://www.nongjitong.com/product/shenghe_9qz-2650_silage_maize_harvester.html": "9a309b22b5756d16",
     "https://www.senruinz.com/product-details/68.html": "b727a1c29786a9dc",
@@ -37,7 +37,7 @@
     "https://www.nongjitong.com/product/denong_4qz-2800_silage_harvester.html": "a9e6c39bfb146a4b",
     "https://www.nongjitong.com/product/runyuan_93214677.html": "b6a6750244cf1b89",
     "https://www.nongjitong.com/product/sida_4qz_10a_silage_harvester.html": "80e991d852d84363",
-    "https://www.nongjitong.com/product/4818.html": "27d8814ca1c18a23",
+    "https://www.nongjitong.com/product/4818.html": "2d96998c5d659eaf",
     "https://www.nongjitong.com/product/4_qz_830silage_harvest_machine.html": "9302c0a7a6068d64",
     "https://www.nongjitong.com/product/lewanjia_4aq-2600_silage_harvester.html": "18e6427abfe3b507",
     "https://www.nongjitong.com/product/tanghedahua_4qz-12a_silage_harvester.html": "113736ac331fa097"
@@ -62,15 +62,15 @@
     "http://www.xjjxy.com.cn/p2/187425.html",
     "https://www.nongjitong.com/product/hbmuze_4qz-18a_silage_harvester.html",
     "https://www.nongjitong.com/product/meidi_9qs-3300_silage_harvester.html",
-    "https://www.nongjitong.com/product/yongmeng_4qz-300_silage_harvester.html",
-    "https://www.nongjitong.com/product/4818.html",
     "https://www.nongjitong.com/product/yongmeng_4qz-360_silage_harvester.html",
-    "https://www.nongjitong.com/product/4_qz_830silage_harvest_machine.html",
-    "https://www.nongjitong.com/product/lewanjia_4aq-2600_silage_harvester.html",
-    "https://www.nongjitong.com/product/wuzhenggaobei_m2000_bander.html",
-    "https://www.nongjitong.com/product/beituo_h7_silage_harvester.html",
+    "https://www.nongjitong.com/product/yongmeng_4qz-300_silage_harvester.html",
+    "https://www.nongjitong.com/product/sida_4qz_10a_silage_harvester.html",
     "https://www.nongjitong.com/product/runyuan_93214677.html",
-    "https://www.nongjitong.com/product/tanghedahua_4qz-12a_silage_harvester.html"
+    "https://www.nongjitong.com/product/lewanjia_4aq-2600_silage_harvester.html",
+    "https://www.nongjitong.com/product/denong_4qz-2800_silage_harvester.html",
+    "https://www.nongjitong.com/product/beituo_h7_silage_harvester.html",
+    "https://www.nongjitong.com/product/4818.html",
+    "https://www.nongjitong.com/product/4_qz_830silage_harvest_machine.html"
   ],
   "pending": [
     {
@@ -96,12 +96,6 @@
       "model": "4QZ-30A",
       "label": "五征H7(4QZ-30A（G4）)自走式青饲料收获机",
       "url": "https://www.nongjitong.com/product/beituo_h7_silage_harvester.html"
-    },
-    {
-      "brand": "唐河大华",
-      "model": "4QZ-12A",
-      "label": "唐河大华4QZ-12A自走式青饲料收获机",
-      "url": "https://www.nongjitong.com/product/tanghedahua_4qz-12a_silage_harvester.html"
     }
   ]
 }

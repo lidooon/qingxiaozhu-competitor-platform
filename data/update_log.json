@@ -1,5 +1,24 @@
 [
   {
+    "runAt": "2026-12-30 07:32:05",
+    "sourcesChecked": 40,
+    "pagesDiscovered": 28,
+    "newModels": [],
+    "pendingCandidates": [
+      "森睿 4QZ-1600（割幅待核实）",
+      "牧神 4QZ-3000BS（割幅待核实）",
+      "牧神 4QZ-2200A（割幅待核实）",
+      "五征 4QZ-30A（割幅待核实）"
+    ],
+    "changes": [
+      "页面内容更新：https://www.nongjitong.com/product/93706.html（指纹 5521a2e4 → 346486c6）",
+      "页面内容更新：https://item.nongji360.com/47226（指纹 85986ef5 → ddb9a76b）",
+      "详情页内容更新：农哈哈4QZ-12自走式青饲料收获机（https://www.nongjitong.com/product/4818.html）",
+      "发现 4 个新机型待核实割幅，已记录候选清单"
+    ],
+    "errors": []
+  },
+  {
     "runAt": "2026-12-29 09:07:53",
     "sourcesChecked": 40,
     "pagesDiscovered": 28,
@@ -238,14 +257,6 @@
     "changes": [],
     "errors": [
       "抓取失败 http://www.xjjxy.com.cn/p2/1769921.html：HTTPError"
-    ]
-  },
-  {
-    "runAt": "2026-12-14 09:54:29",
-    "sourcesChecked": 9,
-    "changes": [],
-    "errors": [
-      "未匹配到型号：九方泰禾（迪马牧王） 4QZ-2600（来源 https://www.nongjitong.com/product/jotec_2400_corn_harvester.html）"
     ]
   }
 ]
