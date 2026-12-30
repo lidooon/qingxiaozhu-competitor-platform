@@ -1,5 +1,22 @@
 [
   {
+    "runAt": "2026-12-30 08:40:53",
+    "sourcesChecked": 40,
+    "pagesDiscovered": 28,
+    "newModels": [],
+    "pendingCandidates": [
+      "森睿 4QZ-1600（割幅待核实）",
+      "牧神 4QZ-3000BS（割幅待核实）",
+      "牧神 4QZ-2200A（割幅待核实）",
+      "五征 4QZ-30A（割幅待核实）"
+    ],
+    "changes": [
+      "详情页内容更新：润源4QZ-2200自走式青（黄）贮饲料收获机（https://www.nongjitong.com/product/runyuan_93214677.html）",
+      "发现 4 个新机型待核实割幅，已记录候选清单"
+    ],
+    "errors": []
+  },
+  {
     "runAt": "2026-12-30 07:32:05",
     "sourcesChecked": 40,
     "pagesDiscovered": 28,
@@ -249,14 +266,6 @@
     "changes": [],
     "errors": [
       "抓取失败 https://item.nongji360.com/47226：HTTPError"
-    ]
-  },
-  {
-    "runAt": "2026-12-14 09:54:52",
-    "sourcesChecked": 9,
-    "changes": [],
-    "errors": [
-      "抓取失败 http://www.xjjxy.com.cn/p2/1769921.html：HTTPError"
     ]
   }
 ]
