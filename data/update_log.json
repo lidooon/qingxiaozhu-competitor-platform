@@ -1,5 +1,25 @@
 [
   {
+    "runAt": "2027-01-01 07:31:24",
+    "sourcesChecked": 40,
+    "pagesDiscovered": 28,
+    "newModels": [],
+    "pendingCandidates": [
+      "森睿 4QZ-1600（割幅待核实）",
+      "牧神 4QZ-3000BS（割幅待核实）",
+      "牧神 4QZ-2200A（割幅待核实）",
+      "五征 4QZ-30A（割幅待核实）",
+      "唐河大华 4QZ-12A（割幅待核实）"
+    ],
+    "changes": [
+      "页面内容更新：https://www.nongjitong.com/product/93706.html（指纹 29393eef → 27651b92）",
+      "页面内容更新：https://item.nongji360.com/47226（指纹 68556783 → ceaeb203）",
+      "详情页内容更新：农哈哈4QZ-12自走式青饲料收获机（https://www.nongjitong.com/product/4818.html）",
+      "发现 5 个新机型待核实割幅，已记录候选清单"
+    ],
+    "errors": []
+  },
+  {
     "runAt": "2026-12-31 08:39:25",
     "sourcesChecked": 40,
     "pagesDiscovered": 28,
@@ -281,13 +301,5 @@
     "sourcesChecked": 9,
     "changes": [],
     "errors": []
-  },
-  {
-    "runAt": "2026-12-16 08:58:06",
-    "sourcesChecked": 9,
-    "changes": [],
-    "errors": [
-      "抓取失败 https://item.nongji360.com/47226：SSLError"
-    ]
   }
 ]
