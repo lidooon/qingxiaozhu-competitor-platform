@@ -1,5 +1,22 @@
 [
   {
+    "runAt": "2027-01-01 08:44:07",
+    "sourcesChecked": 40,
+    "pagesDiscovered": 28,
+    "newModels": [],
+    "pendingCandidates": [
+      "森睿 4QZ-1600（割幅待核实）",
+      "牧神 4QZ-3000BS（割幅待核实）",
+      "牧神 4QZ-2200A（割幅待核实）",
+      "五征 4QZ-30A（割幅待核实）",
+      "唐河大华 4QZ-12A（割幅待核实）"
+    ],
+    "changes": [
+      "发现 5 个新机型待核实割幅，已记录候选清单"
+    ],
+    "errors": []
+  },
+  {
     "runAt": "2027-01-01 07:31:24",
     "sourcesChecked": 40,
     "pagesDiscovered": 28,
@@ -292,12 +309,6 @@
   },
   {
     "runAt": "2026-12-18 08:41:28",
-    "sourcesChecked": 9,
-    "changes": [],
-    "errors": []
-  },
-  {
-    "runAt": "2026-12-17 08:43:47",
     "sourcesChecked": 9,
     "changes": [],
     "errors": []
